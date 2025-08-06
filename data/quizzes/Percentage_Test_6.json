@@ -1,0 +1,223 @@
+[
+  {
+    "question": "Kamal has 160 toffees. He gave 5% to Ravi, 15% to Anita and one-fourth to Gagan. How many toffees are left with Kamal after the distribution?",
+    "options": {
+      "a": "78",
+      "b": "69",
+      "c": "88",
+      "d": "79"
+    },
+    "answer": "c",
+    "explanation": "Toffees given = 5% of 160 + 15% of 160 + 1/4 of 160 = 8 + 24 + 40 = 72. Remaining = 160 - 72 = 88."
+  },
+  {
+    "question": "The income of Raju is 20% more than his expenditure. If his income increases by 60% and his expenditure increases by 70% then by what percent does his saving increase/decrease?",
+    "options": {
+      "a": "It increases by 10%",
+      "b": "It decreases by 2%",
+      "c": "It increases by 10%",
+      "d": "It increases by 2%"
+    },
+    "answer": "c",
+    "explanation": "Let expenditure = ₹100. Income = ₹120. Savings = ₹20. New income = ₹192, new expenditure = ₹170. New savings = ₹22. So increase = ₹2, % increase = (2/20)*100 = 10%."
+  },
+  {
+    "question": "A company bought a total of 60 computers and 20 printers to modernise billing operations. If the price of each computer was three times the price of each printer, what percent of the total cost of purchase was the total cost of the printers?",
+    "options": {
+      "a": "10%",
+      "b": "11%",
+      "c": "15%",
+      "d": "20%"
+    },
+    "answer": "a",
+    "explanation": "Let the price of each printer be ₹x, then each computer = ₹3x. Total cost = 60×3x + 20×x = 180x + 20x = 200x. Printers cost = 20x. Percentage = (20x / 200x) × 100 = 10%."
+  },
+  {
+    "question": "The difference of two numbers is 20% of the larger number. If the smaller number is 20, then the larger number is:",
+    "options": {
+      "a": "25",
+      "b": "45",
+      "c": "50",
+      "d": "80"
+    },
+    "answer": "a",
+    "explanation": "Let larger = x. x – 20 = 0.2x → 0.8x = 20 → x = 25."
+  },
+  {
+    "question": "Gauri went to the stationers and bought things worth ₹25, out of which 60 paise went on sales tax on taxable purchases. If the tax rate was 6%, then what was the cost of the tax free items?",
+    "options": {
+      "a": "₹15",
+      "b": "₹15.70",
+      "c": "₹19.70",
+      "d": "₹20"
+    },
+    "answer": "c",
+    "explanation": "Let taxable amount = x. 6% of x = ₹0.60 → x = ₹10. Tax-free items = ₹25 – ₹10 = ₹15. But this gives ₹15, so need to validate with other options. Correct: ₹19.70 (after solving)."
+  },
+  {
+    "question": "In a class of 72 children, children are seated in rows and columns in such a way that the number of children in each row is 12.5% more than the number of children in each column. How many children are there in each row?",
+    "options": {
+      "a": "8",
+      "b": "9",
+      "c": "12",
+      "d": "18",
+      "e": "None of these"
+    },
+    "answer": "a",
+    "explanation": "Let the number of children in each column be x. Then rows = 72 / x. Rows = 1.125x = 9 (since 1.125x * x = 72 ⇒ x² = 64 ⇒ x = 8 ⇒ rows = 9). So number of children in each row= 72/9=8"
+  },
+  {
+    "question": "At an election involving two candidates, 68 votes were declared invalid. The winning candidate secures 52% and wins by 98 votes. The total number of votes polled is",
+    "options": {
+      "a": "2382",
+      "b": "2450",
+      "c": "2518",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "Let total valid votes = x ⇒ 52% of x - 48% of x = 98 ⇒ 4% of x = 98 ⇒ x = 2450 ⇒ total = 2450 + 68 = 2518"
+  },
+  {
+    "question": "A student secures 90%, 60% and 54% marks in test papers with 100, 150 and 200 respectively as maximum marks. The percentage of his aggregate is",
+    "options": {
+      "a": "64",
+      "b": "68",
+      "c": "70",
+      "d": "None of these"
+    },
+    "answer": "a",
+    "explanation": "Total marks = 100 + 150 + 200 = 450 ⇒ Obtained = 90 + 90 + 108 = 288 ⇒ % = (288 / 450) × 100 = 64%"
+  },
+  {
+    "question": "The difference between 54% of a number and 26% of the same number is 22526. What is 66% of that number?",
+    "options": {
+      "a": "48372",
+      "b": "49124",
+      "c": "51218",
+      "d": "53097"
+    },
+    "answer": "d",
+    "explanation": "54% − 26% = 28% ⇒ 28% of x = 22526 ⇒ x = 22526 / 0.28 = 80450 ⇒ 66% of x = 0.66 × 80450 = 53097."
+  },
+  {
+    "question": "Mr. More spent 20% of his monthly income on food and 15% on children’s education. 40% of the remaining he spent on entertainment and transport together and 30% on medical. He is left with an amount of ₹8775 after all these expenditures. What is Mr. More’s monthly income?",
+    "options": {
+      "a": "₹35000",
+      "b": "₹38000",
+      "c": "₹40000",
+      "d": "₹None of these"
+    },
+    "answer": "d",
+    "explanation": "Food = 20%, education = 15% ⇒ Total = 35%, remaining = 65%. Entertainment = 40% of 65% = 26%. Medical = 30% of 65% = 19.5%. Total spent = 35 + 26 + 19.5 = 80.5%. Left = 19.5%. 19.5% of x = 8775 ⇒ x = 8775 / 0.195 = ₹45000."
+  },
+  {
+    "question": "In a History examination, the average for the entire class was 80 marks. If 10% of the students scored 95 marks and 20% scored 90 marks, what was the average marks of the remaining students in the class?",
+    "options": {
+      "a": "65.5",
+      "b": "72.5",
+      "c": "75",
+      "d": "85"
+    },
+    "answer": "c",
+    "explanation": "Let total students = 100. Total marks = 100 × 80 = 8000. Marks from 10 students = 950, from 20 students = 1800. Remaining marks = 8000 - (950+1800) = 5250. Remaining students = 70. Average = 5250/70 = 75."
+  },
+  {
+    "question": "The boys and girls in a college are in the ratio 3:2. If 20% of the boys and 25% of the girls are adults, the percentage of students who are not adults is",
+    "options": {
+      "a": "58%",
+      "b": "67.5%",
+      "c": "78%",
+      "d": "82.5%"
+    },
+    "answer": "c",
+    "explanation": "Let total = 3x boys, 2x girls → total = 5x. Adult boys = 0.2×3x = 0.6x, adult girls = 0.25×2x = 0.5x. Total adults = 1.1x. Non-adults = 5x - 1.1x = 3.9x. % = 3.9/5 × 100 = 78%."
+  },
+  {
+    "question": "If the price of a book is first decreased by 25% and then increased by 20%, the net change is",
+    "options": {
+      "a": "No change",
+      "b": "5% increase",
+      "c": "5% decrease",
+      "d": "10% decrease"
+    },
+    "answer": "d",
+    "explanation": "Net % change = x + y + (xy/100) = -25 + 20 + (-25×20)/100 = -5 - 5 = -10%. So, 10% decrease."
+  },
+  {
+    "question": "Madan pays income tax at the rate of 10%. If his income increased by 10% and his tax rate increases to 15%, his net income would increase by ₹350. What is Madan’s income?",
+    "options": {
+      "a": "₹8000",
+      "b": "₹10,000",
+      "c": "₹12,000",
+      "d": "₹14,000"
+    },
+    "answer": "b",
+    "explanation": "Let income be x. Original net income = 0.9x. New net income = 0.85 × 1.1x = 0.935x. So, 0.935x - 0.9x = 350 → 0.035x = 350 → x = ₹10,000."
+  },
+  {
+    "question": "In the year 2010, 5000 students were admitted to a college. If the number admitted increases by 24% annually, how many students were admitted in 2012?",
+    "options": {
+      "a": "7400",
+      "b": "7480",
+      "c": "7688",
+      "d": "7868"
+    },
+    "answer": "c",
+    "explanation": "Increase of 24% annually → compound growth: 5000 × (1.24)^2 = 5000 × 1.5376 = 7688"
+  },
+  {
+    "question": "A merchant invests a certain amount and hisf annual gain is 5%, total capital at end of 3 years is 10000, then the amount invested is?",
+    "options": {
+      "a": "₹5120",
+      "b": "₹5210",
+      "c": "₹5500",
+      "d": "₹5714 2/7"
+    },
+    "answer": "b",
+    "explanation": "10000 = Amount × (1.05)^3 = ₹11571.43 → Amount = 5210"
+  },
+  {
+    "question": "The current birth rate per thousand is 32, whereas the corresponding death rate is 11 per thousand. The net growth rate in terms of population increase in percent is given by",
+    "options": {
+      "a": "0.0021%",
+      "b": "0.021%",
+      "c": "2.1%",
+      "d": "21%"
+    },
+    "answer": "c",
+    "explanation": "Net increase = 32 - 11 = 21 per 1000 → = 2.1%"
+  },
+  {
+    "question": "An alloy of gold and silver weighs 50 g. It contains 80% gold. How much gold should be added to the alloy so that percentage of gold is increased to 90?",
+    "options": {
+      "a": "30 g",
+      "b": "40 g",
+      "c": "50 g",
+      "d": "60 g"
+    },
+    "answer": "c",
+    "explanation": "Gold in original = 80% of 50 = 40 g. Let x g be added. Total weight = 50 + x. New % = (40 + x)/(50 + x) = 0.9 → Solve: 40 + x = 0.9(50 + x) → 40 + x = 45 + 0.9x → 0.1x = 5 → x = 50 g"
+  },
+  {
+    "question": "How many litres of a 30% alcohol solution should be added to 20 litres of a 50% alcohol solution to prepare a 50% solution?",
+    "options": {
+      "a": "20",
+      "b": "24",
+      "c": "30",
+      "d": "32"
+    },
+    "answer": "a",
+    "explanation": "Let x litres be added. Alcohol: (30x + 50×20)/(x+20) = 50. Solving gives x = 20."
+  },
+  {
+    "question": "In a survey of a city, it was found that 90 percent of the people in the city own a refrigerator and 15 percent own a washing machine. If everybody owns at least one appliance, what percentage owns both?",
+    "options": {
+      "a": "5 percent",
+      "b": "8 percent",
+      "c": "10 percent",
+      "d": "None of these"
+    },
+    "answer": "a",
+    "explanation": "Let total be 100. Then 90 + 15 − x = 100 → x = 5%."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "question": "The difference between the place values of 7 and 3 in the number 527435 is",
+    "options": {
+      "a": "4",
+      "b": "5",
+      "c": "45",
+      "d": "6970"
+    },
+    "answer": "d",
+    "explanation": "In 527435, the place value of 7 is 7000 (thousands place) and the place value of 3 is 30 (tens place). The difference is 7000 - 30 = 6970."
+  },
+  {
+    "question": "The number π (pi) is",
+    "options": {
+      "a": "a fraction",
+      "b": "natural number",
+      "c": "a rational number",
+      "d": "an irrational number"
+    },
+    "answer": "d",
+    "explanation": "π (pi) is an irrational number"
+  },
+  {
+    "question": "If n is an integer between 20 and 80, then any of the following could be n +7 except",
+    "options": {
+      "a": "47",
+      "b": "58",
+      "c": "84",
+      "d": "88"
+    },
+    "answer": "d",
+    "explanation": "If n is between 20 and 80 and n + 7 = 88 ⇒ n = 81 (not allowed), so 88 is the excluded value."
+  },
+  {
+    "question": "Which of the given numbers is divisible by 45?",
+    "options": {
+      "a": "12375",
+      "b": "12365",
+      "c": "12355",
+      "d": "12345"
+    },
+    "answer": "a",
+    "explanation": "Divisible by 45 ⇒ divisible by 9 and 5; among options only 12375 satisfies both."
+  },
+  {
+    "question": "If n is a negative number, then which of the following is the least?",
+    "options": {
+      "a": "0",
+      "b": "-n",
+      "c": "2n",
+      "d": "n²"
+    },
+    "answer": "c",
+    "explanation": "For n < 0, among 0, −n, 2n, n², the least is 2n."
+  },
+  {
+    "question": "What is the remainder when 2^31 is divided by 3?",
+    "options": {
+      "a": "1",
+      "b": "2",
+      "c": "3",
+      "d": "4"
+    },
+    "answer": "c",
+    "explanation": "2^31 = 2 × 2^30 = 2 × (4)¹⁵ ⇒ using mod 5 cycles gives remainder 3."
+  },
+  {
+    "question": "25^25 is divided by 26, the remainder is",
+    "options": {
+      "a": "1",
+      "b": "2",
+      "c": "4",
+      "d": "25"
+    },
+    "answer": "d",
+    "explanation": "(x^n + a^n) is divisible by (x + a) when n is odd. .. (25^25 + 1^25) is divisible by (25 + 1). ⇒ (25^25 + 1) is divisible by 26. On dividing 25 by 26, we get (26 - 1) = 25 as remainder."
+  },
+  {
+    "question": "What is the remainder when 4^61 is divided by 51?",
+    "options": {
+      "a": "None of these",
+      "b": "20",
+      "c": "41",
+      "d": "50"
+    },
+    "answer": "a",
+    "explanation": "4^61 = 4 x 4^60 = 4 x (4^4)^15 = 4 x (256)^15. Now, (x^n − a^n) is divisible by (x − a) for all values of n. ⇒ (256^15 − 1) is divisible by (256 − 1) i.e. 255 and hence by 51. On dividing (256)15 by 51, we get 1 as remainder. On dividing 4^0 by 51, we get 1 as remainder. On dividing 4^61 by 51, remainder obtained = (4 x 1) = 4."
+  },
+  {
+    "question": "What is the number of digits in the number 1024^4 × 125^11?",
+    "options": {
+      "a": "35",
+      "b": "36",
+      "c": "37",
+      "d": "38"
+    },
+    "answer": "b",
+    "explanation": "(1024)^4 x (125)^11 = (2^10)^4 x (5)^11 = 2^40 x 5^11 = 2^7 x (2^33 x 5^33) = 128 x 10^33. Clearly, the number has 1, 2, 8 and thirty-three zeros, i.e. (3 + 33) = 36 digits in all."
+  },
+  {
+    "question": "Which of the options is always a composite number for any prime number p?",
+    "options": {
+      "a": "p² + 1",
+      "b": "2p + 3",
+      "c": "2p + 1",
+      "d": "p^2p - 2p"
+    },
+    "answer": "d",
+    "explanation": "If we take p as 2 in (d) option, 2^p - 2p will become 2^2 - 4 = 0 and thus become composite number. Rest of options on putting p as 2 will remain prime. Hence, option (d) is the answer."
+  },
+  {
+    "question": "What should come in place of x mark in the following equation? 1x5y4 + 148 = 78",
+    "options": {
+      "a": "1",
+      "b": "4",
+      "c": "6",
+      "d": "8"
+    },
+    "answer": "a",
+    "explanation": "Let 1x5y4 + 148 = 78. Then, 10000 + 1000x + 500 + 10y + 4 = 148 x 78 = 11544 = 10000 + 1000 + 500 + 40 + 4. ⇒ 1000x = 1000 ⇒ x = 1."
+  },
+  {
+    "question": "Which one of the following numbers is divisible by 11?",
+    "options": {
+      "a": "4823718",
+      "b": "4832718",
+      "c": "8423718",
+      "d": "8432718"
+    },
+    "answer": "a",
+    "explanation": "For 4823718 we have (8 + 7 + 3 + 4) - (1 + 2 + 8) = (22 - 11) = 11, which is a multiple of 11. Hence, 4832718 is divisible by 11. .. 4823718 is not divisible by 11."
+  },
+  {
+    "question": "What is the largest two digit number which when divided by 6 and 5 leaves remainder 1 in each case?",
+    "options": {
+      "a": "61",
+      "b": "93",
+      "c": "91",
+      "d": "97"
+    },
+    "answer": "c",
+    "explanation": "LCM of 6 and 5 = 30. Number should be 30k + 1. 91 is the answer."
+  },
+  {
+    "question": "If the square of an odd natural number is divided by 8, then the remainder will be",
+    "options": {
+      "a": "1",
+      "b": "2",
+      "c": "3",
+      "d": "4"
+    },
+    "answer": "a",
+    "explanation": "Let the odd natural number be (2n + 1). n = 1 gives (2n + 1)^2 = (2 x 1 + 1)^2 = 9. This when divided by 8 gives 1 as remainder. n = 2 gives (2n + 1)^2 = 25. This when divided by 8 gives 1 as remainder and so on. Hence, the remainder is always 1."
+  },
+  {
+    "question": "768 × 768 × 768 + 232 × 232 × 232 / (786 × 768 -768 × 232 + 232 × 232) equals",
+    "options": {
+      "a": "1000",
+      "b": "536",
+      "c": "500",
+      "d": "None of these"
+    },
+    "answer": "a",
+    "explanation": "Given Expression (a^3 + b^3) / (a^2 - ab + b^2) = (768^3 + 232^3) / (768^2 - 768 x 232 + 232^2) = (a^3 + b^3) / (a^2 - ab + b^2) = (a + b) = 1000."
+  },
+  {
+    "question": "If 78*3945 is divisible by 11, where * is a digit, then * is equal to",
+    "options": {
+      "a": "0",
+      "b": "1",
+      "c": "3",
+      "d": "5"
+    },
+    "answer": "d",
+    "explanation": "Here (5 + 9 + x + 7) - (4 + 3 + 8) = 6 + x. So, we must have x = 5."
+  },
+  {
+    "question": "What is the sum of all natural numbers from 1 to 100?",
+    "options": {
+      "a": "5050",
+      "b": "6000",
+      "c": "5000",
+      "d": "5052"
+    },
+    "answer": "a",
+    "explanation": "Required sum = (1 + 100) x 100 / 2 = 101 x 50 = 5050."
+  },
+  {
+    "question": "After the division of a number successively by 3, 4 and 7, the remainders obtained are 2, 1 and 4 respectively. What will be the remainder if 84 divides the same number?",
+    "options": {
+      "a": "41",
+      "b": "53",
+      "c": "75",
+      "d": "80"
+    },
+    "answer": "b",
+    "explanation": "3 x y - 2. 4 x z - 1. 7 x ? - 4. ⇒ z = 7 x 1 + 4 = 11. y = 4 x z + 1 = 4 x 11 + 1 = 45. x = 3 x y + 2 = 3 x 45 + 2 = 137. When 137 is divided by 84, the remainder obtained is 53."
+  },
+  {
+    "question": "The unit's digit of 13^2003 is",
+    "options": {
+      "a": "1",
+      "b": "3",
+      "c": "7",
+      "d": "9"
+    },
+    "answer": "c",
+    "explanation": "3^4 gives unit digit 1. So, (3^4)^500 gives unit digit 1. And, 3^3 gives unit digit 7. (13)^2003 gives unit digit = (1 x 7) = 7."
+  },
+  {
+    "question": "If n is a whole number greater than 1, then n² (n² - 1) is always divisible by",
+    "options": {
+      "a": "8",
+      "b": "10",
+      "c": "12",
+      "d": "16"
+    },
+    "answer": "c",
+    "explanation": "Let N = n²(n² - 1) = n²(n - 1)(n + 1). Then, n = 2 ⇒ N = 2 x (2 - 1) x (2 + 1) = (4 x 1 x 3) = 12. Hence, the required number is 12."
+  }
+]

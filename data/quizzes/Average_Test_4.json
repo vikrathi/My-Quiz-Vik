@@ -1,0 +1,222 @@
+[
+  {
+    "question": "Find the average of the following sets of scores: 385, 441, 876, 221, 536, 46, 291, 428",
+    "options": {
+      "a": "221",
+      "b": "403",
+      "c": "428",
+      "d": "536"
+    },
+    "answer": "b",
+    "explanation": "Sum = 385 + 441 + 876 + 221 + 536 + 46 + 291 + 428 = 3224. Average = 3224 / 8 = 403."
+  },
+  {
+    "question": "What is the average of 180, 230, 244, 180 and 596?",
+    "options": {
+      "a": "288",
+      "b": "286",
+      "c": "296",
+      "d": "230"
+    },
+    "answer": "b",
+    "explanation": "Sum = 180+230+244+180+596 = 1430. Average = 1430 / 5 = 286."
+  },
+  {
+    "question": "If the average of 5 numbers is 10, the number which should be added to make the average 12 is",
+    "options": {
+      "a": "12",
+      "b": "18",
+      "c": "22",
+      "d": "24"
+    },
+    "answer": "c",
+    "explanation": "Sum of 5 numbers = 5×10 = 50. Add x ⇒ (50 + x)/6 = 12 ⇒ x = 22"
+  },
+  {
+    "question": "In a primary school 96 students are studying. Their average weight is 30 kg. If a student shift to another school the average weight is increased by 200 gm. Find the weight of the student who shifted from the school.",
+    "options": {
+      "a": "10 kg.",
+      "b": "11 kg.",
+      "c": "13 kg.",
+      "d": "15 kg."
+    },
+    "answer": "b",
+    "explanation": "Total weight = 96 × 30 = 2880. When one leaves, average increases by 0.2 ⇒ new total = 95 × 30.2 = 2869 ⇒ difference = 11 ⇒ weight of student = 2880 – 2869 = 11 kg."
+  },
+  {
+    "question": "The average weight of 6 persons increases by 2 kg when one of them whose weight is 72 kg is replaced by a new man. The weight of the new man is:",
+    "options": {
+      "a": "94 kg",
+      "b": "104 kg",
+      "c": "74 kg",
+      "d": "84 kg"
+    },
+    "answer": "d",
+    "explanation": "Increase in average = 2 kg for 6 people = 12 kg ⇒ weight of new man = 72 + 12 = 84 kg."
+  },
+  {
+    "question": "The monthly income of 'X and Y' are in the ratio of 1:3 respectively. 'X' spends Z% of his monthly income and saves the remaining 12480. The sum of the monthly expenditure of 'X and Y is 759020. If the monthly saving and expenditure of 'Y is the ratio of 5:7 respectively then find the average monthly income of 'X' and Y together?",
+    "options": {
+      "a": "52000",
+      "b": "54000",
+      "c": "56000",
+      "d": "58000"
+    },
+    "answer": "a",
+    "explanation": "Monthly income of X = 100x\nSavings of X = 12480 → expenditure = 100x - 12480 = Zx\nMonthly income of Y = 300x\nSavings of Y = (5/12) × 300x = 125x → expenditure = 175x\nAlso: (Z + 175)x = 59020 ...(i)\nZx = 100x - 12480 ...(ii)\nDivide (i) and (ii): (Z + 175)/(100 - Z) = 227/48\nSolve: Z = 52, X = 260 \nso required average = (100x+200x)/2=52000"
+  },
+  {
+    "question": "Among five people with monthly income (in ₹) 15000, 26000, 16000, 19000 and 50000, how many will have income less than the mean income of five people?",
+    "options": {
+      "a": "1",
+      "b": "2",
+      "c": "3",
+      "d": "4"
+    },
+    "answer": "c",
+    "explanation": "Sum of incomes: 15000 + 26000 + 16000 + 19000 + 50000 = 126000. Mean = 126000 ÷ 5 = 25200. Three people have incomes below the mean."
+  },
+  {
+    "question": "The total marks obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average marks obtained by him in Physics and Mathematics together?",
+    "options": {
+      "a": "40",
+      "b": "60",
+      "c": "120",
+      "d": "Cannot be determined"
+    },
+    "answer": "b",
+    "explanation": "P + C + M = C + 120\n→ P + M = 120 so average = 120/2=60"
+  },
+  {
+    "question": "The average sale of a car dealership was 15 cars per week. After a promotional scheme the average sale increased to 21 cars per week. The percentage increase in the sale of cars was",
+    "options": {
+      "a": "39.33%",
+      "b": "40%",
+      "c": "42%",
+      "d": "140%"
+    },
+    "answer": "b",
+    "explanation": "Cars sold per week originally = 15 × 7 = 105\nUnder scheme = 21 × 7 = 147\nIncrease = 42 → Percentage = (42 / 105) × 100 = 40%"
+  },
+  {
+    "question": "In a class there are 32 boys and 28 girls. The average age of the boys in the class is 14 years and the average age of the girls in the class is 13 years. What is the average age of the whole class (rounded to two digits after decimal)?",
+    "options": {
+      "a": "12.51",
+      "b": "13.42",
+      "c": "13.50",
+      "d": "13.53"
+    },
+    "answer": "d",
+    "explanation": "Required average = (32 × 14 + 28 × 13) / (32 + 28)=812/60=13.53"
+  },
+  {
+    "question": "A car owner buys petrol at ₹17, ₹19 and ₹20 per litre for three consecutive years. Compute the average cost per litre, if he spends ₹6460 per year.",
+    "options": {
+      "a": "18.49",
+      "b": "18.58",
+      "c": "19.2",
+      "d": "21.66"
+    },
+    "answer": "b",
+    "explanation": "Total quantity of petrol bought in 3 years = 6460/17 + 6460/19 + 6460/20 = 1043 litres. Now Total money spent in 3 years = 6460x3=19380. So Average cost per litre = 19380/1043=18.58"
+  },
+  {
+    "question": "The average price of 10 books is ₹12 while the average price of 8 of these books is ₹11.75. Of the remaining two books, if the price of one book is 60% more than the price of the other, what is the price of each of these two books?",
+    "options": {
+      "a": "₹5, ₹7.50",
+      "b": "₹8, ₹12",
+      "c": "₹10, ₹16",
+      "d": "₹12, ₹14"
+    },
+    "answer": "c",
+    "explanation": "Total price of the two books = (12 × 10 - 11.75 × 8) = (120 - 94) = 26\nLet price of one book be x, then the other = x + 60% of x = 1.6x\nx + 1.6x = 26 → 2.6x = 26 → x = 10\nPrices of the two books are 10 and 16"
+  },
+  {
+    "question": "While calculating the average of a batsman as 36 in 100 matches that he played, one of the scores 90 was incorrectly noted as 40. The percentage error is",
+    "options": {
+      "a": "0.5%",
+      "b": "1.21%",
+      "c": "1.34%",
+      "d": "1.36%"
+    },
+    "answer": "d",
+    "explanation": "Correct sum = 36 x 100 +90 - 40 = 3650. Sonew average = 36.50 Error = 36.5 - 36 = 0.5\nError% = (0.5/36.5) × 100 = 1.36%"
+  },
+  {
+    "question": "The mean temperature of Monday to Wednesday was 37°C and of Tuesday to Thursday was 34°C. If the temperature on Thursday was 4/5 that of Monday, the temperature on Thursday was",
+    "options": {
+      "a": "34°C",
+      "b": "35.5°C",
+      "c": "36°C",
+      "d": "36.5°C"
+    },
+    "answer": "c",
+    "explanation": "M + T + W = 37 × 3 = 111°C\nT + W + Th = 34 × 3 = 102°C\nSubtracting → M - Th = 9°C\nSo, M = 45°C, Th = 36°C"
+  },
+  {
+    "question": "A batsman makes a score of 84 runs in the 21st inning and thus increases his average by 2 runs. His average after 21st inning is",
+    "options": {
+      "a": "24",
+      "b": "34",
+      "c": "44",
+      "d": "54"
+    },
+    "answer": "c",
+    "explanation": "Let average of 20 innings = x\nThen: (20x + 84) / 21 = x+2 gives x= 42. So new average = 42+2 = 44 "
+  },
+  {
+    "question": "The average age of 3 children in a family is 20% of the average age of the father and the eldest child. The total age of the mother and the youngest child is 39 years. If the father's age is 26 years, what is the age of the second child?",
+    "options": {
+      "a": "15 years",
+      "b": "18 years",
+      "c": "20 years",
+      "d": "Cannot be determined"
+    },
+    "answer": "d",
+    "explanation": "Since total or average age is not given, the data is inadequate. So, the age of second child cannot be determined."
+  },
+  {
+    "question": "The average score of a class of boys and girls in an examination is A. The ratio of boys and girls in the class is 3:1. If the average score of the boys is A + 1, the average score of the girls is",
+    "options": {
+      "a": "A - 1",
+      "b": "A - 3",
+      "c": "A + 1",
+      "d": "A + 3"
+    },
+    "answer": "b",
+    "explanation": "Let boys = 3a, girls = a, average of girls = b\n Equation: 3a x (A + 1) + ab = (3a+a) x A  → b = A - 3"
+  },
+  {
+    "question": "In a cricket eleven, the average age of eleven players is 28 years. Out of these, the average ages of three groups of three players each are 25 years, 28 years and 30 years respectively. If in these groups the captain and the youngest player are not included and the captain is eleven years older than the youngest player, what is the age of the captain?",
+    "options": {
+      "a": "33 years",
+      "b": "34 years",
+      "c": "35 years",
+      "d": "36 years"
+    },
+    "answer": "c",
+    "explanation": "Sum of team = 28×11 = 308\nOther 9 = 25×3 + 28×3 + 30×3 = 249\nCaptain + Youngest = 59\nLet youngest = x → captain = x + 11\nx + x + 11 = 59 → 2x = 48 → x = 24 → captain = 35"
+  },
+  {
+    "question": "The average of eleven numbers is 54. The average of the first four numbers is 48 and that of the next four numbers is 25% more than the average of the first four. The ninth number is 8 greater than the 11th number and the tenth number is 4 greater than the 11th number. What is the average of the 9th and the 10th numbers?",
+    "options": {
+      "a": "54",
+      "b": "52.6",
+      "c": "56",
+      "d": "54.4"
+    },
+    "answer": "c",
+    "explanation": "Total of 11 numbers = 11 × 54 = 594\nFirst 4 = 4 × 48 = 192\nNext 4 = 4 × 60 = 240\nRemaining = 594 - 432 = 162\nLet 9th = k, 10th = k + 4, 11th = k + 8 → k + k+4 + k+8 = 162 → 3k + 12 = 162 → k = 50\n9th = 50, 10th = 54\nRequired average = (58 + 54)/2 = 56"
+  },
+  {
+    "question": "In a class of 50 students, 60% are boys. The average of marks of the boys is 62, and that of the girls is 68. What is the average marks of the whole class?",
+    "options": {
+      "a": "64.8",
+      "b": "64.4",
+      "c": "65.2",
+      "d": "64.6"
+    },
+    "answer": "b",
+    "explanation": "Boys = 30, Girls = 20. Avg = (30×62 + 20×68) ÷ 50 = (1860 + 1360)/50 = 3220 ÷ 50 = 64.4."
+  }
+]

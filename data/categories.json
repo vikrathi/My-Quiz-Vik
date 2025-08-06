@@ -1,0 +1,24 @@
+{
+  "categories": [
+    {
+      "name": "Number System",
+      "tests": ["Number_System_Test_1", "Number_System_Test_2", "Number_System_Test_3", "Number_System_Test_4" , "Number_System_Test_5"]
+    },
+    {
+      "name": "LCM and HCF",
+      "tests": ["LCM_and_HCF_Test_1", "LCM_and_HCF_Test_2", "LCM_and_HCF_Test_3"]
+    },
+    {
+      "name": "Average",
+      "tests": ["Average_Test_1", "Average_Test_2", "Average_Test_3", "Average_Test_4" , "Average_Test_5", "Average_Test_6"]
+    },
+    {
+      "name": "Logarithms",
+      "tests": ["Logarithms_Test_1", "Logarithms_Test_2", "Logarithms_Test_3"]
+    },
+    {
+      "name": "Percentage",
+      "tests": ["Percentage_Test_1", "Percentage_Test_2", "Percentage_Test_3", "Percentage_Test_4" , "Percentage_Test_5", "Percentage_Test_6", "Percentage_Test_7", "Percentage_Test_8", "Percentage_Test_9", "Percentage_Test_10"]
+    }
+  ]
+}

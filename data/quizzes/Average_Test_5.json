@@ -1,0 +1,222 @@
+[
+  {
+    "question": "If 25a + 25b = 115, what is the average of a and b?",
+    "options": {
+      "a": "2.5",
+      "b": "3.4",
+      "c": "2.3",
+      "d": "4.6"
+    },
+    "answer": "c",
+    "explanation": "25a + 25b = 115 ⇒ a + b = 115 / 25 = 4.6 ⇒ Average = 4.6 / 2 = 2.3."
+  },
+  {
+    "question": "Find the average of the first 20 multiples of 9.",
+    "options": {
+      "a": "94.5",
+      "b": "21.5",
+      "c": "189",
+      "d": "180"
+    },
+    "answer": "a",
+    "explanation": "First 20 multiples of 9 ⇒ last = 180, first = 9. Average = (9+180)/2 = 94.5."
+  },
+  {
+    "question": "What is the average of all numbers between 100 and 200 which are divisible by 13?",
+    "options": {
+      "a": "147.5",
+      "b": "145.5",
+      "c": "143.5",
+      "d": "149.5"
+    },
+    "answer": "d",
+    "explanation": "Numbers divisible by 13 between 100 and 200 are from 104 to 195. Count = 8. Average = (13×11 + 13×12)/2 = (143 + 156)/2 = 149.5."
+  },
+  {
+    "question": "In a hotel, there are 10 staff members. Their average weight is 50 kg. When one of the staff members leaves the hotel, the average weight becomes 49 kg. If one new staff member join the average weight becomes 52 kg. Find the difference between the weight of the staff member who left the hotel and who join the hotel.",
+    "options": {
+      "a": "25 kg.",
+      "b": "35 kg.",
+      "c": "20 kg.",
+      "d": "18 kg."
+    },
+    "answer": "c",
+    "explanation": "Original total = 10 × 50 = 500 kg. After one leaves, new total = 9 × 49 = 441. So weight of person who left = 500 – 441 = 59 kg. Then one joins ⇒ total becomes 10 × 52 = 520 ⇒ new person’s weight = 520 – 441 = 79 kg ⇒ difference = 79 – 59 = 20 kg."
+  },
+  {
+    "question": "The average of 6 numbers is 16. If one of the numbers is excluded, the average becomes 17. Find the excluded number.",
+    "options": {
+      "a": "12",
+      "b": "10",
+      "c": "11",
+      "d": "13"
+    },
+    "answer": "c",
+    "explanation": "Total of 6 = 6 × 16 = 96. New total after excluding one = 5 × 17 = 85 ⇒ excluded number = 96 – 85 = 11."
+  },
+  {
+    "question": "The average of three integers is 13. When a natural number n is included, the average of these four integers remains an odd integer. The minimum possible value of n is",
+    "options": {
+      "a": "5",
+      "b": "1",
+      "c": "3",
+      "d": "4"
+    },
+    "answer": "a",
+    "explanation": "Sum of three numbers = 3 × 13 = 39\n now (39+n)/4 is odd so Minimum value of number = (39+n)/4 = 11 gives n = 5"
+  },
+  {
+    "question": "If the arithmetic mean of 0, 5, 4, 3 is a, that of −1, 0, 1, 5, 4, 3 is b and that of 5, 4, 3 is c, then the relation between a, b and c is",
+    "options": {
+      "a": "a + b + c = 12",
+      "b": "a : b : c = 3 : 2 : 4",
+      "c": "a = b = c",
+      "d": "None of these"
+    },
+    "answer": "b",
+    "explanation": "given a = (0+5+4+3)/4=3 , b=(-1+0+1+5+4+3)/6=2 , c=(5+4+3)/3=4 so a:b:c = 3:2:4."
+  },
+  {
+    "question": "The average of a series of 21 numbers is equal to 43. The average of the first eleven of them is 33. The average of the last eleven numbers is 53. The eleventh number of the series is:",
+    "options": {
+      "a": "43",
+      "b": "47",
+      "c": "33",
+      "d": "46"
+    },
+    "answer": "a",
+    "explanation": "Required number = 363(11x33) + 583(11x53) - 903(21x43) = 43"
+  },
+  {
+    "question": "The average weight of A, B and C is 40 kgs. Weight of C is 24 kgs more than A's weight and 3 kgs less than B's weight. What will be the average weight of A, B, C and D, if D weighs 15 kgs less than C?",
+    "options": {
+      "a": "42 kgs",
+      "b": "40 kgs",
+      "c": "36 kgs",
+      "d": "38 kgs"
+    },
+    "answer": "d",
+    "explanation": "Let A + B + C = 120\nB = A + 27, C = A + 24\nThen A + A + 27 + A + 24 = 120 → 3A + 51 = 120 → A = 23\nB = 50, C = 47\nD = 47 - 15 = 32\nRequired average = (23 + 50 + 47 + 32)/4 = 152/4 = 38"
+  },
+  {
+    "question": "The average weight of 16 boys in a class is 50.25 kgs and that of the remaining 8 boys is 45.15 kgs. Find the average weight of all the boys in the class.",
+    "options": {
+      "a": "48 kgs",
+      "b": "49.25 kgs",
+      "c": "48.55 kgs",
+      "d": "47.55 kgs"
+    },
+    "answer": "c",
+    "explanation": "Required average = (50.25x16+45.15x8)/(16+8)=1165.20/24=48.55"
+  },
+  {
+    "question": "Of the four numbers, the first is twice the second, the second is one-third of the third and the third is 5 times the fourth. The average of the numbers is 24.75. The largest of these numbers is",
+    "options": {
+      "a": "9",
+      "b": "25",
+      "c": "30",
+      "d": "None of these"
+    },
+    "answer": "d",
+    "explanation": "Let the 4th number be x, then third number 5x, secondnumber 5x/3 and first number 10x/3 \nAverage = (x+5x+5x/3+10x/3)/4=24.75. Solving for x gives x=9. So largest number is 5x=5x9=45"
+  },
+  {
+    "question": "In the first 10 overs of a cricket game, the run rate was only 3.2. What should be the run rate in the remaining 40 overs to reach the target of 282 runs?",
+    "options": {
+      "a": "6.25",
+      "b": "6.5",
+      "c": "6.75",
+      "d": "7"
+    },
+    "answer": "a",
+    "explanation": "Required Run Rate = (282-(3.2x10))/40=6.25"
+  },
+  {
+    "question": "The average age of seven boys sitting in a row facing North is 26 years. If the average age of the first three boys is 19 years and the average age of the last three boys is 32 years, what is the age of the boy who is sitting in the middle of the row?",
+    "options": {
+      "a": "24 years",
+      "b": "28 years",
+      "c": "29 years",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "Age of boy sitting in middle = 26 x 7 - (19 x 3 + 32 x 3) = 29 Years"
+  },
+  {
+    "question": "The average monthly income of a family of four earning members was ₹15130. One of the daughters in the family got married and left home, so the average monthly income of the family came down to ₹14660. What is the monthly income of the married daughter?",
+    "options": {
+      "a": "₹12000",
+      "b": "₹15350",
+      "c": "₹16540",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "Monthly income of married daughter = (15130 × 4 - 14660 × 3) = 60520 - 43980 = 16540"
+  },
+  {
+    "question": "A cricketer whose bowling average is 12.4 runs per wicket takes 5 wickets for 26 runs and thereby decreases his average by 0.4. The number of wickets taken by him till the last match was",
+    "options": {
+      "a": "64",
+      "b": "72",
+      "c": "80",
+      "d": "85"
+    },
+    "answer": "d",
+    "explanation": "Let the number of wickets taken till last match be x\n(12.4x + 26) / (x + 5) = 12 → 12.4x + 26 = 12x + 60 → 0.4x = 34 → x = 85"
+  },
+  {
+    "question": "Ten years ago, the ages of the members of a joint family of eight people added up to 231 years. Three years later, one member died at the age of 60 years and a child was born during the same year. After another three years, one more member died again at 60, and a child was born during the same year. The current average of this eight-member joint family is nearest to",
+    "options": {
+      "a": "21 years",
+      "b": "22 years",
+      "c": "23 years",
+      "d": "24 years"
+    },
+    "answer": "d",
+    "explanation": "Sum of all 8 members 10 years ago = 231\n7 years ago = 231 + 8×3 - 60 = 195\n4 years ago = 195 + 8×3 - 60 = 159\nPresent sum = 159 + 8×4 = 191 → Average = 191 / 8 ≈ 23.8 → rounded to 24"
+  },
+  {
+    "question": "The average age of students of a class is 15.8 years. The average age of boys in the class is 16.4 years and that of the girls is 15.4 years. The ratio of the number of boys to the number of girls in the class is",
+    "options": {
+      "a": "1:2",
+      "b": "2:3",
+      "c": "3:4",
+      "d": "3:5"
+    },
+    "answer": "b",
+    "explanation": "Let the ratio be k:1 then k x 16.4 + 1 x 15.4 = (k + 1) x 15.8 \n solving for k gives k = 2/3 so ratio = 2/3:1 = 2/3 = 2:3"
+  },
+  {
+    "question": "111. Five years ago, the average age of A, B, C and D was 45 years. By including X in the present lot, their present average age changes to 49 years. What is the present age of X?",
+    "options": {
+      "a": "34 years",
+      "b": "45 years",
+      "c": "36 years",
+      "d": "48 years"
+    },
+    "answer": "b",
+    "explanation": "5 yrs ago total age = 45 x 4 = 180 → now = 180 + 4×5 = 200\nTotal now incl. X = 49×5 = 245\nSo X = 245 - 200 = 45"
+  },
+  {
+    "question": "Given four different numbers, the average of the first three numbers is four times the fourth number and the average of all the four numbers is 52. What is the average of the first three numbers?",
+    "options": {
+      "a": "39",
+      "b": "65",
+      "c": "70",
+      "d": "64"
+    },
+    "answer": "d",
+    "explanation": "I + II + III = 12 IV → I + II + III + IV = 208 → 12 IV + IV = 208 → 13 IV = 208 → IV = 16 → Total = 4 × 16 = 64"
+  },
+  {
+    "question": "There are 90 students in a class, but of which 70% are from village A and others are from village B. The average score of students from village B in a test is 20% more than that from village A. If the average score of all the students is 53, then what is the average score of the students from village B?",
+    "options": {
+      "a": "54",
+      "b": "60",
+      "c": "64",
+      "d": "50"
+    },
+    "answer": "d",
+    "explanation": "Let class B students = k → class A = 1.4k\nAvg A = x, Avg B = 1.2x\nTotal = (1.4k × x + k × 1.2x)/ (2.4k) = 53\n→ 63x + 32.4x = 90 × 53 → x = 50"
+  }
+]

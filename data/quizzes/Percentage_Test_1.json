@@ -1,0 +1,224 @@
+[
+  {
+    "question": "What will come in the place of the question mark '?' in the following question? 70% of 200 + 2 × ? = 12% of 5000",
+    "options": {
+      "a": "222",
+      "b": "256",
+      "c": "230",
+      "d": "240"
+    },
+    "answer": "c",
+    "explanation": "70% of 200 = 140; 2 × ? = x; 12% of 5000 = 600. So, 140 + 2x = 600 ⇒ 2x = 460 ⇒ x = 230. "
+  },
+  {
+    "question": "Q6: 125% of 3060 – 85% of ? = 408",
+    "options": {
+      "a": "3890",
+      "b": "3940",
+      "c": "4015",
+      "d": "4020"
+    },
+    "answer": "d",
+    "explanation": "125% of 3060 = 3825 → 3825 – 408 = 3417 → 85% of ? = 3417 → ? = 3417 ÷ 0.85 = 4020"
+  },
+  {
+    "question": "Q11: (550% of 250) ÷ 275 = ?",
+    "options": {
+      "a": "15",
+      "b": "0.5",
+      "c": "1.5",
+      "d": "None of these"
+    },
+    "answer": "d",
+    "explanation": "550% of 250 = 1375, 1375 ÷ 275 = 5. Answer not listed, so 'None of these'"
+  },
+  {
+    "question": "Q16: 85% of 485.5 = 50% of ?",
+    "options": {
+      "a": "675.75",
+      "b": "735.65",
+      "c": "825.35",
+      "d": "915.5"
+    },
+    "answer": "c",
+    "explanation": "85% of 485.5 = 412.675 → Let 50% of x = 412.675 → x = 825.35. Answer: c"
+  },
+  {
+    "question": "Q21: If a% of x is equal to b% of y, then c% of y is what % of x?",
+    "options": {
+      "a": "abc/x",
+      "b": "bc/a",
+      "c": "ac/b",
+      "d": "c"
+    },
+    "answer": "c",
+    "explanation": "If a% of x = b% of y, then y = (a/b) × x ⇒ required % = c% of y / x × 100 = (ac/b)%"
+  },
+  {
+    "question": "Q26: 38% of 341 = ?",
+    "options": {
+      "a": "120.68",
+      "b": "129.58",
+      "c": "135.78",
+      "d": "136.28",
+      "e": "None of these"
+    },
+    "answer": "b",
+    "explanation": "0.38 × 341 = 129.58"
+  },
+  {
+    "question": "Q31: Solve [180% of (x)] / 2 = 504",
+    "options": {
+      "a": "400",
+      "b": "480",
+      "c": "560",
+      "d": "600"
+    },
+    "answer": "c",
+    "explanation": "(180% of x) ÷ 2 = 504 ⇒ (180/100) × x ÷ 2 = 504 ⇒ (18/10)x = 1008 ⇒ x = 560"
+  },
+  {
+    "question": "Q36: By how much percent is four-fifths of 70 lesser than five-sevenths of 112?",
+    "options": {
+      "a": "24%",
+      "b": "30%",
+      "c": "36%",
+      "d": "42%"
+    },
+    "answer": "b",
+    "explanation": "4/5 of 70 = 56; 5/7 of 112 = 80 → Difference = 24 → (24/80)×100 = 30%"
+  },
+  {
+    "question": "Q41: The sum of two numbers is 28/25 of the first number. The second number is what percent of the first?",
+    "options": {
+      "a": "12%",
+      "b": "14%",
+      "c": "16%",
+      "d": "18%"
+    },
+    "answer": "a",
+    "explanation": "Let the numbers be x and y. If x + y = (28/25) × x ⇒ y = (3/25)x ⇒ (y/x) × 100 = 12%."
+  },
+  {
+    "question": "Q46: If A's income is 10% more than B's, how much percentage is B’s income less than A’s?",
+    "options": {
+      "a": "9%",
+      "b": "10%",
+      "c": "100/11%",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "Let B = 100 → A = 110 → % less = (10/110)×100 = 100/11%"
+  },
+  {
+    "question": "Q51: 15% of 578 + 22.5% of 644 = ?",
+    "options": {
+      "a": "231.4",
+      "b": "231.6",
+      "c": "231.8",
+      "d": "233.6"
+    },
+    "answer": "b",
+    "explanation": "15% of 578 + 22.5% of 644 ⇒ (15/100 × 578) + (22.5/100 × 644) = 86.7 + 144.9 = 231.6"
+  },
+  {
+    "question": "Q56: What is 45% of 25% of (4/5)th of 850?",
+    "options": {
+      "a": "67.5",
+      "b": "69.5",
+      "c": "76.5",
+      "d": "83.5",
+      "e": "None of these"
+    },
+    "answer": "c",
+    "explanation": "4/5 of 850 = 680 → 25% of 680 = 170 → 45% of 170 = 76.5"
+  },
+  {
+    "question": "Q61: (12% of 555) + (15% of 666) = ?",
+    "options": {
+      "a": "166.5",
+      "b": "167.5",
+      "c": "168.5",
+      "d": "None of these"
+    },
+    "answer": "a",
+    "explanation": "12% of 555 = 66.6, 15% of 666 = 99.9 → sum = 166.5"
+  },
+  {
+    "question": "Q66: Solve (550% of 250) ÷ 275 = (?)",
+    "options": {
+      "a": "0.5",
+      "b": "1.5",
+      "c": "1",
+      "d": "None of these"
+    },
+    "answer": "d",
+    "explanation": "550% of 250 = (550/100)*250 = 1375. Then 1375 ÷ 275 = 5."
+  },
+  {
+    "question": "Q71: 5 out of 2250 parts of earth is sulphur. What is the percentage of sulphur in earth?",
+    "options": {
+      "a": "11/50",
+      "b": "2/9",
+      "c": "1/45",
+      "d": "2/45"
+    },
+    "answer": "b",
+    "explanation": "5 / 2250 = 0.002222... = 0.2222% = 1/45"
+  },
+  {
+    "question": "Q76: Two numbers A and B are such that the sum of 5% of A and 4% of B is two-thirds of the sum of 6% of A and 8% of B. Find the ratio A:B.",
+    "options": {
+      "a": "2:3",
+      "b": "1:1",
+      "c": "3:4",
+      "d": "4:3"
+    },
+    "answer": "d",
+    "explanation": "5% of A + 4% of B = (2/3)(6% of A + 8% of B) → Solving gives A:B = 4:3"
+  },
+  {
+    "question": "Q81: Find the percentage change in area if the length of a rectangle is increased by 10% and breadth is decreased by 20%.",
+    "options": {
+      "a": "12% decrease",
+      "b": "12% increase",
+      "c": "8% decrease",
+      "d": "8% increase"
+    },
+    "answer": "b",
+    "explanation": "Change = (100 + 10)(100 − 20)/100 = 110*80/100 = 88 → Decrease = 12%"
+  },
+  {
+    "question": "Q 86: In an election between two candidates, the winner received 1854 votes and the loser received 618 votes. What percentage of the total number of votes received by the two candidates went in favour of the winning candidate?",
+    "options": {
+      "a": "60",
+      "b": "75",
+      "c": "80",
+      "d": "70"
+    },
+    "answer": "b",
+    "explanation": "Total votes = 1854 + 618 = 2472; % to winner = (1854 / 2472) × 100 = 75%"
+  },
+  {
+    "question": "Q 91: If the price of a leather bag is increased by 15%, and then decreased by 15%, what will be the net percentage decrease in its price?",
+    "options": {
+      "a": "2.30%",
+      "b": "3.30%",
+      "c": "3.25%",
+      "d": "2.25%"
+    },
+    "answer": "d",
+    "explanation": "Net % change = (x – y – (xy)/100) = 15 – 15 – (15×15)/100 = -2.25%"
+  },
+  {
+    "question": "Q 96: The salary of a worker is first increased by 5% and then it is decreased by 5%. What is net change in his salary?",
+    "options": {
+      "a": "Increase in salary by 1%",
+      "b": "Decrease in salary by 0.25%",
+      "c": "No change in salary",
+      "d": "Decrease in salary by 1%"
+    },
+    "answer": "b",
+    "explanation": "Net % change = x – y – (xy/100) = 5 – 5 – 25/100 = –0.25%"
+  }
+]

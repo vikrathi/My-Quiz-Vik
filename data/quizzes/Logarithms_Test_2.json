@@ -1,0 +1,222 @@
+[
+  {
+    "question": "If log₁₀ a = p and log₁₀ b = q, then what is log₁₀ (a²/b²) equal to?",
+    "options": {
+      "a": "p² + q²",
+      "b": "p² − q²",
+      "c": "p²q²",
+      "d": "p²/q²"
+    },
+    "answer": "a",
+    "explanation": "Given log₁₀a = p and log₁₀b = q, then:\nlog₁₀(a^p * b^q) = log₁₀a^p + log₁₀b^q = p log₁₀a + q log₁₀b = p² + q²."
+  },
+  {
+    "question": "The value of log₅ ((125 × 625) /25) is equal to",
+    "options": {
+      "a": "725",
+      "b": "5",
+      "c": "3125",
+      "d": "6"
+    },
+    "answer": "b",
+    "explanation": "log₅((125 × 625) / 25) = log₅(5³ × 5⁴ / 5²) = log₅(5⁵) = 5"
+  },
+  {
+    "question": "If log 2 = x, log 3 = y and log 7 = z, then the value of log (4 × ∛63) is",
+    "options": {
+      "a": "2x + y + z/3",
+      "b": "2x + 2/3 y + 1/3 z",
+      "c": "2x − 2/3 y + 1/3 z",
+      "d": "−2x + 2/3 y + 1/3 z"
+    },
+    "answer": "b",
+    "explanation": "log(4 × ∛63) = log(2²) + 1/3 log(7 x 9) = 2x + 1/3 (log 7 + log 9) = 2x + 1/3 (z + 2y) = 2x + 2/3 y + 1/3 z"
+  },
+  {
+    "question": "If log₁₀ x + log₁₀ 5 = 2, then x equals",
+    "options": {
+      "a": "15",
+      "b": "20",
+      "c": "25",
+      "d": "5"
+    },
+    "answer": "b",
+    "explanation": "log₁₀ (x × 5) = 2 ⇒ x × 5 = 100 ⇒ x = 20"
+  },
+  {
+    "question": "What is the value of [log₁₀ (5 log₁₀ 100)]²?",
+    "options": {
+      "a": "1",
+      "b": "2",
+      "c": "10",
+      "d": "25"
+    },
+    "answer": "a",
+    "explanation": "log₁₀ 100 = 2 ⇒ 5 log₁₀ 100 = 10 ⇒ log₁₀ 10 = 1 ⇒ (log₁₀ 10)² = 1² = 1"
+  },
+  {
+    "question": "If logₓ 4 = 0.4, then the value of x is",
+    "options": {
+      "a": "1",
+      "b": "4",
+      "c": "16",
+      "d": "32"
+    },
+    "answer": "d",
+    "explanation": "logₓ4 = 0.4 ⇒ log₄x = 1 / 0.4 = 2.5 ⇒ x = 4^2.5 = 2⁵ = 32."
+  },
+  {
+    "question": "If log 27 = 1.431, then the value of log 9 is",
+    "options": {
+      "a": "0.934",
+      "b": "0.945",
+      "c": "0.954",
+      "d": "0.958"
+    },
+    "answer": "c",
+    "explanation": "log 27 = log (3³) = 3 log 3 ⇒ log 3 = 1.431 / 3 = 0.477 ⇒ log 9 = log(3²) = 2 × 0.477 = 0.954"
+  },
+  {
+    "question": "If log₁₀ 2 = 0.3010, the value of log₁₀ 5 is",
+    "options": {
+      "a": "0.3241",
+      "b": "0.6911",
+      "c": "0.6990",
+      "d": "0.7525"
+    },
+    "answer": "c",
+    "explanation": "log₁₀ 2 + log₁₀ 5 = log₁₀ 10 = 1 ⇒ log₁₀ 5 = 1 − 0.3010 = 0.6990"
+  },
+  {
+    "question": "The logarithm of 0.0625 to the base 2 is",
+    "options": {
+      "a": "−4",
+      "b": "−2",
+      "c": "0.25",
+      "d": "0.5"
+    },
+    "answer": "a",
+    "explanation": "0.0625 = 1/16 = 2⁻⁴ ⇒ log₂ (0.0625) = −4"
+  },
+  {
+    "question": "If log₁₀ 2 = 0.3010 and log₁₀ 7 = 0.8451, then the value of log₁₀ 2.8 is",
+    "options": {
+      "a": "0.4471",
+      "b": "1.4471",
+      "c": "2.4471",
+      "d": "None of these"
+    },
+    "answer": "a",
+    "explanation": "2.8 = 2 × 1.4 = 2 × (7/5) ⇒ log₁₀ 2.8 = log₁₀ 2 + log₁₀ 7 − log₁₀ 5 = 0.3010 + 0.8451 − 0.6990 = 0.4471"
+  },
+  {
+    "question": "If log 2 = 0.30103, then the number of digits in 5²⁰ is",
+    "options": {
+      "a": "14",
+      "b": "16",
+      "c": "18",
+      "d": "25"
+    },
+    "answer": "a",
+    "explanation": "log(5²⁰) = 20 × log 5 = 20 × (1 − log 2) = 20 × (1 − 0.30103) = 20 × 0.69897 = 13.9794 ⇒ Digits = ⌊13.9794⌋ + 1 = 14"
+  },
+  {
+    "question": "The number of digits in 4⁹ × 5¹⁷, when expressed in usual form, is",
+    "options": {
+      "a": "16",
+      "b": "17",
+      "c": "18",
+      "d": "19"
+    },
+    "answer": "c",
+    "explanation": "4⁹ × 5¹⁷ = 2¹⁸ × 5¹⁷ = 10¹⁷ × 2 = 2 × 10¹⁷ ⇒ Number has 18 digits"
+  },
+  {
+    "question": "If a = b² = c³ = d⁴, then the value of log a (abcd) would be",
+    "options": {
+      "a": "logₐ 1 + log₂ 2 + log₃ 3 + log₄ 4",
+      "b": "logₐ 24",
+      "c": "1 + 1/2 + 1/3 + 1/4",
+      "d": "1 + 1/2! + 1/3! + 1/4!"
+    },
+    "answer": "c",
+    "explanation": "logₐ (abcd) = logₐ a + logₐ b + logₐ c + logₐ d = 1 + (1/2) + (1/3) + (1/4)"
+  },
+  {
+    "question": "The value of log₂ log₂ log₃ log₃ 27³ is",
+    "options": {
+      "a": "0",
+      "b": "1",
+      "c": "2",
+      "d": "3"
+    },
+    "answer": "a",
+    "explanation": "27³ = 3⁹ ⇒ log₃ 3⁹ = 9 ⇒ log₃ 9 = 2 ⇒ log₂ 2 = 1 ⇒ log₂ 1 = 0 ⇒ Final answer = 0"
+  },
+  {
+    "question": "log₁₀ 26/51 + log₁₀ 119/91 - log₁₀ 13/32 - log₁₀ 64/39 is equal to",
+    "options": {
+      "a": "0",
+      "b": "1",
+      "c": "2",
+      "d": "3"
+    },
+    "answer": "a",
+    "explanation": "log₁₀(26/51) + log₁₀(119/91) – log₁₀(13/32) – log₁₀(64/39) = log₁₀[(26 × 119) / (51 × 91)] – log₁₀[(13 × 64) / (32 × 39)] = log₁₀ 2/3 - log₁₀ 2/3 = 0"
+  },
+  {
+    "question": "If log₁₀5 + log₁₀(5x + 1) = log₁₀(x + 5) + 1, then x is equal to",
+    "options": {
+      "a": "1",
+      "b": "3",
+      "c": "5",
+      "d": "10"
+    },
+    "answer": "b",
+    "explanation": "log₁₀(5 + log₁₀(5x + 1)) = log₁₀(x + 5) ⇒ log₁₀[5 + log₁₀(5x + 1)] = log₁₀(x + 5) ⇒ 5 + log₁₀(5x + 1) = x + 5 ⇒ log₁₀(5x + 1) = x ⇒ 5x + 1 = 10ˣ ⇒ x = 3."
+  },
+  {
+    "question": "If logₐ (4) = 1/4, then a is equal to",
+    "options": {
+      "a": "16",
+      "b": "64",
+      "c": "128",
+      "d": "256"
+    },
+    "answer": "d",
+    "explanation": "logₐ (4) = 1/4 ⇒ 4 = a^(1/4) ⇒ a = 4^4 = 256"
+  },
+  {
+    "question": "log(a²/bc) +log(b²/ac) + log(c²/ab)] is equal to",
+    "options": {
+      "a": "0",
+      "b": "1",
+      "c": "2",
+      "d": "abc"
+    },
+    "answer": "a",
+    "explanation": "log(a² / bc) + log(b² / ac) + log(c² / ab) = log[(a²b²c²) / (abc)²] = log(1) = 0."
+  },
+  {
+    "question": "If log₁₀(125) + log₁₀(8) = x, then x is equal to",
+    "options": {
+      "a": "1/3",
+      "b": "-3",
+      "c": "0.064",
+      "d": "3"
+    },
+    "answer": "d",
+    "explanation": "log₁₀(125 × 8) = log₁₀(1000) = 3"
+  },
+  {
+    "question": "The value of (log₃ 4)(log₄ 5)(log₅ 6)(log₆ 7)(log₇ 8)(log₈ 9) is",
+    "options": {
+      "a": "2",
+      "b": "7",
+      "c": "8",
+      "d": "33"
+    },
+    "answer": "a",
+    "explanation": "Use the property logₐ b × log_b c = logₐ c. Collapsing the chain gives log₃ 9 = 2."
+  }
+]

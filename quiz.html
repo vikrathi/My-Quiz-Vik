@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Quiz</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="main-content">
+    <button id="backBtn" class="back-button">← Back to Main Quiz Page</button>
+
+    <h2 id="testName">Loading Quiz...</h2>
+
+    <!-- Question tracker -->
+    <div id="tracker"></div>
+
+    <!-- Quiz body -->
+    <div id="quizContainer" style="display:none;">
+      <div id="questionBox"></div>
+      <ul id="optionsList"></ul>
+      <div id="resultBox"></div>
+    </div>
+  </div>
+
+  <script src="js/quiz.js" defer></script>
+</body>
+</html>

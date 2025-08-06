@@ -1,0 +1,222 @@
+[
+  {
+    "question": "The sum of the squares of two positive integers is 130 and the difference of their squares is 32. The sum of the numbers is",
+    "options": {
+      "a": "13",
+      "b": "14",
+      "c": "15",
+      "d": "16"
+    },
+    "answer": "d",
+    "explanation": "Let x and y be the positive integers. Given x² + y² = 130 and x² − y² = 32. Adding the two equations: 2x² = 162 ⇒ x² = 81 ⇒ x = 9. Subtracting: 2y² = 98 ⇒ y² = 49 ⇒ y = 7. Hence, the sum of the numbers is 9 + 7 = 16."
+  },
+  {
+    "question": "What is the sum of the squares of the digits from 1 to 9?",
+    "options": {
+      "a": "105",
+      "b": "260",
+      "c": "285",
+      "d": "385"
+    },
+    "answer": "c",
+    "explanation": "Sum of squares 1² + 2² + ... + 9² = 285"
+  },
+  {
+    "question": "What is the largest number that will divide both 288 and 468 without leaving any remainder?",
+    "options": {
+      "a": "39",
+      "b": "36",
+      "c": "72",
+      "d": "18"
+    },
+    "answer": "b",
+    "explanation": "HCF(288, 468) = 2²·3² = 36."
+  },
+  {
+    "question": "If x is an odd integer, then which of the following is true?",
+    "options": {
+      "a": "5x - 2 is even",
+      "b": "5x^2 + 2 is odd",
+      "c": "5x^2 + 3 is odd",
+      "d": "None of these"
+    },
+    "answer": "b",
+    "explanation": "x odd ⇒ x² odd ⇒ 5x² odd ⇒ 5x² + 2 is odd."
+  },
+  {
+    "question": "Which of the following is divisible by 11?",
+    "options": {
+      "a": "33124",
+      "b": "42647",
+      "c": "45629",
+      "d": "58243"
+    },
+    "answer": "b",
+    "explanation": "For 42647: (4+6+7) − (2+4) = 11 ⇒ divisible by 11."
+  },
+  {
+    "question": "(9⁶ + 1) when divided by 8, would leave a remainder of",
+    "options": {
+      "a": "0",
+      "b": "1",
+      "c": "2",
+      "d": "3"
+    },
+    "answer": "c",
+    "explanation": "9⁶ − 1 is divisible by 8 ⇒ (9⁶ + 1) ÷ 8 leaves remainder 2."
+  },
+  {
+    "question": "When 2^256 is divided by 17, the remainder would be",
+    "options": {
+      "a": "1",
+      "b": "14",
+      "c": "16",
+      "d": "3"
+    },
+    "answer": "a",
+    "explanation": "When n is even, (x^n - a^n) is divisible by (x + a). Now, 256 = (24)64 = (16)64, .. (16^64 − 14) is divisible by (16 + 1). ⇒ (16^64 − 1) is divisible by 17. ⇒ (2^256 − 1) is divisible by 17. On dividing 2^256 by 17, we get 1 as remainder."
+  },
+  {
+    "question": "How many zeros will be required to number the pages of a book containing 1000 pages?",
+    "options": {
+      "a": "168",
+      "b": "184",
+      "c": "192",
+      "d": "216"
+    },
+    "answer": "c",
+    "explanation": "The pages of the book may be divided into 10 groups: (1-100), (101 - 200), (201 - 300),.. 901 - 1000). Clearly, for the first group, one needs 11 zeros. For second to ninth groups, one needs 20 zeros each. For the tenth group, one needs 21 zeros. So, total number of zeros required = 11 + 8 x 20 + 21 = 192."
+  },
+  {
+    "question": "The digit in the unit's place of the number represented by (7^95 - 3^58) is",
+    "options": {
+      "a": "2",
+      "b": "3",
+      "c": "5",
+      "d": "4"
+    },
+    "answer": "d",
+    "explanation": "7^95 = (7^4)^23 x 7^3 = 1 x 3 = 3 is unit digit. 3^58 = (3^4)^14 x 3^2 = 1 x 9 = 9 is unit digit. .. 3 - 9 = 4 is the answer."
+  },
+  {
+    "question": "The number of zeros at the end of 99! is",
+    "options": {
+      "a": "2",
+      "b": "12",
+      "c": "22",
+      "d": "32"
+    },
+    "answer": "c",
+    "explanation": "Number of zeros in 99! = ⌊99/5⌋ + ⌊99/25⌋ = 19 + 3 = 22."
+  },
+  {
+    "question": "In the following sum, '?' stands for which digit? ? + 1? + 2? + ?3 + ?1 = 21?",
+    "options": {
+      "a": "4",
+      "b": "6",
+      "c": "8",
+      "d": "9"
+    },
+    "answer": "c",
+    "explanation": "Let the required digit be x. Then x + 1x + 2x + x3 + x1 = 21x ⇒ 19x + 3 = 22x ⇒ 22x = 210 - 34 = 176 ⇒ x = 8. Hence, the required digit is 8."
+  },
+  {
+    "question": "The product of two numbers is 231 and one number is 21. What is the second number?",
+    "options": {
+      "a": "31",
+      "b": "7",
+      "c": "11",
+      "d": "21"
+    },
+    "answer": "c",
+    "explanation": "Ist x IInd = 231. 21 x x = 231. ⇒ x = 11."
+  },
+  {
+    "question": "If p is a prime number greater than 3, then (p² - 1) is always divisible by",
+    "options": {
+      "a": "6 but not 12",
+      "b": "12 but not 24",
+      "c": "24",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "p = 5 ⇒ (p^2 - 1) = (25 - 1) = 24, which is divisible by 24. p = 7 ⇒ (p^2 - 1) = (49 - 1) = 48, which is divisible by 24. p = 11 ⇒ (p^2 - 1) = (121 - 1) = 120, which is divisible by 24. Hence, (p^2 - 1) is always divisible by 24."
+  },
+  {
+    "question": "What is the sum of all natural numbers between 1 and 100 which are multiples of 7?",
+    "options": {
+      "a": "735",
+      "b": "675",
+      "c": "745",
+      "d": "705"
+    },
+    "answer": "a",
+    "explanation": "The numbers are 7 x 1, 7 x 2, .. 7 x 14. .. 7(1 + 2 ... 14) = 7 x 14 x 15 / 2 = 49 x 15 = 735."
+  },
+  {
+    "question": "If (a^2 - b^2)/(a + b) = 25, then (a + b) = ?",
+    "options": {
+      "a": "30",
+      "b": "25",
+      "c": "125",
+      "d": "150"
+    },
+    "answer": "b",
+    "explanation": "We know a^2 - b^2 = (a - b)(a + b). So (a^2 - b^2) - (a + b) = 25 ⇒ (a - b)(a + b) - (a + b) = 25 ⇒ (a + b)((a - b) - 1) = 25. (Given answer: 25)."
+  },
+  {
+    "question": "Two consecutive even positive integers, sum of the squares of which is 1060, are",
+    "options": {
+      "a": "12 and 14",
+      "b": "20 and 22",
+      "c": "22 and 24",
+      "d": "15 and 18"
+    },
+    "answer": "c",
+    "explanation": "Let, the two consecutive even numbers are a and (a + 2), respectively. According to question, a^2 + (a + 2)^2 = 1060 ⇒ a^2 + 4a + 4 + a^2 = 1060 ⇒ 2a^2 + 4a - 1056 = 0 ⇒ a^2 + 2a - 528 = 0 ⇒ a^2 + 24a - 22a - 528 = 0 ⇒ a(a + 24) - 22(a + 24) = 0 ⇒ (a - 22)(a + 24) = 0 ⇒ a = -24, 22."
+  },
+  {
+    "question": "A number divided by 13 leaves a remainder 1 and if the quotient, thus obtained, is divided by 5, we get a remainder of 3. What will be the remainder if the number is divided by 65?",
+    "options": {
+      "a": "16",
+      "b": "18",
+      "c": "28",
+      "d": "40"
+    },
+    "answer": "d",
+    "explanation": "The number is of the form (13k + 1), where k is of the form (5m + 3). ⇒ Number = 13k + 1 = 13(5m + 3) + 1 = 65m + 40. Clearly when the number is divided by 65, we get 40 as remainder."
+  },
+  {
+    "question": "What least number must be added to 100 to make it exactly divisible by 6?",
+    "options": {
+      "a": "2",
+      "b": "4",
+      "c": "6",
+      "d": "8"
+    },
+    "answer": "a",
+    "explanation": "As 6 x 17 = 102. 2 must be added, Hence option (a) is the answer."
+  },
+  {
+    "question": "The difference of a number consisting of two digits and the number formed by interchanging the digits is always divisible by",
+    "options": {
+      "a": "5",
+      "b": "7",
+      "c": "9",
+      "d": "11"
+    },
+    "answer": "c",
+    "explanation": "Let the ten's digit be x and the unit's digit be y. Then, (10x + y) - (10y + x) = 9x - 9y = 9(x - y), which is divisible by 9."
+  },
+  {
+    "question": "The least number of five digits which is exactly divisible by 88 is",
+    "options": {
+      "a": "10032",
+      "b": "10132",
+      "c": "10088",
+      "d": "10023"
+    },
+    "answer": "a",
+    "explanation": "The smallest five digit number is 10000. 10000 divided by 88 leaves remainder as 56. The least number divisible by 88 = 10000 + (88 - 56) = 10000 + 32 = 10032."
+  }
+]

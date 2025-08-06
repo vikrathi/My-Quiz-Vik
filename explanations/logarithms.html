@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Introduction to Logarithms</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fdfdfd;
+      color: #1f2937;
+      line-height: 1.6;
+      margin: 0;
+      padding: 2rem;
+    }
+    h1, h2, h3 {
+      color: #dc2626;
+    }
+    code {
+      background: #f3f4f6;
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background-color: #f3f4f6;
+    }
+    .note {
+      color: #6b7280;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <a href="../categories.html" class="back-link">← Back to Main Quiz Page</a>
+  <h1>Introduction to Logarithms</h1>
+
+  <h2>1. What is a Logarithm?</h2>
+  <p>If <code>a</code> is a positive real number (other than 1) and <code>a^m = x</code>, then <code>m</code> is the logarithm of <code>x</code> to the base <code>a</code>. We write it as:</p>
+  <p><code>m = logₐx</code></p>
+  <p>This means the value of <code>logₐx</code> is the exponent <code>m</code> such that <code>a^m = x</code>.</p>
+
+  <h3>Examples:</h3>
+  <ul>
+    <li><code>10^3 = 1000</code> ⇒ <code>log₁₀1000 = 3</code></li>
+    <li><code>3^4 = 81</code> ⇒ <code>log₃81 = 4</code></li>
+    <li><code>2^(-3) = 1/8</code> ⇒ <code>log₂(1/8) = -3</code></li>
+    <li><code>(0.1)^2 = 0.01</code> ⇒ <code>log₀.₁0.01 = 2</code></li>
+  </ul>
+
+  <h2>2. Properties of Logarithms</h2>
+  <ol>
+    <li><code>logₐ(xy) = logₐx + logₐy</code></li>
+    <li><code>logₐ(x/y) = logₐx - logₐy</code></li>
+    <li><code>logₐx = 1</code> if <code>x = a</code></li>
+    <li><code>logₐ1 = 0</code></li>
+    <li><code>logₐ(x^p) = p × logₐx</code></li>
+    <li><code>logₐx = 1 / logₓa</code></li>
+    <li><code>logₐx = logᵦx / logᵦa</code> (Change of Base Formula)</li>
+    <li><code>a^logₐx = x</code></li>
+    <li><code>logₐ(√[q]{x^p}) = (p/q) × logₐx</code></li>
+    <li><code>logₐx^p = (p/q) × logₐx</code></li>
+  </ol>
+
+  <p class="note">Remember: When the base is not mentioned, it's assumed to be 10 (common logarithm).</p>
+
+  <h2>3. Common Logarithms</h2>
+  <p>Logarithms to base 10 are known as <strong>common logarithms</strong>.</p>
+
+  <h2>4. Characteristic and Mantissa</h2>
+  <p>The logarithm of a number has two parts:</p>
+  <ul>
+    <li><strong>Characteristic:</strong> The integer part of the logarithm.</li>
+    <li><strong>Mantissa:</strong> The decimal (fractional) part of the logarithm.</li>
+  </ul>
+
+  <h3>Characteristic Rules:</h3>
+  <p><strong>Case I:</strong> If the number is greater than 1 → Characteristic is one less than the number of digits to the left of the decimal.</p>
+  <p><strong>Case II:</strong> If the number is less than 1 → Characteristic is negative and one more than the number of zeros after the decimal before the first significant digit. We use a bar to denote negative characteristics.</p>
+
+  <h3>Example Table:</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Number</th>
+        <th>Characteristic</th>
+        <th>Number</th>
+        <th>Characteristic</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>348.25</td>
+        <td>2</td>
+        <td>0.6173</td>
+        <td><span style="text-decoration: overline;">1</span></td>
+      </tr>
+      <tr>
+        <td>46.583</td>
+        <td>1</td>
+        <td>0.03125</td>
+        <td><span style="text-decoration: overline;">2</span></td>
+      </tr>
+      <tr>
+        <td>9.2193</td>
+        <td>0</td>
+        <td>0.00125</td>
+        <td><span style="text-decoration: overline;">3</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Mantissa</h3>
+  <p>The mantissa is found using a log table or a calculator and is always a positive decimal. It is independent of the position of the decimal point in the original number.</p>
+<a href="../categories.html" class="back-link">← Back to Main Quiz Page</a>
+</body>
+</html>

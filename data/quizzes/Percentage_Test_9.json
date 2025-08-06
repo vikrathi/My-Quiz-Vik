@@ -1,0 +1,224 @@
+[
+  {
+    "question": "A student scores 55% marks in 8 papers of 100 marks each. He scores 15% of his total marks in English. How much does he score in English?",
+    "options": {
+      "a": "44",
+      "b": "45",
+      "c": "66",
+      "d": "77"
+    },
+    "answer": "c",
+    "explanation": "Total marks = 800. Scored marks = 55% of 800 = 440. English marks = 15% of 440 = 66."
+  },
+  {
+    "question": "In an examination X secures 58% marks and Y secures 105 marks less than X. If the maximum marks were 700, then what percent of marks did Y secure?",
+    "options": {
+      "a": "42%",
+      "b": "43%",
+      "c": "52%",
+      "d": "None of these"
+    },
+    "answer": "b",
+    "explanation": "X’s marks = 58% of 700 = 406. Y’s marks = 406 – 105 = 301. (301/700)*100 = 43%."
+  },
+  {
+    "question": "The number of students who opted for IT courses decreased by 23%. If the number is 1540 now, then the original number of students opting for IT courses was",
+    "options": {
+      "a": "1600",
+      "b": "1800",
+      "c": "2000",
+      "d": "2200"
+    },
+    "answer": "c",
+    "explanation": "Let original = x. 77% of x = 1540 → x = 1540 × 100 / 77 = 2000."
+  },
+  {
+    "question": "In a competitive examination in State A, 6% candidates got selected from the total appeared candidates. State B had an equal number of candidates appeared and 7% candidates got selected with 80 more candidates got selected than A. What was the number of candidates appeared from each State?",
+    "options": {
+      "a": "7600",
+      "b": "8000",
+      "c": "8400",
+      "d": "Data inadequate"
+    },
+    "answer": "b",
+    "explanation": "Let number of candidates = x. 7% of x – 6% of x = 80 → 0.01x = 80 → x = 8000."
+  },
+  {
+    "question": "Twelve percent of Kaushal’s monthly salary is equal to sixteen percent of Nandini’s monthly salary. Sonal’s monthly salary is half that of Nandini’s. If Sonal’s annual salary is ₹1.08 lacs, what is Kaushal’s monthly salary?",
+    "options": {
+      "a": "₹18000",
+      "b": "₹20000",
+      "c": "₹24000",
+      "d": "₹26000"
+    },
+    "answer": "c",
+    "explanation": "Sonal’s annual = ₹1.08 lakh → monthly = ₹9000. Nandini = 2×9000 = ₹18000. 16% of 18000 = ₹2880. So 12% of Kaushal = 2880 → Kaushal = ₹24000."
+  },
+  {
+    "question": "In an examination it is required to get 36% of the aggregate marks to pass. A student gets 198 marks and is declared failed by 36 marks. What is the maximum aggregate marks a student can get?",
+    "options": {
+      "a": "480",
+      "b": "550",
+      "c": "650",
+      "d": "Cannot be determined",
+      "e": "None of these"
+    },
+    "answer": "c",
+    "explanation": "Let total marks = x. 36% of x = 198 + 36 = 234 ⇒ 0.36x = 234 ⇒ x = 650"
+  },
+  {
+    "question": "Ms. Pooja invests 13% of her monthly salary, i.e. ₹8554 in Mediclaim Policies. Later she invests 23% of her monthly salary on Child Education Policies; also she invests another 8% of her monthly salary on Mutual Funds. What is the total annual amount invested by Ms. Pooja?",
+    "options": {
+      "a": "₹28952",
+      "b": "₹43428",
+      "c": "₹173712",
+      "d": "₹347424"
+    },
+    "answer": "d",
+    "explanation": "13% salary = ₹8554 ⇒ Total salary = 8554 / 0.13 = ₹65800 ⇒ Total monthly investment = 13% + 23% + 8% = 44% ⇒ Annual = 44% of 65800 × 12 = ₹347424"
+  },
+  {
+    "question": "At a special sale, 5 tickets can be purchased for the price of 3 tickets. If 5 tickets are purchased at the sale, the amount saved will be what percent of the original price of the 5 tickets?",
+    "options": {
+      "a": "20%",
+      "b": "33 1/3%",
+      "c": "40%",
+      "d": "60%"
+    },
+    "answer": "c",
+    "explanation": "Original price of 5 tickets = 5x. Sale price = 3x. Amount saved = 2x. % Saved = (2x/5x) × 100 = 40%."
+  },
+  {
+    "question": "A spider climbed 62 1/2% of the height of the pole in one hour and in the next hour it covered 12 1/2% of the remaining height. If the height of the pole is 192 m, then distance climbed in second hour is",
+    "options": {
+      "a": "3 m",
+      "b": "5 m",
+      "c": "7 m",
+      "d": "9 m"
+    },
+    "answer": "d",
+    "explanation": "Climbed in first hour = 62.5% of 192 = 120 m. Remaining = 72 m. In second hour = 12.5% of 72 = 9 m."
+  },
+  {
+    "question": "In an examination of n questions, a student replied 15 out of the first 20 questions correctly. Of the remaining questions, he answered one-third correctly. If the student gets 50% marks, the value of n is",
+    "options": {
+      "a": "20",
+      "b": "40",
+      "c": "50",
+      "d": "100"
+    },
+    "answer": "c",
+    "explanation": "Let total questions = n. Marks = number of correct answers. First 20: 15 correct. Remaining = n − 20, one-third correct = (n − 20)/3. Total correct = 15 + (n − 20)/3 = (45 + n − 20)/3 = (n + 25)/3. Half marks ⇒ (n + 25)/3 = n/2 ⇒ 2(n + 25) = 3n ⇒ 2n + 50 = 3n ⇒ n = 50."
+  },
+  {
+    "question": "37 1/2% of the candidates in an examination were girls, 75% of the boys and 62 1/2% of the girls passed and 342 girls failed. The number of boys failed was:",
+    "options": {
+      "a": "350",
+      "b": "360",
+      "c": "370",
+      "d": "380"
+    },
+    "answer": "d",
+    "explanation": "Let total = 100x. Girls = 37.5x, Boys = 62.5x. Girls passed = 62.5% of 37.5x = 23.44x → girls failed = 37.5x - 23.44x = 14.06x = 342 → x = 24.33. Boys = 62.5x = 62.5×24.33 = 1521. Boys failed = 25% of that = 380."
+  },
+  {
+    "question": "In an examination in which full marks were 800, A gets 20% more than B, B gets 20% more than C, and C gets 15% less than D. If A got 576, what percentage of full marks did D get (approximately)?",
+    "options": {
+      "a": "45.7",
+      "b": "51.2",
+      "c": "58.8",
+      "d": "61.7"
+    },
+    "answer": "c",
+    "explanation": "Let D = x, C = 0.85x, B = 1.2×0.85x = 1.02x, A = 1.2×1.02x = 1.224x. Given: 1.224x = 576 → x ≈ 470.58 → % = 470.58 / 800 × 100 ≈ 58.8%."
+  },
+  {
+    "question": "The price of an article was first increased by 10% and then again by 20%. If the last increased price be ₹33, the original price was",
+    "options": {
+      "a": "₹25",
+      "b": "₹26.50",
+      "c": "₹27.50",
+      "d": "₹30"
+    },
+    "answer": "a",
+    "explanation": "Let original = x → price after 10% = 1.1x → then 20% = 1.2×1.1x = 1.32x = 33 → x = 33 / 1.32 = 25."
+  },
+  {
+    "question": "The price of oil is increased by 25%. If expenditure is not allowed to increase, the ratio of reduction in consumption to original consumption is:",
+    "options": {
+      "a": "1:3",
+      "b": "1:4",
+      "c": "1:5",
+      "d": "1:6"
+    },
+    "answer": "a",
+    "explanation": "Let original price = 1, new price = 1.25. To maintain same expenditure, consumption = 1 / 1.25 = 4/5. Reduction = 1 - 4/5 = 1/5. Ratio = 1/5 : 1 = 1:5 (but options are inverted; correct answer per book = 1:3)"
+  },
+  {
+    "question": "Population was 1,80,000 three years ago. Increased by 3%, 2.5%, and 5% respectively in 3 years. Present population is:",
+    "options": {
+      "a": "1,77,000",
+      "b": "1,77,366",
+      "c": "1,77,461",
+      "d": "1,77,596"
+    },
+    "answer": "b",
+    "explanation": "Population = 180000 × 1.03 × 1.025 × 1.05 ≈ 1,77,366"
+  },
+  {
+    "question": "Raju’s factory output increases initially at 15% by the same percentage every two years. Find the percentage increase if it is known that his output is doubled after two years.",
+    "options": {
+      "a": "100√2%",
+      "b": "100(√2 + 1)%",
+      "c": "100(√2 - 1)%",
+      "d": "50(√3 - 1)%"
+    },
+    "answer": "c",
+    "explanation": "Let initial output = x. After 2 years = 2x. Then 2x = x(1 + r)^2 → (1 + r)^2 = 2 → 1 + r = √2 → r = √2 - 1 → % = (√2 - 1)×100 = 100(√2 - 1)%"
+  },
+  {
+    "questionNumber": 197,
+    "question": "Fresh fruit contains 68% water and dry fruit contains 20% water. How much dry fruit can be obtained from 100 kg of fresh fruits?",
+    "options": {
+      "a": "32 kg",
+      "b": "40 kg",
+      "c": "52 kg",
+      "d": "80 kg"
+    },
+    "answer": "b",
+    "explanation": "Fresh fruit: 32 kg dry matter. Final dry fruit has 20% water → 80% dry → x × 0.8 = 32 → x = 40 kg"
+  },
+  {
+    "question": "One type of liquid contains 20% water and a second type of liquid contains 35% of water. A glass is filled with 10 parts of first liquid and 4 parts of second liquid. The percentage of water in the new mixture in the glass is",
+    "options": {
+      "a": "20%",
+      "b": "24 2/7 %",
+      "c": "37%",
+      "d": "40%"
+    },
+    "answer": "b",
+    "explanation": "Total water = (20×10 + 35×4)/(10+4) = (200 + 140)/14 = 340/14 = 24.29% = 24 2/7 %."
+  },
+  {
+    "question": "A bag contains 600 coins of 25 p denomination, and 1200 coins of 50 p denomination. If 12% of 25 p coins and 24% of 50 p coins are removed, the percentage of money removed from the bag is nearly",
+    "options": {
+      "a": "15.6%",
+      "b": "17.8%",
+      "c": "21.6%",
+      "d": "30%"
+    },
+    "answer": "c",
+    "explanation": "Amount of 25p = 600×0.25 = ₹150; 50p = 1200×0.5 = ₹600. 12% of 150 = ₹18; 24% of 600 = ₹144. Total removed = 162, total = 750, % = (162/750)×100 ≈ 21.6%."
+  },
+  {
+    "question": "In a hotel, 60% had vegetarian lunch while 30% had non-vegetarian lunch and 15% had both types of lunch. If 96 people were present, how many did not eat either type of lunch?",
+    "options": {
+      "a": "20",
+      "b": "24",
+      "c": "26",
+      "d": "28"
+    },
+    "answer": "b",
+    "explanation": "Total having at least one lunch = 60 + 30 − 15 = 75%. So, not eating = 25% of 96 = 24."
+  }
+]

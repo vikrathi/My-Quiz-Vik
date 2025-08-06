@@ -1,0 +1,222 @@
+[
+  {
+    "question": "The average of odd numbers up to 100 is",
+    "options": {
+      "a": "49",
+      "b": "49.5",
+      "c": "50",
+      "d": "50.5"
+    },
+    "answer": "c",
+    "explanation": "There are 50 odd numbers up to 100. Their sum = 2500. Average = 2500 / 50 = 50."
+  },
+  {
+    "question": "The average of two numbers is XY. If one number is X, the other is",
+    "options": {
+      "a": "Y/2",
+      "b": "Y",
+      "c": "2XY-X",
+      "d": "X(Y-1)"
+    },
+    "answer": "c",
+    "explanation": "Total = 2XY. One number is X ⇒ Other = 2XY – X = X(2Y – 1). Option (c)."
+  },
+  {
+    "question": "The average of 27 numbers is zero. Out of them, how many may be greater than zero, at the most?",
+    "options": {
+      "a": "0",
+      "b": "15",
+      "c": "26",
+      "d": "20"
+    },
+    "answer": "c",
+    "explanation": "Sum must be 0 ⇒ max 26 can be positive, and 1 must be 0 or all others negative."
+  },
+  {
+    "question": "The average mark of 13 papers is 80. The average marks of the first 7 papers are 84 and that of the last 7 papers is 70. Find the marks obtained in the 7th paper.",
+    "options": {
+      "a": "28",
+      "b": "19",
+      "c": "40",
+      "d": "38"
+    },
+    "answer": "d",
+    "explanation": "Total = 13 × 80 = 1040. First 7 = 7 × 84 = 588, Last 7 = 7 × 70 = 490. So 7th paper is included in both groups ⇒ double-counted. Total of 13 = 588 + 490 – x ⇒ 1040 = 1078 – x ⇒ x = 38."
+  },
+  {
+    "question": "Ravi travels from City A to City B and from City B to City A in 4 hours. If the average speed of the total journey is 68.3 km/h, what is the distance between City A and City B?",
+    "options": {
+      "a": "273.2 km",
+      "b": "152.7 km",
+      "c": "136.6 km",
+      "d": "197.6 km"
+    },
+    "answer": "c",
+    "explanation": "Total distance = 68.3 × 4 = 273.2 km for both trips ⇒ one way = 273.2 ÷ 2 = 136.6 km."
+  },
+  {
+    "question": "Average of a, b and c is 11; average of c, d and e is 17; average of e and f is 22 and average of e and c is 17. What is the average of a, b, c, d, e and f?",
+    "options": {
+      "a": "47/3",
+      "b": "37/2",
+      "c": "33/2",
+      "d": "50/3"
+    },
+    "answer": "a",
+    "explanation": "a + b + c = 33 ------(1) \nc + d + e = 51 ------(2) \ne + f = 44 --------(3)\ne + c = 34 -------(4) \nAdd (1) , (2) and (3)  and subtract (4) gives a+b+c+d+e+f = 94\nAverage = 94 / 6 = 47/3"
+  },
+  {
+    "question": "Kunal bought 65 books for ₹1050 from one shop and 50 books for ₹1020 from another. What is the average price he paid per book?",
+    "options": {
+      "a": "18",
+      "b": "18.20",
+      "c": "24",
+      "d": "36.40"
+    },
+    "answer": "a",
+    "explanation": "Total money paid for 115 books = (1050 + 1020) = 2070.\nAverage price paid per book = 2070 / 115=18"
+  },
+  {
+    "question": "If the mean of 5 observations x, x+2, x+4, x+6 and x+8 is 11, then the mean of the last three observations is",
+    "options": {
+      "a": "11",
+      "b": "13",
+      "c": "15",
+      "d": "17"
+    },
+    "answer": "b",
+    "explanation": "5x + 20 = 55 → x = 7 so mean of last 3 observation = (11+13+15)/3 = 13"
+  },
+  {
+    "question": "The average of 4 positive integers is 59. The highest integer is 83 and the lowest integer is 29. The difference between the remaining two integers is 28. Which of the following integers is higher of the remaining two integers?",
+    "options": {
+      "a": "39",
+      "b": "48",
+      "c": "76",
+      "d": "83"
+    },
+    "answer": "c",
+    "explanation": "Sum of four integers = 59 × 4 = 236\nLet required integers be x and x - 28\nx + (x - 28) = 236 - (83 + 29) = 124 → 2x = 152 → x = 76"
+  },
+  {
+    "question": "The mean of 5 observations is 60, of 10 observations is 30 and the mean of 15 observations is 20. The mean of all the 30 observations is",
+    "options": {
+      "a": "20",
+      "b": "25",
+      "c": "30",
+      "d": "40"
+    },
+    "answer": "c",
+    "explanation": "Required Mean = (5x60+10x30+15x20)/(5+10+15)=900/30=30"
+  },
+  {
+    "question": "The average of 80 boys in a class is 15. The average age of a group of 15 boys in the class is 16 and the average age of another 25 boys in the class is 14. What is the average age of the remaining boys in the class?",
+    "options": {
+      "a": "14",
+      "b": "14.75",
+      "c": "15.25",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "Required average = (15 × 80 - (16 × 15 + 14 × 25)) / (80 - (15 + 25)) = (1200 - 590) / 40 = 610 / 40 = 15.25"
+  },
+  {
+    "question": "The sum of the three consecutive even numbers is 44 more than the average of these numbers. Which of the following is the third largest of these numbers?",
+    "options": {
+      "a": "16",
+      "b": "18",
+      "c": "24",
+      "d": "Cannot be determined"
+    },
+    "answer": "c",
+    "explanation": "Let the numbers be x, x+2, x+4\nAverage = (3x + 6)/3 = x + 2 → 2(x + 2) = 132 → x = 20\nLargest number = x + 4 = 24"
+  },
+  {
+    "question": "The average of five numbers is 306.4. The average of the first two numbers is 431 and the average of the last two numbers is 214.5. What is the third number?",
+    "options": {
+      "a": "52",
+      "b": "108",
+      "c": "321",
+      "d": "None of these"
+    },
+    "answer": "d",
+    "explanation": "Third number = 306.4 × 5 - (431 × 2 + 214.5 × 2) = 1532 - 1291 = 241"
+  },
+  {
+    "question": "The average weight of 45 students in a class is 52 kg. Five of them whose average weight is 48 kg leave the class and another 5 students whose average weight is 54 kg join the class. What is the new average weight (in kg) of the class?",
+    "options": {
+      "a": "157/3",
+      "b": "105/2",
+      "c": "158/3",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "Sum after replacement = (52 × 45 - 48 × 5 + 54 × 5) = 2370 kg\nNew average = 2370 / 45 = 158/3 kg "
+  },
+  {
+    "question": "The average age of a husband and wife at the time of their marriage was 25 years. A son was born to them two years after their marriage. The present average age of all three of them is 24 years. How many years is it since the couple got married?",
+    "options": {
+      "a": "5 years",
+      "b": "6 years",
+      "c": "8 years",
+      "d": "9 years"
+    },
+    "answer": "c",
+    "explanation": "Sum of the ages of husband and wife at the time of marriage = 25 × 2 = 50 years\nSum when their son was born = 50 + 2×2 = 54 years\nSum at present = 24 × 3 = 72 years → Age of son = (72 - 54)/3 = 6 years\nSo, the couple got married 6 + 2 = 8 years ago"
+  },
+  {
+    "question": "Mr. Joe's family consists of six people—himself, his wife and their four children. It is known that the average age of the family immediately after the birth of the first, second, third and fourth child was 16, 15, 16 and 15 years respectively. Find the age of Mr. Joe's eldest son if the present average age of the entire family is 16 years.",
+    "options": {
+      "a": "8 years",
+      "b": "12 years",
+      "c": "15 years",
+      "d": "16 years"
+    },
+    "answer": "b",
+    "explanation": "When first child was born → total age = 16 × 3 = 48\nSecond child → total age = 15 × 4 = 60\nEach of 3 members aged 4 years → Eldest son = 4\nThird child → total = 16 × 5 = 80\nEach of 4 members aged 5 → Eldest son = 4 + 5 = 9\nFourth child → total = 15 × 6 = 90\nEach of 5 members aged 2 → Eldest son = 9 + 2 = 11\nNow → 6 members total age = 16 × 6 = 96\nEach aged 1 → Eldest son = 11 + 1 = 12"
+  },
+  {
+    "question": "Average score of a class of 60 students, in an exam, was 43. Average score of the students who had passed is 52 and the average score of students who had failed is 16. How many failed the exam?",
+    "options": {
+      "a": "25",
+      "b": "20",
+      "c": "15",
+      "d": "18"
+    },
+    "answer": "c",
+    "explanation": "Let the student failed = a. Now 60 x 43 = (60-a) x 52 + a x 16. Solving for a gives a= 15"
+  },
+  {
+    "question": "A student has an average of 40 marks in four exams. How much should she score in the fifth exam so that her average across five exams is 45?",
+    "options": {
+      "a": "45",
+      "b": "60",
+      "c": "65",
+      "d": "90"
+    },
+    "answer": "c",
+    "explanation": "First 4 exams = 40×4 = 160\nRequired 5-exam total = 45×5 = 225\nRequired fifth score = 225 - 160 = 65"
+  },
+  {
+    "question": "The average of n numbers is 36. If each of 75% of the number is increased by 6 and each of the remaining numbers is decreased by 9, then the new average of the numbers is:",
+    "options": {
+      "a": "37.125",
+      "b": "33.75",
+      "c": "38.25",
+      "d": "36.25"
+    },
+    "answer": "c",
+    "explanation": "Net increase = 75% of 6n - 25% of 9n = 4.5n - 2.25n = 2.25n → Avg increase = 2.25n / n = 2.25\nNew average = 36 + 2.25 = 38.25"
+  },
+  {
+    "question": "The total number of students in class A and B is 96. The number of students in A is 40% more than that in B. The average weight (in kg) of the students in B is 50% more than that of the students in A. If the average weight of all the students in A and B taken together is 58 kg, then what is the average weight of the students in B?",
+    "options": {
+      "a": "72 kg",
+      "b": "60 kg",
+      "c": "48 kg",
+      "d": "66 kg"
+    },
+    "answer": "a",
+    "explanation": "Let B = x ⇒ A = 1.4x ⇒ total = 2.4x = 96 ⇒ x = 40 ⇒ B = 40, A = 56. Let A's avg = y ⇒ B's avg = 1.5y. (56y + 40×1.5y)/96 = 58 ⇒ y = 48 ⇒ B's avg = 72."
+  }
+]

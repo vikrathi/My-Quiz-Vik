@@ -1,0 +1,222 @@
+[
+  {
+    "question": "What is the sum of first 20 odd natural numbers?",
+    "options": {
+      "a": "100",
+      "b": "200",
+      "c": "300",
+      "d": "400"
+    },
+    "answer": "d",
+    "explanation": "The sum of the first n odd natural numbers is n^2. For n = 20, the sum = 20^2 = 400."
+  },
+  {
+    "question": "Which of the following numbers is divisible by 99?",
+    "options": {
+      "a": "60687",
+      "b": "84456",
+      "c": "44775",
+      "d": "31548"
+    },
+    "answer": "a",
+    "explanation": "99 = 9 × 11, by divisibility rules, correct option is identified"
+  },
+  {
+    "question": "(91 + 92 + 93 + .... + 110) is equal to",
+    "options": {
+      "a": "4020",
+      "b": "2010",
+      "c": "6030",
+      "d": "8040"
+    },
+    "answer": "b",
+    "explanation": "Sum from 91 to 110 = S110 − S90 = (110×111/2) − (90×91/2) = 2010."
+  },
+  {
+    "question": "Which of the numbers below is not divisible by 15?",
+    "options": {
+      "a": "123465",
+      "b": "234675",
+      "c": "234570",
+      "d": "384575"
+    },
+    "answer": "d",
+    "explanation": "All options end with 5 (divisible by 5); only 384575 has digit sum 32 (not divisible by 3) ⇒ not divisible by 15."
+  },
+  {
+    "question": "If m, n, o, p and q are integers, then m (n + o) (p-q) must be even when which of the following is even?",
+    "options": {
+      "a": "m",
+      "b": "p",
+      "c": "m + n",
+      "d": "n + p"
+    },
+    "answer": "a",
+    "explanation": "If m is even, m(n + o)(p − q) is even (product has an even factor)."
+  },
+  {
+    "question": "Let a and b be natural numbers. If a² + ab + a = 14 and b² + ab + b = 28, then (2a + b) equals",
+    "options": {
+      "a": "8",
+      "b": "9",
+      "c": "7",
+      "d": "10"
+    },
+    "answer": "a",
+    "explanation": "From a(3a + 1) = 14 and b(a + b + 1) = 28 ⇒ a = 2, b = 4 ⇒ 2a + b = 8."
+  },
+  {
+    "question": "If (12ⁿ + 1) is divisible by 13, then n is",
+    "options": {
+      "a": "1 only",
+      "b": "12 only",
+      "c": "any odd integer",
+      "d": "any even integer"
+    },
+    "answer": "c",
+    "explanation": "(x^n + a^n) is divisible by (x + a) when n is odd. .. (12^n + 1) is divisible by (12 + 1) i.e. 13 when n is odd."
+  },
+  {
+    "question": "7^6n - 6^6n, where n is an integer > 0, is divisible by",
+    "options": {
+      "a": "13",
+      "b": "127",
+      "c": "559",
+      "d": "All of these"
+    },
+    "answer": "d",
+    "explanation": "When n is even, (x^n - a^n) is divisible by both (x - a) as well as (x + a). Now, (7^6n − 6^6n) = [(7^3)^2n − (6^3)^2n] = [(343)^2n − (216)^2n]. .. (7^6n − 6^6n) is divisible by both (7 − 6) and (7 + 6) ⇒ (7^6n − 6^6n) is divisible by 13. And, [(343)^2n − (216)^2n] is divisible by both (343 − 216) and (343 + 216). (7^6n − 6^6n) is divisible by both 127 and 559."
+  },
+  {
+    "question": "Find the unit's digit in the sum of the fifth powers of the first 100 natural numbers.",
+    "options": {
+      "a": "0",
+      "b": "5",
+      "c": "8",
+      "d": "3"
+    },
+    "answer": "a",
+    "explanation": "Let N = 1^5 + 2^5 + 3^5 + .. + (100)^5. Then, N = (1^5 + 2^5 + 3^5 +.... 10^5) + (11^5 + 12^5 +.... 20^5) + (21^5 + 22^5 +.... 30^5) + ... + (91^5 + 92^5 + .... 100^5) = N1 + N2 + N3 + .... N10. Since each one of N1, N2, N3, ..... N10 has the same unit's digit of its terms, so unit's digit of each one of N1, N2,....., N10 is also the same. Unit's digit in N = 10 x Unit's digit of N1 = 0."
+  },
+  {
+    "question": "If x and y are two odd positive integers, which of the following is not an odd number?",
+    "options": {
+      "a": "xy",
+      "b": "x^(2y)",
+      "c": "(x + y)^y",
+      "d": "(xy)^y"
+    },
+    "answer": "c",
+    "explanation": "As odd + odd = even. In third option even raised to power any number will be even. Hence, 3rd option is the answer."
+  },
+  {
+    "question": "What will be the quotient when 2143 is divided by 38?",
+    "options": {
+      "a": "56",
+      "b": "55",
+      "c": "57",
+      "d": "54"
+    },
+    "answer": "a",
+    "explanation": "2143 = 38 x 56 + 15. ⇒ 56 is the quotient."
+  },
+  {
+    "question": "What least value must be given to n so that the number 6135n2 becomes divisible by 9?",
+    "options": {
+      "a": "1",
+      "b": "2",
+      "c": "3",
+      "d": "4"
+    },
+    "answer": "a",
+    "explanation": "6135n2 is divisible by 9 if (6 + 1 + 3 + 5 + n + 2) = (17 + n) is divisible by 9. This happens when the least value of n is 1."
+  },
+  {
+    "question": "How many 3-digit numbers are completely divisible by 4?",
+    "options": {
+      "a": "225",
+      "b": "224",
+      "c": "223",
+      "d": "222"
+    },
+    "answer": "a",
+    "explanation": "First 3 digit number divisible by 4 is 100 and last is 996. (996 - 100)/4 + 1 = 224 + 1 = 225 is the answer."
+  },
+  {
+    "question": "If n is any positive integer, 3^4n - 4^3n is always divisible by",
+    "options": {
+      "a": "7",
+      "b": "11",
+      "c": "17",
+      "d": "145"
+    },
+    "answer": "c",
+    "explanation": "Putting n = 1, we get (3^4n - 4^n) = (3^4 - 4^1) = (81 - 64) = 17, which is divisible by 17."
+  },
+  {
+    "question": "The sum of the perfect squares between 120 and 300 is",
+    "options": {
+      "a": "1204",
+      "b": "1024",
+      "c": "1296",
+      "d": "1400"
+    },
+    "answer": "d",
+    "explanation": "Perfect squares number between 120 and 300 = 121, 144, 169, 196, 225, 256 and 289. Sum of perfect squares between 120 and 300 = 121 + 144 + 169 + 196 + 225 + 256 + 289 = 1400."
+  },
+  {
+    "question": "If a + b + c = 0, (a + b)(b + c)(c + a) equals",
+    "options": {
+      "a": "ab(a+b)",
+      "b": "(a + b + c)²",
+      "c": "-abc",
+      "d": "a² + b² + c²"
+    },
+    "answer": "c",
+    "explanation": "a + b + c = 0 ⇒ (a + b)(b + c)(c + a) = (-c) x (-a) x (-b) = -(abc)."
+  },
+  {
+    "question": "If the sum of two numbers is 14 and their difference is 10. Find the product of these two numbers.",
+    "options": {
+      "a": "24",
+      "b": "22",
+      "c": "20",
+      "d": "18"
+    },
+    "answer": "a",
+    "explanation": "Let the numbers be a and b and a + b = 14 and a - b = 10. From Eqns. (i) and (ii) 2a = 24 ⇒ a = 12, b = 2. Product = 12 x 2 = 24."
+  },
+  {
+    "question": "The numbers 2272 and 875 are divided by a three-digit number N, giving the same remainder. The sum of the digits of N is",
+    "options": {
+      "a": "10",
+      "b": "11",
+      "c": "12",
+      "d": "13"
+    },
+    "answer": "a",
+    "explanation": "Clearly, (2272 - 875) = 1397, is exactly divisible by N. Now, 1397 = 11 x 127. : The required 3-digit number is 127, the sum of whose digits is 10."
+  },
+  {
+    "question": "Two positive numbers differ by 2001. On dividing the larger by the smaller, we get the quotient 9 and the remainder 41. What is the sum of the digits of the smaller number?",
+    "options": {
+      "a": "15",
+      "b": "11",
+      "c": "10",
+      "d": "14"
+    },
+    "answer": "d",
+    "explanation": "Let one number x. x + 2001 = x x 9 + 41. 8x = 1960. Second number = x. x = 245. Larger number = 245 + 2001 = 2246. Sum of its digits is 2 + 2 + 4 + 6 = 14."
+  },
+  {
+    "question": "The sum of a number consisting of two digits and the number formed by interchanging the digits is always divisible by",
+    "options": {
+      "a": "7",
+      "b": "9",
+      "c": "10",
+      "d": "11"
+    },
+    "answer": "d",
+    "explanation": "Let the ten's digit be x and the unit's digit be y. Then, (10x + y) + (10y + x) = 11(x + y), which is divisible by 11."
+  }
+]

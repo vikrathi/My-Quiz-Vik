@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Introduction to HCF and LCM</title>
+  <style>
+    :root{
+      --bg:#f7f7f7;
+      --fg:#2c3e50;
+      --card:#ffffff;
+      --muted:#555;
+      --accent:#1abc9c;
+    }
+    body{
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    h1,h2{
+      color: var(--fg);
+    }
+    h1{
+      margin-bottom: 10px;
+    }
+    section{
+      background: var(--card);
+      padding: 18px 22px;
+      margin-bottom: 22px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    ul{
+      margin-left: 20px;
+    }
+    code{
+      background: #eee;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .example{
+      border-left: 4px solid var(--accent);
+      background: #f0fffc;
+      padding: 10px 14px;
+      margin: 12px 0 4px;
+      border-radius: 6px;
+    }
+    .example h3{
+      margin: 0 0 6px;
+      font-size: 1rem;
+      color: #0d7662;
+    }
+    .note{
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 8px;
+    }
+    .formula{
+      background: #fff3cd;
+      border-left: 4px solid #ffcc00;
+      padding: 8px 12px;
+      border-radius: 6px;
+      margin: 12px 0;
+    }
+    details summary{
+      cursor: pointer;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <a href="../categories.html" class="back-link">← Back to Main Quiz Page</a>
+  <h1>Introduction to HCF and LCM</h1>
+  <section id="factors-multiples">
+    <h2>1. Factors and Multiples</h2>
+    <p>If a number <code>a</code> divides another number <code>b</code> exactly, we say <code>a</code> is a <b>factor</b> of <code>b</code>, and <code>b</code> is a <b>multiple</b> of <code>a</code>.</p>
+
+    <div class="example">
+      <h3>Example</h3>
+      <p>Since <code>3</code> divides <code>18</code> exactly, <code>3</code> is a factor of <code>18</code> and <code>18</code> is a multiple of <code>3</code>.</p>
+    </div>
+  </section>
+
+  <section id="hcf">
+    <h2>2. Highest Common Factor (HCF)</h2>
+    <p>The HCF (also called GCD or GCM) of two or more numbers is the greatest number that divides each of them exactly.</p>
+
+    <h3>Methods</h3>
+    <ul>
+      <li><b>Factorization Method:</b> Express each number as a product of primes and take the product of the least powers of the common primes.</li>
+      <li><b>Division (Euclidean) Method:</b> Repeatedly divide the previous divisor by the remainder until the remainder becomes 0. The last divisor is the HCF.</li>
+    </ul>
+
+    <p><b>For three (or more) numbers:</b> HCF of (HCF of any two numbers, third number).</p>
+
+    <div class="example">
+      <h3>Example (Factorization Method)</h3>
+      <p>Find HCF of <code>204, 1190, 1445</code>.</p>
+      <ul>
+        <li>204 = 2² × 3 × 17</li>
+        <li>1190 = 2 × 5 × 7 × 17</li>
+        <li>1445 = 5 × 17²</li>
+      </ul>
+      <p><b>HCF = 17</b> (common prime factor with smallest power).</p>
+    </div>
+
+    <div class="example">
+      <h3>Example (Division Method)</h3>
+      <p>Find HCF of <code>2923</code> and <code>3239</code>.</p>
+      <p>Using Euclidean algorithm (repeated division), the HCF is <b>79</b>.</p>
+    </div>
+  </section>
+
+  <section id="lcm">
+    <h2>3. Least Common Multiple (LCM)</h2>
+    <p>The LCM of given numbers is the least (smallest) positive integer that is divisible by each of them.</p>
+
+    <h3>Methods</h3>
+    <ul>
+      <li><b>Factorization Method:</b> Resolve each number into primes and take the product of the highest powers of all primes that appear.</li>
+      <li><b>Common Division (Short-cut) Method:</b> Arrange numbers in a row; at each step, divide by any prime that divides at least two numbers; continue until no common divisors exist besides 1. Multiply all divisors & the undivided numbers left to get the LCM.</li>
+    </ul>
+
+    <div class="example">
+      <h3>Example (Factorization Method)</h3>
+      <p>Find LCM of <code>15, 24, 35, 54</code>.</p>
+      <ul>
+        <li>15 = 3 × 5</li>
+        <li>24 = 2³ × 3</li>
+        <li>35 = 5 × 7</li>
+        <li>54 = 2 × 3³</li>
+      </ul>
+      <p><b>LCM = 2³ × 3³ × 5 × 7 = 7560</b>.</p>
+    </div>
+
+    <div class="example">
+      <h3>Example (Common Division Method)</h3>
+      <p>Find LCM of <code>45, 75, 90</code>.</p>
+      <p>LCM = <b>450</b> (divide successively by 3, 5, etc., as per the shortcut method).</p>
+    </div>
+  </section>
+
+  <section id="product-relation">
+    <h2>4. Product of Two Numbers</h2>
+    <div class="formula">
+      <code>Product of two numbers = HCF × LCM</code>
+    </div>
+
+    <div class="example">
+      <h3>Example</h3>
+      <p>Let the numbers be <code>42</code> and <code>12</code>. Product = 504. HCF = 6, so LCM = 504 / 6 = 84.</p>
+    </div>
+  </section>
+
+  <section id="coprimes">
+    <h2>5. Co-primes</h2>
+    <p>Two numbers are co-prime if their HCF is 1.</p>
+
+    <div class="example">
+      <h3>Example</h3>
+      <p><code>18</code> and <code>25</code> are co-prime since their HCF is 1.</p>
+    </div>
+  </section>
+
+  <section id="fractions">
+    <h2>6. HCF & LCM of Fractions</h2>
+    <ul>
+      <li><b>HCF of Fractions</b> = (HCF of numerators) ÷ (LCM of denominators)</li>
+      <li><b>LCM of Fractions</b> = (LCM of numerators) ÷ (HCF of denominators)</li>
+    </ul>
+
+    <div class="example">
+      <h3>Example (HCF of Fractions)</h3>
+      <p>For fractions <code>9/10, 12/25, 18/35, 21/40</code>:</p>
+      <ul>
+        <li>LCM of numerators (9, 12, 18, 21) = 3</li>
+        <li>HCF of denominators (10, 25, 35, 40) = 1400</li>
+      </ul>
+      <p><b>HCF of fractions = 3 / 1400</b>.</p>
+    </div>
+
+    <div class="example">
+      <h3>Example (LCM of Fractions)</h3>
+      <p>For fractions <code>2/3, 3/5, 5/6</code>:</p>
+      <ul>
+        <li>LCM of numerators (2, 3, 5) = 30</li>
+        <li>HCF of denominators (3, 5, 6) = 1</li>
+      </ul>
+      <p><b>LCM of fractions = 30 / 1 = 30</b>.</p>
+    </div>
+  </section>
+
+  <section id="decimals">
+    <h2>7. HCF & LCM of Decimal Fractions</h2>
+    <p>Make the number of decimal places the same (by appending zeros if needed). Ignore decimals and find HCF/LCM of the resulting integers, then place the decimal back.</p>
+
+    <div class="example">
+      <h3>Example</h3>
+      <p>Find HCF of <code>2.4, 3.6, 4.8</code>.</p>
+      <p>Convert to integers: <code>24, 36, 48</code>. HCF = 12. Put decimal back → <b>1.2</b>.</p>
+    </div>
+  </section>
+
+  <section id="compare-fractions">
+    <h2>8. Comparison of Fractions</h2>
+    <p>Find the LCM of denominators, convert each fraction to an equivalent fraction with this LCM, and compare numerators.</p>
+
+    <div class="example">
+      <h3>Example</h3>
+      <p>Which is largest among <code>7/10, 13/65, 31/40, 63/80</code>?</p>
+      <p>Converting (or comparing decimals) shows the largest is <b>7/10</b> (0.7).</p>
+    </div>
+  </section>
+
+  <section id="practice">
+    <h2>Quick Practice</h2>
+    <details>
+      <summary>1) LCM of 4, 5, 6, 7, 8</summary>
+      <p>Answer: <b>840</b></p>
+    </details>
+    <details>
+      <summary>2) LCM(91, 65, 56)</summary>
+      <p>Answer: <b>3640</b></p>
+    </details>
+    <details>
+      <summary>3) HCF of 2923 and 3239</summary>
+      <p>Answer: <b>79</b></p>
+    </details>
+    <details>
+      <summary>4) LCM of 15, 24, 35, 54</summary>
+      <p>Answer: <b>7560</b></p>
+    </details>
+    <details>
+      <summary>5) Product of two numbers is 726 and their HCF is 11. Find their LCM.</summary>
+      <p>Answer: <b>66</b></p>
+    </details>
+  </section>
+  <a href="../categories.html" class="back-link">← Back to Main Quiz Page</a>
+</body>
+</html>

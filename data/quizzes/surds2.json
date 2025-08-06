@@ -1,0 +1,223 @@
+[
+  {
+    "question": "√(50 + 20√6) = ?",
+    "options": {
+      "a": "√30 + 2√5",
+      "b": "5 + 2√6",
+      "c": "2√6 + √5",
+      "d": "3√6 + √2"
+    },
+    "answer": "a",
+    "explanation": "Let √(50 + 20√6) = √a + √b. Then a + b = 50 and 2√(ab) = 20√6 ⇒ ab = 600. Solving t² − 50t + 600 = 0 gives t = 20, 30. Hence √30 + √20 = √30 + 2√5."
+  },
+  {
+    "question": "(√5 + √3)^4 = ?",
+    "options": {
+      "a": "124 + 32√15",
+      "b": "64 + 16√15",
+      "c": "32 + 8√15",
+      "d": "256 + 64√15"
+    },
+    "answer": "a",
+    "explanation": "(√5 + √3)^2 = 8 + 2√15. Squaring again: (8 + 2√15)^2 = 64 + 32√15 + 60 = 124 + 32√15."
+  },
+  {
+    "question": "Rationalise: 1 / (√7 − √5) = ?",
+    "options": {
+      "a": "(√7 + √5) / 2",
+      "b": "(√7 + √5) / 12",
+      "c": "(√7 − √5) / 2",
+      "d": "(√7 + √5)"
+    },
+    "answer": "a",
+    "explanation": "Multiply numerator and denominator by (√7 + √5): 1/(√7 − √5) × (√7 + √5)/(√7 + √5) = (√7 + √5)/(7 − 5) = (√7 + √5)/2."
+  },
+  {
+    "question": "√(5 + 2√6) + √(5 − 2√6) = ?",
+    "options": {
+      "a": "2√3",
+      "b": "2√2",
+      "c": "√6",
+      "d": "3√2"
+    },
+    "answer": "a",
+    "explanation": "√(5 + 2√6) = √3 + √2 and √(5 − 2√6) = √3 − √2. Sum = 2√3."
+  },
+  {
+    "question": "(√3 + √2) / (√3 − √2) = ?",
+    "options": {
+      "a": "5 + 2√6",
+      "b": "5 − 2√6",
+      "c": "3 + 2√6",
+      "d": "2 + √6"
+    },
+    "answer": "a",
+    "explanation": "Multiply by conjugate: (√3 + √2)^2 / (3 − 2) = (3 + 2 + 2√6)/1 = 5 + 2√6."
+  },
+  {
+    "question": "Let x = √(6 + √(6 + √(6 + ...))). Find x.",
+    "options": {
+      "a": "3",
+      "b": "2",
+      "c": "√6",
+      "d": "√3"
+    },
+    "answer": "a",
+    "explanation": "x = √(6 + x) ⇒ x² − x − 6 = 0 ⇒ x = 3 (positive root)."
+  },
+  {
+    "question": "∛(2 + √5) + ∛(2 − √5) = ?",
+    "options": {
+      "a": "1",
+      "b": "2",
+      "c": "3",
+      "d": "0"
+    },
+    "answer": "a",
+    "explanation": "Let x = a + b with a³ = 2 + √5, b³ = 2 − √5, ab = ∛((2 + √5)(2 − √5)) = ∛(-1) = -1. Then x³ = 4 − 3x ⇒ x³ + 3x − 4 = 0. x = 1 satisfies it."
+  },
+  {
+    "question": "√(7 − 4√3) = ?",
+    "options": {
+      "a": "2 − √3",
+      "b": "√3 − 2",
+      "c": "√7 − 2√3",
+      "d": "√7 − √3"
+    },
+    "answer": "a",
+    "explanation": "Assume √(7 − 4√3) = √a − √b. Then a + b = 7 and 2√(ab) = 4√3 ⇒ ab = 12. Solving gives a = 4, b = 3 ⇒ 2 − √3."
+  },
+  {
+    "question": "Simplify: (√6 + √2) / (√6 − √2) = ?",
+    "options": {
+      "a": "2 + √3",
+      "b": "3 + √2",
+      "c": "4 + 2√3",
+      "d": "2 + 2√3"
+    },
+    "answer": "a",
+    "explanation": "((√6 + √2)^2) / (6 − 2) = (6 + 2 + 2√12)/4 = (8 + 4√3)/4 = 2 + √3."
+  },
+  {
+    "question": "(√5 − √2)^2 + (√5 + √2)^2 = ?",
+    "options": {
+      "a": "14",
+      "b": "7",
+      "c": "10",
+      "d": "28"
+    },
+    "answer": "a",
+    "explanation": "(a − b)^2 + (a + b)^2 = 2(a^2 + b^2) = 2(5 + 2) = 14."
+  },
+  {
+    "question": "√(49/121) + ∛(27/125) = ?",
+    "options": {
+      "a": "68/55",
+      "b": "35/11",
+      "c": "7/11 + 3/5",
+      "d": "61/55"
+    },
+    "answer": "a",
+    "explanation": "√(49/121) = 7/11, ∛(27/125) = 3/5 = 33/55. 7/11 = 35/55 ⇒ total = 68/55."
+  },
+  {
+    "question": "Solve for x: √(x + 6) − √(x − 3) = 3",
+    "options": {
+      "a": "3",
+      "b": "6",
+      "c": "9",
+      "d": "0"
+    },
+    "answer": "a",
+    "explanation": "Let a = √(x + 6), b = √(x − 3), a − b = 3. After squaring and simplifying: x = 3 (valid)."
+  },
+  {
+    "question": "Evaluate: √(18 + 12√2) = ?",
+    "options": {
+      "a": "2√3 + √6",
+      "b": "3√2 + √3",
+      "c": "3√2 + 2√3",
+      "d": "√12 + √6"
+    },
+    "answer": "a",
+    "explanation": "Assume √(18 + 12√2) = √a + √b. a + b = 18, 2√(ab) = 12√2 ⇒ ab = 72. Solve t² − 18t + 72 = 0 ⇒ t = 12, 6 ⇒ √12 + √6 = 2√3 + √6."
+  },
+  {
+    "question": "Simplify: (√8 + √18) / √2 = ?",
+    "options": {
+      "a": "5",
+      "b": "4 + 3√2",
+      "c": "2 + 3√2",
+      "d": "3 + 2√2"
+  },
+    "answer": "a",
+    "explanation": "√8 = 2√2 and √18 = 3√2, so numerator = 5√2. Dividing by √2 gives 5."
+}
+,
+  {
+    "question": "Rationalise: 1 / (∛2 − 1) = ?",
+    "options": {
+      "a": "∛4 + ∛2 + 1",
+      "b": "∛4 + 1 − ∛2",
+      "c": "(∛4 + ∛2 + 1) / (2 − 1)",
+      "d": "∛4 − ∛2 + 1"
+    },
+    "answer": "a",
+    "explanation": "Use (a − b)(a² + ab + b²) = a³ − b³. Multiply top and bottom by (∛4 + ∛2 + 1); denominator becomes 2 − 1 = 1."
+  },
+  {
+    "question": "If x = √(2 + √(2 + √(2 + ...))), then x = ?",
+    "options": {
+      "a": "2",
+      "b": "1",
+      "c": "√2",
+      "d": "3/2"
+    },
+    "answer": "a",
+    "explanation": "x = √(2 + x) ⇒ x² − x − 2 = 0 ⇒ x = 2 (positive root)."
+  },
+  {
+    "question": "Simplify: (√27 + √12) / √3 = ?",
+    "options": {
+      "a": "5",
+      "b": "3",
+      "c": "4",
+      "d": "6"
+    },
+    "answer": "a",
+    "explanation": "√27 = 3√3, √12 = 2√3 ⇒ (3√3 + 2√3)/√3 = 5."
+  },
+  {
+    "question": "Evaluate: √(2) (√(3) + √(6)) = ?",
+    "options": {
+      "a": "√6 + 2√3",
+      "b": "√6 + √12",
+      "c": "√6 + 2√3",
+      "d": "2 + √6"
+    },
+    "answer": "c",
+    "explanation": "√2·√3 = √6, √2·√6 = √12 = 2√3 ⇒ total = √6 + 2√3."
+  },
+  {
+    "question": "∛(9 + 4√5) + ∛(9 − 4√5) = ?",
+    "options": {
+      "a": "3",
+      "b": "2",
+      "c": "1",
+      "d": "0"
+    },
+    "answer": "a",
+    "explanation": "Let x = a + b, a³ = 9 + 4√5, b³ = 9 − 4√5 ⇒ a³ + b³ = 18, ab = 1. Then x³ = 18 + 3x ⇒ x³ − 3x − 18 = 0. x = 3 fits."
+  },
+  {
+    "question": "Simplify: (√7 + √2)^2 − (√7 − √2)^2 = ?",
+    "options": {
+      "a": "4√14",
+      "b": "2√14",
+      "c": "8√14",
+      "d": "14"
+    },
+    "answer": "a",
+    "explanation": "Using (a + b)^2 − (a − b)^2 = 4ab. Here a = √7, b = √2 ⇒ 4√14."
+  }
+]

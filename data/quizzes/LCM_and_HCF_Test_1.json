@@ -1,0 +1,222 @@
+[
+  {
+    "question": "Find the LCM of 15, 24, 35 and 54.",
+    "options": {
+      "a": "5670",
+      "b": "7560",
+      "c": "7650",
+      "d": "6570"
+    },
+    "answer": "b",
+    "explanation": "15 = 3 × 5, 24 = 2 × 2 × 2 × 3, 35 = 7 × 5, 54 = 2 × 3 × 3 × 3. LCM = 2 × 2 × 2 × 3 × 3 × 3 × 5 × 7 = 7560."
+  },
+  {
+    "question": "The HCF of 2923 and 3239 is",
+    "options": {
+      "a": "37",
+      "b": "47",
+      "c": "73",
+      "d": "79"
+    },
+    "answer": "d",
+    "explanation": "Using the Euclidean algorithm, the HCF of 2923 and 3239 is 79."
+  },
+  {
+    "question": "The HCF of 2⁴ × 3² × 5³ ×7, 2³ × 3³ × 5² × 7² and 3 × 5 × 7 × 11 is",
+    "options": {
+      "a": "105",
+      "b": "1155",
+      "c": "2310",
+      "d": "27720"
+    },
+    "answer": "a",
+    "explanation": "HCF = product of lowest powers of common primes = 3 × 5 × 7 = 105."
+  },
+  {
+    "question": "The HCF of 2923 and 3239 is",
+    "options": {
+      "a": "37",
+      "b": "47",
+      "c": "73",
+      "d": "79"
+    },
+    "answer": "d",
+    "explanation": "By Euclid’s algorithm, HCF = 79."
+  },
+  {
+    "question": "The product of two numbers is 726 and their HCF is 11, then their LCM is:",
+    "options": {
+      "a": "58",
+      "b": "68",
+      "c": "66",
+      "d": "76"
+    },
+    "answer": "c",
+    "explanation": "LCM = Product / HCF = 726 / 11 = 66."
+  },
+  {
+    "question": "The HCF and LCM of two numbers are 5 and 175 respectively. If the ratio of the two numbers is 5:7, the larger number is",
+    "options": {
+      "a": "35",
+      "b": "25",
+      "c": "45",
+      "d": "75"
+    },
+    "answer": "c",
+    "explanation": "Let numbers 5a and 7a. Now (product of two number) = LCM x HCF. 5a x 7a = 5 x 175 i.e. a = 5. Numbers are 25 and 35. Larger = 35."
+  },
+  {
+    "question": "LCM of two prime numbers x and y (x > y) is 161. The value of 3y - x is",
+    "options": {
+      "a": "-2",
+      "b": "-1",
+      "c": "1",
+      "d": "2"
+    },
+    "answer": "a",
+    "explanation": "161 = 7 × 23. x = 23, y = 7. 3y - x = 21 - 23 = -2."
+  },
+  {
+    "question": "The greatest number that exactly divides 105, 1001 and 2436 is",
+    "options": {
+      "a": "3",
+      "b": "7",
+      "c": "11",
+      "d": "13"
+    },
+    "answer": "b",
+    "explanation": "HCF of 105, 1001, 2436 = 7."
+  },
+  {
+    "question": "The ratio of two numbers is 3:4 and their LCM is 120. The sum of the numbers is",
+    "options": {
+      "a": "35",
+      "b": "105",
+      "c": "63",
+      "d": "70"
+    },
+    "answer": "a",
+    "explanation": "Let the numbers be 3x and 4x. 12x = 120 ⇒ x = 10 ⇒ sum = 3x + 4x = 70."
+  },
+  {
+    "question": "Find the factors of 330.",
+    "options": {
+      "a": "2 × 3 × 5 × 11",
+      "b": "2 × 3 × 7 × 13",
+      "c": "2 × 3 × 5 × 13",
+      "d": "2 × 3 × 5 × 11"
+    },
+    "answer": "d",
+    "explanation": "330 = 2 × 3 × 5 × 11."
+  },
+  {
+    "question": "The product of two whole numbers is 1500 and their HCF is 10. Find the LCM.",
+    "options": {
+      "a": "15000",
+      "b": "150",
+      "c": "150",
+      "d": "15"
+    },
+    "answer": "b",
+    "explanation": "LCM = Product/HCF = 1500/10 = 150."
+  },
+  {
+    "question": "If the LCM of two numbers is 231, their HCF is 11 and one of the numbers is 77, the other number is",
+    "options": {
+      "a": "47",
+      "b": "25",
+      "c": "57",
+      "d": "33"
+    },
+    "answer": "d",
+    "explanation": "Other number = LCM × HCF ÷ 77 = 231 × 11 ÷ 77 = 33."
+  },
+  {
+    "question": "The HCF of two numbers is 47. If the product of the two numbers is 6627, then the larger number among these two numbers is:",
+    "options": {
+      "a": "235",
+      "b": "188",
+      "c": "141",
+      "d": "94"
+    },
+    "answer": "c",
+    "explanation": "LCM = 6627 ÷ 47 = 141. Larger number = 141."
+  },
+  {
+    "question": "The L.C.M. of two numbers is 495 and their HCF is 5. If the sum of the numbers is 100, then their difference is",
+    "options": {
+      "a": "10",
+      "b": "46",
+      "c": "70",
+      "d": "90"
+    },
+    "answer": "a",
+    "explanation": "Let numbers be 5m and 5n, with 5m × 5n = 495 x 5 so m x n = 99 and m + n = 20. The pair (9,11) works, so numbers are 45 and 55. difference = 10."
+  },
+  {
+    "question": "If A, B and C are three numbers, such that the L.C.M. of A and B is B and the L.C.M. of B and C is C, then the L.C.M. of A, B and C is",
+    "options": {
+      "a": "A",
+      "b": "B",
+      "c": "C",
+      "d": "(A+B+C)/3"
+    },
+    "answer": "c",
+    "explanation": "Given conditions imply A divides B, B divides C, so LCM(A, B, C) = C."
+  },
+  {
+    "question": "The least number, which when divided by 48, 60, 72, 108 and 140 leaves 38, 50, 62, 98 and 130 as remainders respectively is",
+    "options": {
+      "a": "11115",
+      "b": "15110",
+      "c": "15120",
+      "d": "15210"
+    },
+    "answer": "b",
+    "explanation": "here 48-38=60-50=72-62=108-98=140-130=10 so Required number = LCM(48, 60, 72, 108, 140) - 10 = 15120 - 10 = 15110."
+  },
+  {
+    "question": "Three persons walking around a circular track complete their respective single revolutions in 91/6 seconds, 65/4 seconds and 56/3 seconds respectively. They will be together again at the starting point after",
+    "options": {
+      "a": "10 seconds",
+      "b": "18 seconds",
+      "c": "30 seconds",
+      "d": "40 seconds"
+    },
+    "answer": "d",
+    "explanation": "LCM of 91/6 seconds, 65/4 seconds and 56/3 seconds = LCM(91,65,56)/HCF(6,4,3) = 3640/1 seconds. So all will meet again after 3640 second = 1 hour and 40 seconds."
+  },
+  {
+    "question": "The product of two numbers is 4025 and their LCM is 25. Find their HCF.",
+    "options": {
+      "a": "131",
+      "b": "141",
+      "c": "151",
+      "d": "161"
+    },
+    "answer": "d",
+    "explanation": "HCF = Product/LCM = 4025/25 = 161."
+  },
+  {
+    "question": "If the ratio of two numbers is 5:6 and their LCM is 480, then their HCF is",
+    "options": {
+      "a": "20",
+      "b": "16",
+      "c": "6",
+      "d": "5"
+    },
+    "answer": "b",
+    "explanation": "Let numbers = 5k, 6k. LCM = 30k = 480 ⇒ k = 16 ⇒ HCF = 16."
+  },
+  {
+    "question": "A pendulum strikes 5 times in 3 seconds and another pendulum strikes 7 times in 4 seconds. If both pendulums start striking at the same time, how many clear strikes can be listened in 1 minute?",
+    "options": {
+      "a": "195",
+      "b": "199",
+      "c": "200",
+      "d": "205"
+    },
+    "answer": "b",
+    "explanation": "First pendulum interval = 3/5 sec , second = 4/7  sec. LCM = 12 sec. So they strike together 60/12+1 = 6 times in a minute. Total clear strikes 60/(3/5) + 60/(4/7) - 6 = 199."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "question": "The average of a non-zero number and its square is 5 times the number. The number is",
+    "options": {
+      "a": "9",
+      "b": "17",
+      "c": "29",
+      "d": "295"
+    },
+    "answer": "a",
+    "explanation": "Let number be x. (x² + x)/2 = 5x ⇒ x² + x = 10x ⇒ x² – 9x = 0 ⇒ x = 9 (non-zero)."
+  },
+  {
+    "question": "Find the average of 205, 302, 108, 403 and 202.",
+    "options": {
+      "a": "450",
+      "b": "1225",
+      "c": "244",
+      "d": "1220"
+    },
+    "answer": "c",
+    "explanation": "Sum = 205+302+108+403+202 = 1220. Average = 1220 / 5 = 244."
+  },
+  {
+    "question": "The average of the reciprocals of x and y is",
+    "options": {
+      "a": "(x+y) / (x - y)",
+      "b": "(x+y) / 2xy",
+      "c": "2(x+y) / xy",
+      "d": "2xy / (x + y)"
+    },
+    "answer": "b",
+    "explanation": "Avg of 1/x and 1/y = (1/x + 1/y)/2 = (x + y)/2xy."
+  },
+  {
+    "question": "The marks of six boys in a group are 48, 59, 87, 37, 78 and 57. What are the average marks of all six boys?",
+    "options": {
+      "a": "61",
+      "b": "65",
+      "c": "69",
+      "d": "None of these"
+    },
+    "answer": "a",
+    "explanation": "Total marks = 48 + 59 + 87 + 37 + 78 + 57 = 366 ⇒ Average = 366 ÷ 6 = 61."
+  },
+  {
+    "question": "The average salary of the staff of a Tech company is 2000 per day. The average salary of the Tech Leads is 5500 and that of the freshers is 1200. If the number of Tech Leads is 16, then find the number of freshers in the company.",
+    "options": {
+      "a": "60",
+      "b": "65",
+      "c": "70",
+      "d": "75"
+    },
+    "answer": "b",
+    "explanation": "Let number of freshers = x. Total = 16 + x ⇒ total salary = 2000(16 + x) = 32000 + 2000x. On the other hand: 16 × 5500 + x × 1200 = 88000 + 1200x ⇒ Equating both: 32000 + 2000x = 88000 + 1200x ⇒ 800x = 56000 ⇒ x = 70."
+  },
+  {
+    "question": "Given that the total combined ages of two individuals, P and Y, is 'x² years', and the difference of their ages is '72−12x' years (with Y being younger), and also the ratio of P's age two years ago to P's age ten years from now is 4:7, can you determine the average between P's age three years from now and Y's age seven years ago?",
+    "options": {
+      "a": "x+12",
+      "b": "x+10",
+      "c": "x+7",
+      "d": "x+5"
+    },
+    "answer": "b",
+    "explanation": "P + Y = 2 ...(a)\nP - Y = 72 - 12x ...(b)\nFrom (a) and (b), solve to get: 2P = x² - 12x + 72\nLet P = 18 → put in equation to get x = 6, Y = 18\nP's age after 3 years = 21, Y's age 7 years ago = 11\nRequired average = (21 + 11)/2 = 16 = x+10"
+  },
+  {
+    "question": "The monthly incomes of five persons are 1132, 1140, 1144, 1136 and 1148 respectively. What is their arithmetic mean?",
+    "options": {
+      "a": "1100",
+      "b": "1120",
+      "c": "1132",
+      "d": "1140"
+    },
+    "answer": "d",
+    "explanation": "XXXXXX"
+  },
+  {
+    "question": "A student was asked to find the arithmetic mean of the numbers 3, 11, 7, 9, 15, 13, 8, 19, 17, 21, 14 and x. He found the mean to be 12. What should be the number in place of x?",
+    "options": {
+      "a": "3",
+      "b": "7",
+      "c": "17",
+      "d": "47"
+    },
+    "answer": "b",
+    "explanation": "given (3+11+7+9+15+13+8+19+17+21+14+x)/12=12 on solving for x we get x=7"
+  },
+  {
+    "question": "Out of 10 teachers of a school, one teacher retires and in place of him a new teacher 25 years old joins. As a result of it average age of the teachers reduces by 3 years. Age of the retired teacher is",
+    "options": {
+      "a": "55",
+      "b": "60",
+      "c": "58",
+      "d": "56"
+    },
+    "answer": "a",
+    "explanation": "Total number of teachers = 10\nNew teacher's age = 25\nTotal new age sum = 25 + 3 × 10 = 55\nRetired teacher's age = 55"
+  },
+  {
+    "question": "A family consists of grandparents, parents and three grandchildren. The average age of the grandparents is 67 years, that of the parents is 35 years and that of the grandchildren is 6 years. What is the average age of the family?",
+    "options": {
+      "a": "200/7 years",
+      "b": "222/7 years",
+      "c": "225/7 years",
+      "d": "None of these"
+    },
+    "answer": "b",
+    "explanation": "Required average =(67x2+35x2+6x3)/(2+2+3)=222/7 years"
+  },
+  {
+    "question": "In a certain factory there are five workers A, B, C, D and E. A can complete a work in 4 minutes, B in 5 minutes, C in 6 minutes, D in 10 minutes and E in 12 minutes. The average number of units of work completed per worker per minute will be",
+    "options": {
+      "a": "0.16",
+      "b": "0.172",
+      "c": "0.80",
+      "d": "0.87"
+    },
+    "answer": "a",
+    "explanation": "Work units per minute = (1/4 + 1/5 + 1/6 + 1/10 + 1/12)/5 = 4/25=0.16"
+  },
+  {
+    "question": "The batting average for 40 innings of a cricket player is 50 runs. His highest score exceeds his lowest score by 172 runs. If these two innings are excluded, the average of the remaining 38 innings is 48 runs. The highest score of the player is",
+    "options": {
+      "a": "170 runs",
+      "b": "165 runs",
+      "c": "172 runs",
+      "d": "174 runs"
+    },
+    "answer": "d",
+    "explanation": "Let highest score = x → lowest = x - 172\n(50 × 40) - [x + (x - 172)] = 38 × 48\nSolve to get x = 174"
+  },
+  {
+    "question": "The average marks in Science subject of a class of 20 students is 68. If the marks of two students were misread as 48 and 65 instead of the actual marks 72 and 61 respectively, what would be the correct average?",
+    "options": {
+      "a": "66",
+      "b": "68.5",
+      "c": "69.",
+      "d": "69.5"
+    },
+    "answer": "c",
+    "explanation": "Correct sum = (68 × 20 + 72 + 61 - 48 + 65) = 1380\nCorrect average = 1380 / 20 = 69"
+  },
+  {
+    "question": "The average of the ages of Sumit, Krishna and Rishabh is 43 and the average of the ages of Sumit, Rishabh and Rohit is 49. If Rohit is 54 years old, what is Krishna's age?",
+    "options": {
+      "a": "24 years",
+      "b": "36 years",
+      "c": "45 years",
+      "d": "None of these"
+    },
+    "answer": "b",
+    "explanation": "Sumit + Krishna + Rishabh = 43 × 3 = 129\nSumit + Rishabh + Rohit = 49 × 3 = 147\nSubtracting → Rohit - Krishna = 18 → Krishna = Rohit - 18 = 54-18=36"
+  },
+  {
+    "question": "The captain of a cricket team of 11 members is 26 years old and the wicket keeper is 3 years older. If the ages of these two are excluded, the average age of the remaining players is one year less than the average age of the whole team. What is the average age of the team?",
+    "options": {
+      "a": "23 years",
+      "b": "24 years",
+      "c": "25 years",
+      "d": "26 years"
+    },
+    "answer": "a",
+    "explanation": "let the average age of whole team is x. 11x - (26+29) = 9(x-1) gives x = 23"
+  },
+  {
+    "question": "After replacing an old member by a new member, it was found that the average age of five members of a club is the same as it was 3 years ago. What is the difference between the ages of the replaced and the new member?",
+    "options": {
+      "a": "2 years",
+      "b": "4 years",
+      "c": "8 years",
+      "d": "15 years"
+    },
+    "answer": "d",
+    "explanation": "Age decreased = 5 × 3 = 15 years → Required difference = 15 years"
+  },
+  {
+    "question": "In a school with 600 students, the average age of the boys is 12 years and that of the girls is 11 years. If the average age of the school is 11 years 9 months, then the number of girls in the school is:",
+    "options": {
+      "a": "150",
+      "b": "250",
+      "c": "350",
+      "d": "450"
+    },
+    "answer": "a",
+    "explanation": "Let number of girls = x → boys = 600 - x\n11 Years and 9 Month = 11+9/12 = 47/4 Years \n(47/4 x 600 = 11x + 12(600-x) solving for x gives 150"
+  },
+  {
+    "question": "Ramesh brought 15 magazines for ₹30 from one shop and 25 magazines for ₹38 from another. What is the average price he paid per magazine?",
+    "options": {
+      "a": "25",
+      "b": "30",
+      "c": "35",
+      "d": "33"
+    },
+    "answer": "c",
+    "explanation": "Cost of 15 = 15×30 = 450\nCost of 25 = 25×38 = 950\nTotal = 1400 → Avg = 1400 / 40 = 35"
+  },
+  {
+    "question": "In a class of 50 students there are 22 girls who scored an average of 35 marks in the test. What is the average marks of the boys if the class average is 42?",
+    "options": {
+      "a": "50",
+      "b": "52.5",
+      "c": "47.5",
+      "d": "55"
+    },
+    "answer": "c",
+    "explanation": "Number of boys = 50 - 22 = 28\nAverage of boys = (50 × 42 - 22 × 35) / 28 = 47.5"
+  },
+  {
+    "question": "The average of 45 results was calculated as 27 but later it was found that while calculating 39 was taken as 93 by mistake, then what will be the correct average?",
+    "options": {
+      "a": "25.8",
+      "b": "26.8",
+      "c": "27.2",
+      "d": "28.2"
+    },
+    "answer": "a",
+    "explanation": "Error = 93 – 39 = 54. Correct sum = 27×45 – 54 = 1215 – 54 = 1161 ⇒ avg = 1161 ÷ 45 = 25.8."
+  }
+]

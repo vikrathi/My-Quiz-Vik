@@ -1,0 +1,222 @@
+[
+  {
+    "question": "The value of log₂ 16 is",
+    "options": {
+      "a": "1/8",
+      "b": "4",
+      "c": "8",
+      "d": "16"
+    },
+    "answer": "b",
+    "explanation": "log₂ 16 = log₂ (2⁴) = 4"
+  },
+  {
+    "question": "The value of log√2 32 is",
+    "options": {
+      "a": "5/2",
+      "b": "10",
+      "c": "10",
+      "d": "1/10"
+    },
+    "answer": "c",
+    "explanation": "log√2 32 = log₂ 32 / log₂ √2 = 5 / 0.5 = 10"
+  },
+  {
+    "question": "If log₄ x + log₂ x = 6, then x is equal to",
+    "options": {
+      "a": "2",
+      "b": "4",
+      "c": "8",
+      "d": "16"
+    },
+    "answer": "d",
+    "explanation": "Convert log₄ x = log₂ x / log₂ 4 = log₂ x / 2, so (log₂ x)/2 + log₂ x = 6 ⇒ 3log₂ x/2 = 6 ⇒ log₂ x = 4 ⇒ x = 16"
+  },
+  {
+    "question": "If log₃ x + log₉ x² + log₂₇ x³ = 9, then x equals",
+    "options": {
+      "a": "3",
+      "b": "9",
+      "c": "27",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "log₃x + log₈₂x² + log₂₇x³ = 9\n⇒ log₃x + 2 log₈₂x + 3 log₂₇x = 9 ⇒ 3 log₃x = 9 ⇒ log₃x = 3 ⇒ x = 27"
+  },
+  {
+    "question": "If log₁₀ (x² − 6x + 10) = 0, then the value of x is",
+    "options": {
+      "a": "1",
+      "b": "2",
+      "c": "3",
+      "d": "4"
+    },
+    "answer": "c",
+    "explanation": "log₁₀ (x² − 6x + 10) = 0 ⇒ x² − 6x + 10 = 1 ⇒ x² − 6x + 9 = 0 ⇒ (x − 3)² = 0 ⇒ x = 3"
+  },
+  {
+    "question": "If log₁₀ x + log₁₀ y = 3 and log₁₀ x − log₁₀ y = 1, then x and y are respectively",
+    "options": {
+      "a": "10 and 100",
+      "b": "100 and 10",
+      "c": "1000 and 100",
+      "d": "100 and 1000"
+    },
+    "answer": "b",
+    "explanation": "Add and subtract: 2 log₁₀ x = 4 ⇒ log₁₀ x = 2 ⇒ x = 100, y = 10"
+  },
+  {
+    "question": "If a = log₈ 225 and b = log₂ 15, then a in terms of b is",
+    "options": {
+      "a": "b/2",
+      "b": "2b/3",
+      "c": "b",
+      "d": "3b/2"
+    },
+    "answer": "b",
+    "explanation": "log₈ 225 = log₂ 225 / log₂ 8 = log₂ (15²) / 3 = 2 log₂ 15 / 3 = 2b / 3"
+  },
+  {
+    "question": "If log₁₀ 2 = 0.3010, the value of log₁₀ 80 is",
+    "options": {
+      "a": "1.6020",
+      "b": "1.9030",
+      "c": "0.9030",
+      "d": "None of these"
+    },
+    "answer": "b",
+    "explanation": "80 = 8 × 10 = 2³ × 10 ⇒ log₁₀ 80 = 3 log₁₀ 2 + log₁₀ 10 = 3×0.3010 + 1 = 0.903 + 1 = 1.903"
+  },
+  {
+    "question": "What is the value of [log₁₀ (5 log₁₀ 100)]²?",
+    "options": {
+      "a": "1",
+      "b": "2",
+      "c": "10",
+      "d": "25"
+    },
+    "answer": "a",
+    "explanation": "log₁₀ 100 = 2 ⇒ 5 log₁₀ 100 = 10 ⇒ log₁₀ 10 = 1 ⇒ (log₁₀ 10)² = 1² = 1"
+  },
+  {
+    "question": "If logₓ 4 = 0.4, then the value of x is",
+    "options": {
+      "a": "1",
+      "b": "4",
+      "c": "16",
+      "d": "32"
+    },
+    "answer": "d",
+    "explanation": "logₓ4 = 0.4 ⇒ log₄x = 1 / 0.4 = 2.5 ⇒ x = 4^2.5 = 2⁵ = 32."
+  },
+  {
+    "question": "If log 2 = 0.30103, the number of digits in 2⁶⁴ is",
+    "options": {
+      "a": "18",
+      "b": "19",
+      "c": "20",
+      "d": "21"
+    },
+    "answer": "c",
+    "explanation": "Number of digits = ⌊n × log₁₀ b⌋ + 1 = ⌊64 × 0.30103⌋ + 1 = ⌊19.26592⌋ + 1 = 20"
+  },
+  {
+    "question": "If log 2 = 0.30103, log 3 = 0.47712, then number of digits in 6²⁰ is",
+    "options": {
+      "a": "15",
+      "b": "16",
+      "c": "17",
+      "d": "18"
+    },
+    "answer": "b",
+    "explanation": "log 6 = log(2 × 3) = log 2 + log 3 = 0.30103 + 0.47712 = 0.77815 ⇒ log 6²⁰ = 20 × 0.77815 = 15.563 ⇒ Digits = ⌊15.563⌋ + 1 = 16"
+  },
+  {
+    "question": "If log₂ [log₃ (log₂ x)] = 1, then x is equal to:",
+    "options": {
+      "a": "0",
+      "b": "12",
+      "c": "128",
+      "d": "512"
+    },
+    "answer": "d",
+    "explanation": "log₂[log₃(log₈2x)] = 1 ⇒ log₃(log₈2x) = 2 ⇒ log₈2x = 3 ⇒ 2x = 8³ = 512 ⇒ x = 256"
+  },
+  {
+    "question": "The value of log₂ [log₂ {log₄ (log₄ 256^4)}] is",
+    "options": {
+      "a": "0",
+      "b": "1",
+      "c": "2",
+      "d": "4"
+    },
+    "answer": "a",
+    "explanation": "log₂[log₂(log₄(256^4))] = log₂[log₂(log₄(4⁶))] = log₂[log₂6] ⇒ log₂(log₂4⁶) = log₂(log₂4⁶) ⇒ log₂(log₂4⁶) = log₂6 ⇒ log₂(log₂4⁶) = 0"
+  },
+  {
+    "question": "log 360 is equal to",
+    "options": {
+      "a": "2 log 2 + 3 log 3",
+      "b": "3log 2 + 2 log 3",
+      "c": "3log 2 + 2 log 3 - log 5",
+      "d": "3log 2 + 2 log 3 + log 5"
+    },
+    "answer": "d",
+    "explanation": "360 = 2^3 × 3^2 × 5 ⇒ log 360 = 3 log 2 + 2 log 3 + log 5"
+  },
+  {
+    "question": "The value of log₁₀(3/2) + log₁₀(4/3) + … up to 198 terms is equal to",
+    "options": {
+      "a": "0",
+      "b": "2",
+      "c": "10",
+      "d": "100"
+    },
+    "answer": "b",
+    "explanation": "log₁₀[(3/2) × (4/3) × ... × (200/199)] = log₁₀(100) = log₁₀(100 ) = 2."
+  },
+  {
+    "question": "If log a + log b = log(a + b), then ",
+    "options": {
+      "a": "a + b = 1",
+      "b": "a - b = 1",
+      "c": "a = b",
+      "d": "a² - b² = 1"
+    },
+    "answer": "c",
+    "explanation": "logₐ(b) + log_b(a) = logₐ(a + b) ⇒ log(a + b) = log(√(ab) × √(ab)) ⇒ a + b = 2√(ab) ⇒ (a – b)² = 0 ⇒ a = b = 1."
+  },
+  {
+    "question": "If log₃₂x = 0.8, then x is equal to",
+    "options": {
+      "a": "25.6",
+      "b": "16",
+      "c": "10",
+      "d": "12.8"
+    },
+    "answer": "b",
+    "explanation": "x = 32^0.8 = 2⁵^0.8 = 2⁴ = 16"
+  },
+  {
+    "question": "If log₈x + log₈(1/6) = 1/3, then the value of x is",
+    "options": {
+      "a": "12",
+      "b": "16",
+      "c": "18",
+      "d": "4"
+    },
+    "answer": "a",
+    "explanation": "log₈(x × 1/6) = 1/3 ⇒ x / 6 =  8^1/3 = 2  ⇒ x = 12"
+  },
+  {
+    "question": "The value of (1/log₃ 60 + 1/log₄ 60 + 1/log₅ 60) is",
+    "options": {
+      "a": "0",
+      "b": "1",
+      "c": "5",
+      "d": "60"
+    },
+    "answer": "b",
+    "explanation": "Using the identity 1/log_b a = log_a b, the expression becomes log₆₀ 3 + log₆₀ 4 + log₆₀ 5 = log₆₀ (3×4×5) = log₆₀ 60 = 1."
+  }
+]

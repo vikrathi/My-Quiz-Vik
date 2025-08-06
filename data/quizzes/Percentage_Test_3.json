@@ -1,0 +1,223 @@
+[
+  {
+    "question": "Q3: What will come in the place of the question mark '?' in the following question? 20% of 340 × 30 ÷ 15 = ?",
+    "options": {
+      "a": "136",
+      "b": "126",
+      "c": "146",
+      "d": "156"
+    },
+    "answer": "a",
+    "explanation": "20% of 340 = 68, then 68 × 30 ÷ 15 = 136"
+  },
+  {
+    "question": "Q8: ?% of 450 + 46% of 285 = 257.1",
+    "options": {
+      "a": "21",
+      "b": "28",
+      "c": "32",
+      "d": "34",
+      "e": "None of these"
+    },
+    "answer": "b",
+    "explanation": "Let x% of 450 + 46% of 285 = 257.1 ⇒ (x/100 × 450) + 131.1 = 257.1 ⇒ (9x/20) = 126 ⇒ x = (126 × 20)/9 = 280/9 = 28"
+  },
+  {
+    "question": "Q13: 35568 ÷ ? % of 650 = 456",
+    "options": {
+      "a": "12",
+      "b": "14",
+      "c": "16",
+      "d": "18"
+    },
+    "answer": "a",
+    "explanation": "?% of 650 = x, so 35568 ÷ x = 456 → x = 35568 / 456 = 78 → x = ?% of 650 → 78 = (?/100)×650 → ? = 12%."
+  },
+  {
+    "question": "Q18: 30% of 28% of 480 is the same as",
+    "options": {
+      "a": "15% of 56% of 240",
+      "b": "60% of 28% of 240",
+      "c": "60% of 56% of 240",
+      "d": "None of these"
+    },
+    "answer": "b",
+    "explanation": "30% of 28% of 480 = 0.3×0.28×480 = 40.32; 60% of 28% of 240 = 0.6×0.28×240 = 40.32."
+  },
+  {
+    "question": "Q23: When expressed as a fraction 64% would mean",
+    "options": {
+      "a": "16/25",
+      "b": "9/64",
+      "c": "8/81",
+      "d": "12/121"
+    },
+    "answer": "a",
+    "explanation": "64% = 64/100 = 16/25"
+  },
+  {
+    "question": "Q28: 10% of 5 and 5% of 10 add up to",
+    "options": {
+      "a": "0.10",
+      "b": "0.25",
+      "c": "1.0",
+      "d": "2.5"
+    },
+    "answer": "c",
+    "explanation": "10% of 5 = 0.5, 5% of 10 = 0.5 → total = 1.0"
+  },
+  {
+    "question": "Q33: The value of which of the following fractions is less than twenty percent?",
+    "options": {
+      "a": "5/6",
+      "b": "2/3",
+      "c": "1/5",
+      "d": "2/11"
+    },
+    "answer": "d",
+    "explanation": "2/11 ≈ 0.1818 = 18.18%, which is < 20%. Others are > 0.2"
+  },
+  {
+    "question": "Q38: If 75% of a number is added to 75, then the result is the number itself. The number is",
+    "options": {
+      "a": "50",
+      "b": "60",
+      "c": "300",
+      "d": "400"
+    },
+    "answer": "c",
+    "explanation": "Let number be x: 0.75x + 75 = x → 75 = 0.25x → x = 300"
+  },
+  {
+    "question": "Q43: 1.14 expressed as a percent of 1.9 is",
+    "options": {
+      "a": "6%",
+      "b": "10%",
+      "c": "60%",
+      "d": "90%"
+    },
+    "answer": "c",
+    "explanation": "(1.14 / 1.9) × 100 = 60%"
+  },
+  {
+    "question": "Q48: If A’s income is 50% less than that of B, then B’s income is what percent more than that of A?",
+    "options": {
+      "a": "50",
+      "b": "75",
+      "c": "100",
+      "d": "125"
+    },
+    "answer": "c",
+    "explanation": "Let B = 100 → A = 50 → B is 50 more than A → (50/50)×100 = 100%"
+  },
+  {
+    "question": "Q53: (7.9% of 134) − (3.4% of 79) = ?",
+    "options": {
+      "a": "7.3",
+      "b": "7.8",
+      "c": "8.1",
+      "d": "None of these"
+    },
+    "answer": "d",
+    "explanation": "7.9% of 134 ≈ 10.586, 3.4% of 79 ≈ 2.686 → Diff = 7.9"
+  },
+  {
+    "question": "Q58: ? + 30.01% of 651 / 25.05% of 59.98 = 135",
+    "options": {
+      "a": "68",
+      "b": "140",
+      "c": "122",
+      "d": "128.5"
+    },
+    "answer": "c",
+    "explanation": "approximating the values 30% of 650 – 25% of 60 = 195 – 15 = 180 ⇒ 135 = x – 13 ⇒ x = 122."
+  },
+  {
+    "question": "Q63: 30% of 1225 − 64% of 555 = ?",
+    "options": {
+      "a": "8.5",
+      "b": "12.3",
+      "c": "13.4",
+      "d": "None of these"
+    },
+    "answer": "b",
+    "explanation": "30% of 1225 = 367.5, 64% of 555 = 355.2 → diff = 12.3"
+  },
+  {
+    "question": "Q68: An agent sells goods of value of ₹15000. The commission he receives at the rate of 12 1/2 % is:",
+    "options": {
+      "a": "1875",
+      "b": "2000",
+      "c": "2125",
+      "d": "2700"
+    },
+    "answer": "a",
+    "explanation": "Commission = 12.5% of 15000 = (1/8)*15000 = ₹1875"
+  },
+  {
+    "question": "Q73: A wrist watch of cost price ₹1250 was sold by Share! for ₹1500. What was the profit percent?",
+    "options": {
+      "a": "21%",
+      "b": "24%",
+      "c": "25%",
+      "d": "20%"
+    },
+    "answer": "d",
+    "explanation": "Profit = 1500 - 1250 = 250 → Profit% = (250/1250)×100 = 20%"
+  },
+  {
+    "question": "Q78: 40% of 60% of 32% of an amount is ₹432. What is the amount?",
+    "options": {
+      "a": "7500",
+      "b": "5600",
+      "c": "6400",
+      "d": "None of these"
+    },
+    "answer": "d",
+    "explanation": "0.4×0.6×0.32×X = 432 → X = 432 / (0.0768) = 5625"
+  },
+  {
+    "question": "Q83: In an election two candidates participated, the winner got 60% of the valid votes, 30% of the votes were declared as invalid. If the total number of votes was 8000, the number of valid votes that the other candidate got is",
+    "options": {
+      "a": "2440",
+      "b": "2140",
+      "c": "2340",
+      "d": "2240"
+    },
+    "answer": "d",
+    "explanation": "Valid votes = 70% of 8000 = 5600 → Winner got 60% of 5600 = 3360 → Other = 5600 − 3360 = 2240"
+  },
+  {
+    "question": "Q 88: In a school, 60% of the students passed in an examination. If the number of failed candidates is 240, then the number of candidates that have passed is:",
+    "options": {
+      "a": "600",
+      "b": "240",
+      "c": "360",
+      "d": "410"
+    },
+    "answer": "c",
+    "explanation": "Let total = x; Failed = 40% = 240 ⇒ x = 600; Passed = 60% of 600 = 360"
+  },
+  {
+    "question": "Q 93: 5 kg of metal A and 20 kg of metal B are mixed to form an alloy. The percentage of metal A in the alloy is:",
+    "options": {
+      "a": "20%",
+      "b": "25%",
+      "c": "40%",
+      "d": "None of these"
+    },
+    "answer": "a",
+    "explanation": "Total = 5 + 20 = 25; % of A = (5/25)×100 = 20%"
+  },
+  {
+    "question": "What will come in the place of the question mark '?' in the following question? 70% of 200 + 2 × ? = 12% of 5000",
+    "options": {
+      "a": "222",
+      "b": "256",
+      "c": "230",
+      "d": "240"
+    },
+    "answer": "c",
+    "explanation": "70% of 200 = 140; 2 × ? = x; 12% of 5000 = 600. So, 140 + 2x = 600 ⇒ 2x = 460 ⇒ x = 230. "
+  }
+]

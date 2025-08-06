@@ -1,0 +1,222 @@
+[
+  {
+    "question": "The H.C.F. of 2/3, 8/9, 64/81, 10/27 is",
+    "options": {
+      "a": "2/3",
+      "b": "2/81",
+      "c": "160/3",
+      "d": "160/810"
+    },
+    "answer": "b",
+    "explanation": "H.C.F. of 2, 8, 64, and 10 = 2."
+  },
+  {
+    "question": "What is the HCF of 2³ × 3⁴ and 2⁵ × 3²?",
+    "options": {
+      "a": "2⁵ × 3³",
+      "b": "2³ × 3⁴",
+      "c": "2³ × 3²",
+      "d": "2⁵ × 3²"
+    },
+    "answer": "c",
+    "explanation": "HCF = 2^(min(3,5)) × 3^(min(4,2)) = 2³ × 3²."
+  },
+  {
+    "question": "The HCF of 204, 1190 and 1445 is",
+    "options": {
+      "a": "17",
+      "b": "18",
+      "c": "19",
+      "d": "21"
+    },
+    "answer": "a",
+    "explanation": "204 = 2² × 3 × 17; 1190 = 2 × 5 × 7 × 17; 1445 = 5 × 17². HCF = 17."
+  },
+  {
+    "question": "The L.C.M. of 2³ x 3² x 5 x 11 , 2⁴ × 3⁴ × 5² × 7 and 2⁵ × 3³ × 5³ × 7² × 11 is",
+    "options": {
+      "a": "2³ × 3² × 5",
+      "b": "2⁵ × 3⁴ × 5³",
+      "c": "2³ × 3² × 5 × 7 × 11",
+      "d": "2⁵ × 3⁴ × 5³ × 7 × 11"
+    },
+    "answer": "d",
+    "explanation": "LCM = product of highest powers of all primes = 2⁵ × 3⁴ × 5³ × 7 × 11."
+  },
+  {
+    "question": "The ratio of the two numbers is 3:4 and their LCM is 480. Find their HCF.",
+    "options": {
+      "a": "30",
+      "b": "40",
+      "c": "160",
+      "d": "120"
+    },
+    "answer": "b",
+    "explanation": "Let numbers be 3a and 4a. LCM = 12a = 480 ⇒ a = 40 ⇒ HCF = 40."
+  },
+  {
+    "question": "Three numbers are in the ratio of 3:4:5 and their LCM is 2400. Their HCF is",
+    "options": {
+      "a": "40",
+      "b": "80",
+      "c": "120",
+      "d": "200"
+    },
+    "answer": "a",
+    "explanation": "Let numbers be 3x, 4x, 5x. LCM = 60x = 2400 ⇒ x=40 ⇒ HCF=40."
+  },
+  {
+    "question": "Find the HCF of 132, 204 and 228.",
+    "options": {
+      "a": "12",
+      "b": "18",
+      "c": "6",
+      "d": "21"
+    },
+    "answer": "a",
+    "explanation": "132=2²×3×11, 204=2²×3×17, 228=2²×3×19. HCF=2²×3=12."
+  },
+  {
+    "question": "The smallest fraction which each of 6/7, 5/14, 10/21 will divide exactly is",
+    "options": {
+      "a": "30/7",
+      "b": "30/98",
+      "c": "60/147",
+      "d": "50/294"
+    },
+    "answer": "a",
+    "explanation": "Required fraction willbe LCM of given fractions = LCM(6, 5,10)/HCF(7, 14, 21) = 30/7"
+  },
+  {
+    "question": "HCF of 9/10, 12/25, 18/35, 21/40",
+    "options": {
+      "a": "3/5",
+      "b": "252/5",
+      "c": "63/700",
+      "d": "3/1400"
+    },
+    "answer": "d",
+    "explanation": "HCF of fractions = HCF of numerators/ LCM of denominators. HCF(9, 12, 18, 21) = 3, LCM(10, 25, 35, 40) = 1400. "
+  },
+  {
+    "question": "What least value should be added to 1812 to make it divisible by 7, 11 and 14?",
+    "options": {
+      "a": "12",
+      "b": "36",
+      "c": "72",
+      "d": "154"
+    },
+    "answer": "b",
+    "explanation": "LCM(7, 11, 14) = 154. 1812 ÷ 154 = 11 remainder 118. Add 36 to make it divisible."
+  },
+  {
+    "question": "The number of pair of positive integers whose sum is 99 and HCF is 9 is",
+    "options": {
+      "a": "5",
+      "b": "4",
+      "c": "3",
+      "d": "2"
+    },
+    "answer": "a",
+    "explanation": "Pairs: (9, 90), (18, 81), (27, 72), (36, 63), (45, 54). Total = 5."
+  },
+  {
+    "question": "The H.C.F. of 3556 and 3444 is",
+    "options": {
+      "a": "23",
+      "b": "25",
+      "c": "4",
+      "d": "28"
+    },
+    "answer": "d",
+    "explanation": "HCF of 3556 and 3444 is 28."
+  },
+  {
+    "question": "The HCF of two numbers is 6 and their LCM is 84. If one of these numbers is 42, then the second number is:",
+    "options": {
+      "a": "12",
+      "b": "40",
+      "c": "48",
+      "d": "30"
+    },
+    "answer": "a",
+    "explanation": "Second = (HCF × LCM) ÷ 42 = (6 × 84)/42 = 12."
+  },
+  {
+    "question": "Find the greatest number that will divide 43, 91 and 183 so as to leave the same remainder in each case.",
+    "options": {
+      "a": "4",
+      "b": "7",
+      "c": "9",
+      "d": "13"
+    },
+    "answer": "a",
+    "explanation": "Required number = HCF of (91-43), (183-91) and (183-43) = HCF of 48, 92, 140 = 4."
+  },
+  {
+    "question": "Which of the following fractions is the largest?",
+    "options": {
+      "a": "7/8",
+      "b": "13/16",
+      "c": "31/40",
+      "d": "63/80"
+    },
+    "answer": "a",
+    "explanation": "Converting to decimals, 7/10 = 0.7 is largest among given fractions."
+  },
+  {
+    "question": "Find the least multiple of 23, which when divided by 18, 21 and 24 leaves remainders 7, 10 and 13 respectively.",
+    "options": {
+      "a": "3002",
+      "b": "3013",
+      "c": "3024",
+      "d": "3036"
+    },
+    "answer": "b",
+    "explanation": "here 18-7=21-10=24-13=11 and LCM(18, 21, 24) = 504. So number should be of form 504k - 11. Least value of k for which the number is divisible by 23 is 6 so Required number = 504 × 6 - 11 = 3013."
+  },
+  {
+    "question": "Three wheels can complete 40, 24 and 16 revolutions per minute respectively. There is a red spot on each wheel that touches the ground at time zero. After how much time, all these spots will simultaneously touch the ground again?",
+    "options": {
+      "a": "15/2 seconds",
+      "b": "18 seconds",
+      "c": "15/2 minutes",
+      "d": "18 min"
+    },
+    "answer": "a",
+    "explanation": "Time taken by each wheel to complete 1 revolution 60/40 , 60/24 , 60/16 = 3/2,5/2,15/4. Time taken for red spot to touch againis LCM of (3/2,5/2,15/4) = LCM(3,5,15)/HCF(2,2,4)=15/2 seconds"
+  },
+  {
+    "question": "The sum of two numbers is 135 and their HCF is 9. How many such pairs of numbers can be formed?",
+    "options": {
+      "a": "2",
+      "b": "5",
+      "c": "4",
+      "d": "6"
+    },
+    "answer": "c",
+    "explanation": "Numbers = 9a, 9b, a + b = 15. Co-prime pairs = (1,14), (2,13), (4,11), (7,8). Total = 4."
+  },
+  {
+    "question": "When 13511, 13903 and 14589 are divided by the greatest number 'n', the remainder in each case is 'm'. The value of (n + m) is",
+    "options": {
+      "a": "183",
+      "b": "182",
+      "c": "181",
+      "d": "179"
+    },
+    "answer": "a",
+    "explanation": "The greatest number that divides the 3 numbers leaving the same remainder is HCF of positive difference of three numbers. HCF of (13903-13511, 14589-13903,14589-13511) = HCF(392, 686, 1078) = 98. m = 85, n+m = 183."
+  },
+  {
+    "question": "Three wheels can complete 40, 24 and 16 revolutions per minute respectively. There is a green spot on each wheel that touches the ground at time zero. After how much time, all these spots will simultaneously touch the ground again?",
+    "options": {
+      "a": "7.5 Sec",
+      "b": "7 Sec",
+      "c": "7.5 Minutes",
+      "d": "7 Minutes"
+    },
+    "answer": "a",
+    "explanation": "Time per revolution 60/40, 60/24, 60/16 seconds = 3/2 , 5/2 , 15/4 second. All spots will touch again = LCM(3,5,15)/HCF(2,2,4) =15/2 =  7.5 Seconds."
+  }
+]

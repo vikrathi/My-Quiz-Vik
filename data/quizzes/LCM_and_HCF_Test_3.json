@@ -1,0 +1,222 @@
+[
+  {
+    "question": "The LCM and HCF of two numbers are 84 and 21 respectively. If the ratio of two numbers is 1:4, then the larger among two numbers is",
+    "options": {
+      "a": "28",
+      "b": "48",
+      "c": "88",
+      "d": "84"
+    },
+    "answer": "d",
+    "explanation": "Let the numbers be k and 4k. Then k × 4k = HCF × LCM = 84 × 21 = 1764 ⇒ 4k² = 1764 ⇒ k = 21 ⇒ Larger = 4 × 21 = 84."
+  },
+  {
+    "question": "What is the HCF of 4/5, 6/8, 8/25?",
+    "options": {
+      "a": "1/5",
+      "b": "1/100",
+      "c": "1/200",
+      "d": "1/50"
+    },
+    "answer": "b",
+    "explanation": "HCF of fractions = HCF of numerators ÷ LCM of denominators = 2 ÷ 200 = 1/100 (check values)."
+  },
+  {
+    "question": "Which of the following is a pair of co-primes?",
+    "options": {
+      "a": "(16, 62)",
+      "b": "(18, 25)",
+      "c": "(21, 35)",
+      "d": "(23, 92)"
+    },
+    "answer": "b",
+    "explanation": "HCF(18, 25) = 1. So they are co-prime."
+  },
+  {
+    "question": "Two pipes of length 1.5 m and 1.2 m are to be cut into equal pieces without leaving any extra length. The greatest length of the pipe pieces of the same size will be",
+    "options": {
+      "a": "0.13 metre",
+      "b": "0.4 metre",
+      "c": "0.3 metre",
+      "d": "0.41 metre"
+    },
+    "answer": "c",
+    "explanation": "HCF of 1.5 and 1.2 is 0.3 m. So max piece length = 0.3 m."
+  },
+  {
+    "question": "The HCF of two numbers is 21 and their LCM is 221 times the HCF. If one number lies between 200 and 300, the sum of digits of the other number is",
+    "options": {
+      "a": "14",
+      "b": "17",
+      "c": "18",
+      "d": "15"
+    },
+    "answer": "d",
+    "explanation": "LCM = 21x221 , HCF = 21. So product of two numbers = LCM x HCF = 21x21x221.Let numbers are 21a and 21b. 21a x 21b=21x21x221 so ab = 221 = 17x 13 so numbers are 17 x 21 and13 x 21 i.e. 347 and 273. So sum of digits 3+4+7=15"
+  },
+  {
+    "question": "Two numbers, both greater than 29, have HCF 29 and LCM 4147. The sum of the numbers is",
+    "options": {
+      "a": "666",
+      "b": "669",
+      "c": "696",
+      "d": "966"
+    },
+    "answer": "c",
+    "explanation": "Numbers are 319 and 377. Sum = 696."
+  },
+  {
+    "question": "If three numbers are 2a, 5a and 7a, what will be their LCM?",
+    "options": {
+      "a": "70a",
+      "b": "65a",
+      "c": "75a",
+      "d": "70a³"
+    },
+    "answer": "a",
+    "explanation": "The LCM of 2a, 5a and 7a = 2 × 5 × 7 × a = 70a."
+  },
+  {
+    "question": "The least multiple of 13, which on dividing by 4, 5, 6, 7 and 8 leaves remainder 2 in each case is",
+    "options": {
+      "a": "840",
+      "b": "842",
+      "c": "2520",
+      "d": "2522"
+    },
+    "answer": "d",
+    "explanation": "LCM of 4, 5, 6, 7 and 8 = 840 . Let the number be 840k + 2. Least value of such number which is also dividible by 13 is when k=3. The required number = 840 × 3 + 2 = 2522."
+  },
+  {
+    "question": "The traffic lights at three different signal points change after every 45 seconds, 75 seconds and 90 seconds respectively. If all change simultaneously at 7:20:15 hours, then they will change again simultaneously at",
+    "options": {
+      "a": "7:28:00 hours",
+      "b": "7:27:45 hours",
+      "c": "7:27:30 hours",
+      "d": "7:27:50 hours"
+    },
+    "answer": "b",
+    "explanation": "LCM(45, 75, 90) = 450 seconds = 7 minutes 30 seconds. So, next simultaneous change at 7:27:45 hours."
+  },
+  {
+    "question": "Three numbers are in the ratio of 3:4:5 and their LCM is 4200. Their HCF is",
+    "options": {
+      "a": "60",
+      "b": "20",
+      "c": "70",
+      "d": "15"
+    },
+    "answer": "c",
+    "explanation": "Let the numbers be 3x, 4x, 5x. LCM = 60x = 4200 ⇒ x = 70 ⇒ HCF = 70."
+  },
+  {
+    "question": "The greatest four digit number which is exactly divisible by each one of the numbers 12, 18, 21 and 28 is",
+    "options": {
+      "a": "9288",
+      "b": "9882",
+      "c": "9828",
+      "d": "9928"
+    },
+    "answer": "c",
+    "explanation": "LCM(12,18,21,28)=252. Largest 4-digit divisible = 9999. 9999 divided by 252 leaves remainder as 171. Sonumber equal to 9999-171 = 9828."
+  },
+  {
+    "question": "The product of the LCM and HCF of two numbers is 48. If the two numbers differ by 13, then find the numbers.",
+    "options": {
+      "a": "3 and 16",
+      "b": "11 and 24",
+      "c": "4 and 17",
+      "d": "12 and 25"
+    },
+    "answer": "a",
+    "explanation": "Possible pair (3,16) satisfies a × b = 48 and |a-b|=13."
+  },
+  {
+    "question": "The HCF and LCM of two numbers are 84 and 21 respectively. If the ratio of the two numbers is 1:4, then the larger of the two numbers is",
+    "options": {
+      "a": "12",
+      "b": "48",
+      "c": "84",
+      "d": "108"
+    },
+    "answer": "c",
+    "explanation": "Using x × 4x = HCF × LCM = 84 × 21, we get 4x² = 1764 ⇒ x = 21 ⇒ Larger = 84."
+  },
+  {
+    "question": "The greatest number which can divide 1356, 1868 and 2764 leaving the same remainder 12 in each case is",
+    "options": {
+      "a": "64",
+      "b": "124",
+      "c": "156",
+      "d": "260"
+    },
+    "answer": "a",
+    "explanation": "Required number = HCF of (1356-12), (1868-12), (2764-12) = HCF of 1344, 1856, 2752 = 64."
+  },
+  {
+    "question": "In a school, the number of students in Grades 6, 7 and 8 was 184, 276 and 322, respectively. Students in each grade were divided into different sections, but every section across grades had the same number of students. What was the minimum number of class teachers required for the purpose?",
+    "options": {
+      "a": "17",
+      "b": "23",
+      "c": "46",
+      "d": "18"
+    },
+    "answer": "a",
+    "explanation": "HCF(184, 276, 322) = 46. Sections = 184/46 + 276/46 + 322/46 = 4 + 6 + 7 = 17."
+  },
+  {
+    "question": "When Seeta made necklaces of either 16 beads, 20 beads or 36 beads, not a single bead was left over. What could be the least number of beads Seeta had?",
+    "options": {
+      "a": "700",
+      "b": "720",
+      "c": "750",
+      "d": "780"
+    },
+    "answer": "b",
+    "explanation": "LCM(16, 20, 36) = 720. So minimum beads = 720."
+  },
+  {
+    "question": "Find the least number which when divided by 24, 30, 54 leaves 5 as remainder in each case.",
+    "options": {
+      "a": "1000",
+      "b": "1035",
+      "c": "1065",
+      "d": "1085"
+    },
+    "answer": "d",
+    "explanation": "LCM(24,30,54)=1080. Required number = 1080 + 5 = 1085."
+  },
+  {
+    "question": "Three electronic devices make a beep sound after every 30, 60, and 105 minutes respectively. It is given that all the devices beeped together at 3:00 PM. When will they beep together again?",
+    "options": {
+      "a": "8:00 PM",
+      "b": "7:00 PM",
+      "c": "9:00 PM",
+      "d": "10:00 PM"
+    },
+    "answer": "d",
+    "explanation": "LCM(30, 60, 105) = 420 minutes = 7 hours. Next beep together = 10:00 PM."
+  },
+  {
+    "question": "The sum of two numbers is 528 and their HCF is 33. The number of pairs of numbers satisfying the above condition is",
+    "options": {
+      "a": "4",
+      "b": "6",
+      "c": "10",
+      "d": "12"
+    },
+    "answer": "a",
+    "explanation": "Numbers = 33a, 33b, a+b = 16. Coprime pairs = (1,15),(3,13),(5,11),(7,9). Total = 4."
+  },
+  {
+    "question": "21 mango trees, 42 apple trees and 56 orange trees have to be planted in rows such that each row contains the same number of trees of one variety only. Minimum number of rows in which the trees may be planted is",
+    "options": {
+      "a": "3",
+      "b": "15",
+      "c": "17",
+      "d": "20"
+    },
+    "answer": "c",
+    "explanation": "HCF(21,42,56) = 7. Rows = 21/7 + 42/7 + 56/7 = 3 + 6 + 8 = 17."
+  }
+]

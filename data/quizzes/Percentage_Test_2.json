@@ -1,0 +1,224 @@
+[
+  {
+    "question": "What will come in the place of the question mark '?' in the following question? 125 × 24 + 60% of 660 = 4 × ?",
+    "options": {
+      "a": "795",
+      "b": "829",
+      "c": "849",
+      "d": "750"
+    },
+    "answer": "c",
+    "explanation": "125×24 = 3000, 60% of 660 = 396. So, LHS = 3000 + 396 = 3396. 4×? = 3396 → ? = 849"
+  },
+  {
+    "question": "Q7: 40% of 265 + 35% of 180 = 50% of ?",
+    "options": {
+      "a": "84.5",
+      "b": "169",
+      "c": "253.5",
+      "d": "338",
+      "e": "None of these"
+    },
+    "answer": "d",
+    "explanation": "40% of 265 = 106, 35% of 180 = 63 → Total = 169 → 50% of ? = 169 → ? = 338"
+  },
+  {
+    "question": "Q12: What percent of 7.2 kg is 18 gms?",
+    "options": {
+      "a": "0.025%",
+      "b": "0.25%",
+      "c": "2.5%",
+      "d": "25%"
+    },
+    "answer": "b",
+    "explanation": "7.2 kg = 7200 g, so (18 / 7200) × 100 = 0.25%"
+  },
+  {
+    "question": "Q17: 40% of 4.5 + ?% of 2/3 = 20% of 10",
+    "options": {
+      "a": "20",
+      "b": "25",
+      "c": "30",
+      "d": "35"
+    },
+    "answer": "c",
+    "explanation": "20% of 10 = 2, 40% of 4.5 = 1.8 → ?% of 2/3 = 0.2 → x/100 × 2/3 = 0.2 → x = 30. Answer: c"
+  },
+  {
+    "question": "Q22: 3.5 can be expressed in terms of percentage as",
+    "options": {
+      "a": "0.35%",
+      "b": "3.5%",
+      "c": "35%",
+      "d": "350%"
+    },
+    "answer": "d",
+    "explanation": "3.5 × 100 = 350%"
+  },
+  {
+    "question": "Q27: 280% of 3940 = ?",
+    "options": {
+      "a": "10132",
+      "b": "11032",
+      "c": "11230",
+      "d": "11320",
+      "e": "None of these"
+    },
+    "answer": "b",
+    "explanation": "2.8 × 3940 = 11032"
+  },
+  {
+    "question": "Q32: What will come in the place of (?) in the expression below: x% of y is y% of (?)",
+    "options": {
+      "a": "x",
+      "b": "100x",
+      "c": "x/100",
+      "d": "y/100"
+    },
+    "answer": "a",
+    "explanation": "x% of y = y% of z → (x/100)y = (y/100)z → z = 100x"
+  },
+  {
+    "question": "Q37: If a number x is 10% less than another number y and y is 10% more than 125, then x is equal to",
+    "options": {
+      "a": "123.75",
+      "b": "140.55",
+      "c": "143",
+      "d": "150"
+    },
+    "answer": "d",
+    "explanation": "y = 125 + 10% of 125 = 137.5, x = y – 10% of y = 137.5 – 13.75 = 123.75"
+  },
+  {
+    "question": "Q42: A number reduced by 25% becomes 225. What percent should it be increased so that it becomes 390?",
+    "options": {
+      "a": "25%",
+      "b": "30%",
+      "c": "35%",
+      "d": "45%"
+    },
+    "answer": "b",
+    "explanation": "Let x – 25% of x = 225 ⇒ x × (75/100) = 225 ⇒ x = 300. Required increase = 390 – 300 = 90 ⇒ (90/300) × 100 = 30%.."
+  },
+  {
+    "question": "Q47: A's income is 25% more than B’s income. B’s income in terms of A’s income is",
+    "options": {
+      "a": "75%",
+      "b": "80%",
+      "c": "90%",
+      "d": "96%"
+    },
+    "answer": "b",
+    "explanation": "Let B = 100 → A = 125 → B in terms of A = 100/125 × 100 = 80%"
+  },
+  {
+    "question": "Q52: 140% of 56 + 56% of 140 = ?",
+    "options": {
+      "a": "78.4",
+      "b": "87.4",
+      "c": "156.6",
+      "d": "None of these"
+    },
+    "answer": "d",
+    "explanation": "140% of 56 + 56% of 140 = (140/100 × 56) + (56/100 × 140) = 78.4 + 78.4 = 156.8."
+  },
+  {
+    "question": "Q57: 32% of 825 + 25% of 1440 = 1025 − ?",
+    "options": {
+      "a": "456",
+      "b": "206",
+      "c": "223",
+      "d": "401"
+    },
+    "answer": "d",
+    "explanation": "32% of 825 = 264, 25% of 1440 = 360 → sum = 624 → 1025 − 624 = 401"
+  },
+  {
+    "question": "Q62: 85% of 420 + ?% of 1080 = 735",
+    "options": {
+      "a": "25",
+      "b": "30",
+      "c": "35",
+      "d": "40"
+    },
+    "answer": "c",
+    "explanation": "85% of 420 = 357 → x% of 1080 = 735 − 357 = 378 → x = 35%"
+  },
+  {
+    "question": "Q67: 14% of 14 + 28% of 28 + 92% of 96 − 15% of 85 = ?",
+    "options": {
+      "a": "8.37",
+      "b": "85.37",
+      "c": "None of these",
+      "d": "8.57"
+    },
+    "answer": "b",
+    "explanation": "14% of 14 = 1.96, 28% of 28 = 7.84, 92% of 96 = 88.32, 15% of 85 = 12.75 → Sum = 1.96 + 7.84 + 88.32 − 12.75 = 85.37"
+  },
+  {
+    "question": "Q72: 30% apples out of 450 are rotten. How many apples are in good condition?",
+    "options": {
+      "a": "125",
+      "b": "180",
+      "c": "240",
+      "d": "315"
+    },
+    "answer": "d",
+    "explanation": "Good apples = 70% of 450 = 0.7 * 450 = 315"
+  },
+  {
+    "question": "Q77: A student multiplied a number by 3/5 instead of 5/3. What is the percentage error in the calculation?",
+    "options": {
+      "a": "34%",
+      "b": "44%",
+      "c": "54%",
+      "d": "64%"
+    },
+    "answer": "d",
+    "explanation": "Let the number be x. Then error = 5x/3 - 3x/5 = 16x/15. Error % = (16x/15) * (3/5x) * 100 = 64%"
+  },
+  {
+    "question": "Q82: Vaibhav scored 25% marks and failed by 32 marks. Ravi scored 40% marks and got 28 marks more than passing marks. Find max marks of the exam.",
+    "options": {
+      "a": "410",
+      "b": "400",
+      "c": "380",
+      "d": "350"
+    },
+    "answer": "b",
+    "explanation": "Let max = x. 25% of x + 32 = 40% of x − 28 → Solve: 0.25x + 32 = 0.4x − 28 → x = 400"
+  },
+  {
+    "question": "Q 87: Shubham secured 345 marks out of 600 in the annual examination. Find the percentage of marks obtained by him in the annual examination.",
+    "options": {
+      "a": "57.5",
+      "b": "57.25",
+      "c": "58.5",
+      "d": "58.25"
+    },
+    "answer": "a",
+    "explanation": "(345 / 600) × 100 = 57.5%"
+  },
+  {
+    "question": "Q 92: A bakery opened with its daily supply of 40 dozen rolls. Half of the rolls were sold by noon and 60% of the remaining rolls were sold between noon and closing time. How many dozen rolls were left unsold?",
+    "options": {
+      "a": "6",
+      "b": "8",
+      "c": "10",
+      "d": "12"
+    },
+    "answer": "b",
+    "explanation": "Half sold = 20; Remaining = 20; 60% of 20 = 12 sold ⇒ Left = 20 - 12 = 8 dozen"
+  },
+  {
+    "question": "Q 97: An interval of 3 hours 40 minutes is wrongly estimated as 3 hours 45.5 minutes. The error percentage is",
+    "options": {
+      "a": "2.5",
+      "b": "5",
+      "c": "5.2",
+      "d": "5.5"
+    },
+    "answer": "a",
+    "explanation": "Actual = 220 min, Estimated = 225.5 ⇒ Error = 5.5; % Error = (5.5/220)×100 = 2.5%"
+  }
+]

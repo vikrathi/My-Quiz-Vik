@@ -1,0 +1,222 @@
+[
+  {
+    "question": "If the 13 digit number 3458762341x98 is divisible by 11, then the value of x is",
+    "options": {
+      "a": "2",
+      "b": "1",
+      "c": "7",
+      "d": "4"
+    },
+    "answer": "a",
+    "explanation": "For divisibility by 11, the difference between the sums of digits in odd and even places must be 0 or a multiple of 11. Odd-place sum = 3 + 5 + 7 + 2 + 4 + x + 8 = 29 + x. Even-place sum = 4 + 8 + 6 + 3 + 1 + 9 = 31. Difference = |29 + x − 31| = |x − 2|. To make this 0 (or 11), x must be 2. Hence x = 2."
+  },
+  {
+    "question": "The number √3 is",
+    "options": {
+      "a": "a finite decimal",
+      "b": "a recurring decimal",
+      "c": "equal to 1.732",
+      "d": "an irrational number"
+    },
+    "answer": "d",
+    "explanation": "√3 is an infinite non-recurring decimal, hence irrational"
+  },
+  {
+    "question": "Find the remainder when 8^8 + 6 is divided by 7?",
+    "options": {
+      "a": "0",
+      "b": "2",
+      "c": "3",
+      "d": "1"
+    },
+    "answer": "a",
+    "explanation": "Using 8 ≡ 1 (mod 7) and 6 ≡ −1 (mod 7), the remainder becomes 1^k + (−1) = 0."
+  },
+  {
+    "question": "Which of the following is always odd?",
+    "options": {
+      "a": "Sum of two odd numbers",
+      "b": "Difference of two odd numbers",
+      "c": "Product of two odd numbers",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "Product of two odd numbers is always odd."
+  },
+  {
+    "question": "The sum of three consecutive odd numbers is always divisible by",
+    "options": {
+      "a": "3",
+      "b": "9",
+      "c": "15",
+      "d": "21"
+    },
+    "answer": "a",
+    "explanation": "Let three consecutive odd numbers be n, n+2, n+4 ⇒ sum = 3(n + 2), always divisible by 3."
+  },
+  {
+    "question": "(3^25 + 3^26 + 3^27 + 3^28) is divisible by",
+    "options": {
+      "a": "11",
+      "b": "16",
+      "c": "25",
+      "d": "30"
+    },
+    "answer": "d",
+    "explanation": "(3^25 + 3^26 + 3^27 + 3^28) = 3^25 × (1 + 3 + 9 + 27) = 3^25 × 40 , divisible by 30."
+  },
+  {
+    "question": "The remainder when (15²³ + 23²³) is divided by 19, is",
+    "options": {
+      "a": "0",
+      "b": "4",
+      "c": "15",
+      "d": "18"
+    },
+    "answer": "a",
+    "explanation": "(x^n + a^n) is divisible by (x + a) when n is odd. : (15^23 + 23^23) is divisible by (15 + 23). ⇒ (15^23 + 23^23) is divisible by 38 and hence by 19. On dividing (15^23 + 23^23) by 19, we get 0 as remainder."
+  },
+  {
+    "question": "Find the product of all odd natural numbers less than 5000.",
+    "options": {
+      "a": "5000!/(2500×2501)",
+      "b": "5000! / (2^2500 × 2500!)",
+      "c": "5000! / 2^5000",
+      "d": "None of these"
+    },
+    "answer": "b",
+    "explanation": "Product of all odd natural numbers less than 5000 = 1 x 3 x 5 x 7 x .......... x 4999 = 5000! / (2 x 4 x 6 x 8 x......... x 5000) = 5000! / (2^2500 (1 x 2 x 3 x 4 x .... 2500)) = 5000! / (2^2500 2500!)."
+  },
+  {
+    "question": "A positive integer when divided by q leaves remainder 21. When double that number is divided by q, the remainder is 13. Then, q is",
+    "options": {
+      "a": "21",
+      "b": "29",
+      "c": "39",
+      "d": "37"
+    },
+    "answer": "b",
+    "explanation": "Remainder should be double of 21 i.e., 42. But remainder is 13 means q is 42 - 13 = 29."
+  },
+  {
+    "question": "The mean of all 4-digit even natural numbers of the form 'aabb', where a >0, is",
+    "options": {
+      "a": "5050",
+      "b": "4864",
+      "c": "5544",
+      "d": "4466"
+    },
+    "answer": "c",
+    "explanation": "Let (i) a = 1. Numbers are 1100, 1122, 1144, 1166, 1188. Average is 1144. (ii) a = 2. Numbers are 2200, 2222, 2244, 2266, 2288. Average is 2244. Similarly, we will take a as 3, 4, 5, 6, 7, 8, 9. So final average will be average of following 1144, 2214, 3344, 4444, 5544, 6644, 7744, 8844, 9944. Hence, 5544 is the answer."
+  },
+  {
+    "question": "What should be the maximum value of Q in the following equation? 5P9 - 7Q2 + 9R6 = 823",
+    "options": {
+      "a": "5",
+      "b": "6",
+      "c": "7",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "5P9 - 702 + 9R6 = 823 ⇒ (500 + 10P + 9) - (700 + 10Q + 2) + (900 + 10R + 6) = 823 ⇒ (500 + 900 - 700) + 10(P + R - Q) + (9 + 6 - 2) = 823 ⇒ 700 + 10(P + R - Q) = 810 = 700 + 110 ⇒ 10(P + R - Q) = 110 ⇒ P + R - Q = 11. This gives Q = (9 + 9 - 11) = 7. Hence, the maximum value of Q is 7. To get maximum value of Q we take P = 9 and R = 9."
+  },
+  {
+    "question": "How many factors of 108 are prime numbers?",
+    "options": {
+      "a": "2",
+      "b": "3",
+      "c": "5",
+      "d": "6"
+    },
+    "answer": "a",
+    "explanation": "108 = 22 x 33. .. Two prime factors 2 and 3."
+  },
+  {
+    "question": "The product of any three consecutive natural numbers is always divisible by",
+    "options": {
+      "a": "3",
+      "b": "6",
+      "c": "9",
+      "d": "15"
+    },
+    "answer": "b",
+    "explanation": "Let the required product be n (n + 1) (n + 2). Then, n = 1 ⇒ n (n + 1) (n + 2) = (1 x 2 x 3) = 6. n = 2 ⇒ n (n + 1) (n + 2) = (2 x 3 x 4) = 24. n = 3 ⇒ n (n + 1) (n + 2) = (3 x 4 x 5) = 60. So, each such product is divisible by 6."
+  },
+  {
+    "question": "The sum of all prime numbers between 58 and 68 is",
+    "options": {
+      "a": "179",
+      "b": "178",
+      "c": "187",
+      "d": "183"
+    },
+    "answer": "c",
+    "explanation": "The prime numbers are 59, 61, 67. sum is 59 + 61 + 67 = 187."
+  },
+  {
+    "question": "What minimum value should be assigned to *, so that 2361*48 is exactly divisible by 9?",
+    "options": {
+      "a": "2",
+      "b": "3",
+      "c": "9",
+      "d": "4"
+    },
+    "answer": "b",
+    "explanation": "2361*48 will be divisible by 9 if the sum of the digits of the given number is divisible by 9. 2 + 3 + 6 + 1 + * + 4 + 8 i.e. (24 + *) is divisible by 9. Clearly, * = 3 because 27 is divisible by 9."
+  },
+  {
+    "question": "How many prime numbers are there between 100 to 200?",
+    "options": {
+      "a": "21",
+      "b": "20",
+      "c": "16",
+      "d": "11"
+    },
+    "answer": "a",
+    "explanation": "The number of prime numbers from 100 to 200 is 21."
+  },
+  {
+    "question": "If the sum of two numbers is 14 and their difference is 10, find the product of these two numbers.",
+    "options": {
+      "a": "18",
+      "b": "20",
+      "c": "24",
+      "d": "22"
+    },
+    "answer": "c",
+    "explanation": "Let the two numbers be a and b. a + b = 14 ....(i) a - b = 10 ...(ii). By adding equations (i) and (ii) we get 2a = 24. .. a = 12 and b = 2. .. product of these two numbers = 12 x 2 = 24."
+  },
+  {
+    "question": "The expression 8!-7!-6!) is equal to",
+    "options": {
+      "a": "6x7x8!",
+      "b": "7x8x7!",
+      "c": "6x8x6!",
+      "d": "7x8x6!"
+    },
+    "answer": "c",
+    "explanation": "8!-7!-6!=6!(7x8-7-1)=6!x48=6x8x6!"
+  },
+  {
+    "question": "Which one of the following is the number by which the product of 8 consecutive integers is divisible?",
+    "options": {
+      "a": "4!",
+      "b": "6!",
+      "c": "7!",
+      "d": "All of above"
+    },
+    "answer": "d",
+    "explanation": "The product of 8 consecutive numbers is divisible by each one of 8!, 7!, 6!, 5!, 4!, 3! and 2!"
+  },
+  {
+    "question": "A number is multiplied by 11 and 11 is added to the product. If the resulting number is divisible by 13, the smallest original number is",
+    "options": {
+      "a": "12",
+      "b": "22",
+      "c": "26",
+      "d": "53"
+    },
+    "answer": "a",
+    "explanation": "Let the required number be x. Then 11x + 11 must be divisible by 13. By hit and trial, we get x = 12. Hence, the smallest original number is 12."
+  }
+]

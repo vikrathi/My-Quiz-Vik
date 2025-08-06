@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tests</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    #main-content {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      box-sizing: border-box;
+    }
+
+    h2 {
+      text-align: center;
+      color: #007acc;
+      font-size: 24px;
+    }
+
+    .test-button {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 14px;
+      font-size: 16px;
+      background-color: #007acc;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-align: center;
+      transition: background-color 0.3s ease;
+      text-decoration: none;
+    }
+
+    .test-button:hover {
+      background-color: #005f99;
+    }
+
+    .test-button.disabled {
+      background-color: #ccc;
+      cursor: not-allowed;
+    }
+
+    .back-link {
+      display: block;
+      margin-top: 20px;
+      text-align: center;
+      text-decoration: none;
+      color: #007acc;
+    }
+
+    @media (max-width: 600px) {
+      h2 {
+        font-size: 20px;
+        text-align: left;
+      }
+
+      .test-button {
+        font-size: 15px;
+        padding: 12px;
+      }
+
+      #main-content {
+        padding: 16px;
+        margin: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="main-content">
+    <h2 id="categoryTitle">Loading...</h2>
+    <div id="testList"></div>
+    <a href="categories.html" class="back-link">← Back to Main Quiz Page</a>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const catName = params.get("category");
+    const isGuest = localStorage.getItem("isGuest") === "true";
+
+    fetch('data/categories.json')
+      .then(res => res.json())
+      .then(data => {
+        const category = data.categories.find(c => c.name === catName);
+        if (!category) {
+          document.getElementById('categoryTitle').textContent = "Category not found";
+          return;
+        }
+
+        document.getElementById('categoryTitle').textContent = catName;
+        const testList = document.getElementById('testList');
+
+        category.tests.forEach((test, index) => {
+          const btn = document.createElement('button');
+          btn.textContent = test.replace(/_/g, ' ');
+          btn.className = 'test-button';
+
+          if (isGuest && index > 0) {
+            btn.textContent += " (Login Required)";
+            btn.disabled = true;
+            btn.classList.add("disabled");
+          } else {
+            btn.onclick = () => {
+              window.location.href = `quiz.html?test=${encodeURIComponent(test)}`;
+            };
+          }
+
+          testList.appendChild(btn);
+        });
+      });
+  </script>
+</body>
+</html>

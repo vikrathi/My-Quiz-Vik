@@ -1,0 +1,222 @@
+[
+  {
+    "question": "If a, b, c, d, e are five consecutive odd numbers, their average is",
+    "options": {
+      "a": "5(a+4)",
+      "b": "abcde/5",
+      "c": "5(a+b+c+d+e)",
+      "d": "None of these"
+    },
+    "answer": "d",
+    "explanation": "The five numbers are a, a+2, a+4, a+6, a+8. Their average = (5a + 20)/5 = a + 4, which is not among the options. So, 'None of these'."
+  },
+  {
+    "question": "A, B, C and D are four consecutive even numbers respectively and their average is 65. What is the product of A and D?",
+    "options": {
+      "a": "3968",
+      "b": "4092",
+      "c": "4216",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "Let numbers be x, x+2, x+4, x+6. Avg = (4x+12)/4 = 65 ⇒ x = 62. Then A×D = 62×68 = 4216."
+  },
+  {
+    "question": "The average of 29.75, 18.25 and number N is 23. What is the value of number N?",
+    "options": {
+      "a": "23",
+      "b": "17",
+      "c": "19",
+      "d": "21"
+    },
+    "answer": "d",
+    "explanation": "(29.75 + 18.25 + N)/3 = 23 ⇒ N = 21."
+  },
+  {
+    "question": "The average of 6 numbers is 7. The average of three numbers of them is 5. What will be the average of remaining numbers?",
+    "options": {
+      "a": "15",
+      "b": "30",
+      "c": "9",
+      "d": "42"
+    },
+    "answer": "c",
+    "explanation": "Sum of 6 = 6×7 = 42, sum of 3 = 15 ⇒ remaining = 27 ⇒ average = 27 / 3 = 9."
+  },
+  {
+    "question": "In a classroom consisting of boys and girls, the average marks obtained by the boys is 90. If the average of the whole class is 92, and the ratio of the number of boys to that of girls is 3:2, what is the average marks scored by the girls?",
+    "options": {
+      "a": "97",
+      "b": "94",
+      "c": "96",
+      "d": "95"
+    },
+    "answer": "d",
+    "explanation": "Let boys = 3x and girls = 2x ⇒ total = 5x. Total marks = 3x × 90 + 2x × g = 5x × 92 ⇒ solve: 270x + 2xg = 460x ⇒ 2xg = 190x ⇒ g = 95."
+  },
+  {
+    "question": "The second lowest number of five consecutive odd number series is four more than the 5/12th of the third highest number of five consecutive even numbers series. If the average of five consecutive even number series is 60, then find the difference between the highest number of both series.",
+    "options": {
+      "a": "37",
+      "b": "27",
+      "c": "33",
+      "d": "29"
+    },
+    "answer": "d",
+    "explanation": "Let even number series be x, x+2, x+4, x+6, x+8\nOdd number series: y, y+2, y+4, y+6, y+8\nGiven: Average of even = 60 → (x + x+2 + x+4 + x+6 + x+8)/5 = 60 → x = 52\nAverage of odd = 56 → y = 27\nRequired difference = 56 - 27 = 29"
+  },
+  {
+    "question": "The body weight of seven students of a class is recorded as 54 kg, 78 kg, 43 kg, 82 kg, 67 kg, 42 kg and 75 kg. What is the average body weight of all the seven students?",
+    "options": {
+      "a": "63 kg",
+      "b": "69 kg",
+      "c": "71 kg",
+      "d": "73 kg"
+    },
+    "answer": "a",
+    "explanation": "Arithmetic mean = (54 + 78 + 43 + 82 + 67 + 42 + 75)/7 = 441/7 = 63"
+  },
+  {
+    "question": "Three numbers are such that if the average of any two of them is added to the third number, the sums obtained are 164, 158 and 132 respectively. What is the average of the original three numbers?",
+    "options": {
+      "a": "227/3",
+      "b": "75",
+      "c": "74",
+      "d": "Cannot be determined"
+    },
+    "answer": "a",
+    "explanation": "Let numbers be x, y and z.\nx + y + z = 164\nx + y + 2z = 328\ny + z + 2x = 316\nz + x + 2y = 264\nAdd all equations: 4x + 4y + 4z = 908 → x + y + z = 227\nRequired average = 227 / 3"
+  },
+  {
+    "question": "The average of the two-digit numbers, which remain the same when the digits interchange their positions, is",
+    "options": {
+      "a": "33",
+      "b": "44",
+      "c": "55",
+      "d": "66"
+    },
+    "answer": "c",
+    "explanation": "Average = [(11 + 99) + (22 + 88) + (33 + 77) + (44 + 66) + 55] / 9"
+  },
+  {
+    "question": "The average age of the boys in a class is 16 years and that of the girls is 15 years. The average age for the whole class is",
+    "options": {
+      "a": "15years",
+      "b": "15.5 years",
+      "c": "16 years",
+      "d": "Cannot be computed with the given information"
+    },
+    "answer": "d",
+    "explanation": "To find the average, we ought to know the number of boys, girls or students in the class, neither of which has been given → Data is inadequate"
+  },
+  {
+    "question": "The average of five consecutive numbers is x. If the next two numbers are also included, how shall the average vary?",
+    "options": {
+      "a": "It shall increase by 1",
+      "b": "It shall remain the same",
+      "c": "It shall increase by 1.4",
+      "d": "It shall increase by 2"
+    },
+    "answer": "a",
+    "explanation": "let the numbers be z,z+1,z+2,z+3,z+4. Now (z+z+1+z+2+z+3+z+4)/5 = x =>  5z + 10 = 5x → z = (5x - 10)/5 = x - 2 so numbers are x-2,x-1,x,x+1,x+2. Includind next 2 numbers x+3 and x+4. So new average = (x-2+x-1+x+x+1+x+2+x+3+x+4)/7 = x+1"
+  },
+  {
+    "question": "The average marks of a student in 8 subjects is 87. Of these, the highest marks are 2 more than the one next in value. If these two subjects are eliminated, the average marks of the remaining subjects is 85. What are the highest marks now obtained by him?",
+    "options": {
+      "a": "89",
+      "b": "91",
+      "c": "94",
+      "d": "96"
+    },
+    "answer": "c",
+    "explanation": "Let highest marks be x → second highest = x - 2\nx + (x - 2) = 186 → 2x = 188 → x = 94"
+  },
+  {
+    "question": "A student obtained 60, 75 and 85 marks respectively in three monthly examinations in Physics and 95 marks in the final examination. The three monthly examinations are of equal weightage whereas the final examination is weighted twice as much as a monthly examination. His average marks in Physics are",
+    "options": {
+      "a": "78.75",
+      "b": "79",
+      "c": "82",
+      "d": "85"
+    },
+    "answer": "c",
+    "explanation": "Average marks in Physics = (60 + 75 + 85 + 190)/5 = 82\nCorrect average = (60×1 + 75×1 + 85×1 + 95×2)/5 = 410/5 = 82"
+  },
+  {
+    "question": "The average weight of three boys A, B and C is 163/3 kg, while the average weight of three boys B, D and E is 53 kg. What is the average weight of A, B, C, D and E?",
+    "options": {
+      "a": "52.4 kg",
+      "b": "53.2 kg",
+      "c": "53.8 kg",
+      "d": "Data inadequate"
+    },
+    "answer": "d",
+    "explanation": "To find the average weight of A, B, C, D, and E, we need B's weight, which is not given → Data is inadequate"
+  },
+  {
+    "question": "When 15 is included in a list of natural numbers, their mean is increased by 2. When 1 is included in this new list, the mean of the numbers in the new list is decreased by 1. How many numbers were there in the original list?",
+    "options": {
+      "a": "4",
+      "b": "5",
+      "c": "6",
+      "d": "8"
+    },
+    "answer": "a",
+    "explanation": "Let original list have n numbers, mean = x\nThen: nx + 15 / (n + 1) = (x + 2)\nnx + 15 = nx + 2n + x + 2 => 13 = 2n + x\nAlso: nx + 16 / (n + 2) = (x + 2) - 1 \nnx + 16 = nx + n + 2x + 2 → 16 = n + 2x + 2 → 14 = n + 2x\nsolving both equations gives n=4 and x =5"
+  },
+  {
+    "question": "Four years ago, the average age of a family of four persons was 18 years. During this period, a baby was born. Today if the average age of the family is still 18 years, the age of the baby is",
+    "options": {
+      "a": "1.2 years",
+      "b": "2 years",
+      "c": "1.5 years",
+      "d": "3 years"
+    },
+    "answer": "b",
+    "explanation": "Sum of 4 members’ ages 4 years ago = 18 × 4 = 72\nSum now = 72 + 4×4 = 88\nTotal now = 18 × 5 = 90\nAge of baby = 90 - 88 = 2"
+  },
+  {
+    "question": "The arithmetic mean of the scores of a group of students in a test was 52. The brightest 20% of them secured a mean score of 80 and the dullest 25% a mean score of 31. The mean score of the remaining 55% is",
+    "options": {
+      "a": "45",
+      "b": "50",
+      "c": "51.4 approx.",
+      "d": "54.6 approx."
+    },
+    "answer": "c",
+    "explanation": "Let the required mean score be x\n20 × 80 + 25 × 31 + 55x = 5200 → 1600 + 775 + 55x = 5200 → 55x = 2825 → x = 51.36"
+  },
+  {
+    "question": "The average weight of 21 boys was recorded as 64 kg. If the weight of the teacher was added, the average increased by 1 kg. What was the teacher's weight?",
+    "options": {
+      "a": "86 kg",
+      "b": "64 kg",
+      "c": "72 kg",
+      "d": "84 kg"
+    },
+    "answer": "a",
+    "explanation": "Avg weight = 64 → Total = 64×21 = 1344\nNew avg = 65 → Total = 65×22 = 1430\nWeight of teacher = 1430 - 1344 = 86 kg"
+  },
+  {
+    "question": "The average weight of 100 students is 32 kg. The average weight of first 49 students is 30 kg, and that of last 50 students is 34 kg. What is the weight (in kg) of the 50th student?",
+    "options": {
+      "a": "25",
+      "b": "30",
+      "c": "32",
+      "d": "33"
+    },
+    "answer": "b",
+    "explanation": "Total of 100 = 100×32 = 3200\nTotal weight of first 49 = 49×30 = 1470\nTotal weight of Last 50 = 50×34 = 1700\n Wegith of 50th student = 3200-1470-1700=30"
+  },
+  {
+    "question": "The difference between the average of first ten prime numbers and the first ten prime numbers of two digits is",
+    "options": {
+      "a": "14.5",
+      "b": "16.5",
+      "c": "12.5",
+      "d": "13.5"
+    },
+    "answer": "d",
+    "explanation": "First 10 prime numbers = 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 → Sum = 129 → Average = 129 / 10 = 12.9\n first 10 two digit prime numbers 11, 13, 17, 19, 23, 29, 31, 37, 41, 43 → Sum = 264 → Average = 264 / 10 = 26.4 \n Difference = 26.4 - 12.9 =13.5 "
+  }
+]

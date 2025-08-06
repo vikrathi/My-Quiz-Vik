@@ -1,0 +1,222 @@
+[
+  {
+    "question": "The value of log₃ 27 is",
+    "options": {
+      "a": "1/3",
+      "b": "−3",
+      "c": "1/3",
+      "d": "3"
+    },
+    "answer": "d",
+    "explanation": "log₃ 27 = log₃ (3³) = 3"
+  },
+  {
+    "question": "If log₁₀ 2 = a and log₁₀ 3 = b, then log₁₂ 5 equals",
+    "options": {
+      "a": "(a + b)/(1 + a)",
+      "b": "(2a + b)/(1 + a)",
+      "c": "(a + 2b)/(1 + a)",
+      "d": "(2a + b)/(1 − a)"
+    },
+    "answer": "d",
+    "explanation": "log₁₀12 = log₁₀(3 × 4) = log₁₀3 + log₁₀4 = log₁₀3 + 2 log₁₀2.\nThen:\nlog₁₀(10⁵ / 2) + 2 log₁₀2 = log₁₀10⁵ – log₁₀2 + 2 log₁₀2 = log₁₀10⁵ + log₁₀2 = log₁₀(10⁵ × 2).\nFinal expression: (b / (1 – a)) + (2a / (1 – a)) = (2a + b) / (1 – a)."
+  },
+  {
+    "question": "If log₄ x + log₂ x = 6, then x is equal to",
+    "options": {
+      "a": "2",
+      "b": "4",
+      "c": "8",
+      "d": "16"
+    },
+    "answer": "d",
+    "explanation": "Convert log₄ x = log₂ x / log₂ 4 = log₂ x / 2, so (log₂ x)/2 + log₂ x = 6 ⇒ 3log₂ x/2 = 6 ⇒ log₂ x = 4 ⇒ x = 16"
+  },
+  {
+    "question": "If log₃ x + log₉ x² + log₂₇ x³ = 9, then x equals",
+    "options": {
+      "a": "3",
+      "b": "9",
+      "c": "27",
+      "d": "None of these"
+    },
+    "answer": "c",
+    "explanation": "log₃x + log₈₂x² + log₂₇x³ = 9\n⇒ log₃x + 2 log₈₂x + 3 log₂₇x = 9 ⇒ 3 log₃x = 9 ⇒ log₃x = 3 ⇒ x = 27"
+  },
+  {
+    "question": "If log₁₀ 2 = 0.3010, then log₂ 10 is equal to",
+    "options": {
+      "a": "699/301",
+      "b": "1000/301",
+      "c": "0.3010",
+      "d": "0.6990"
+    },
+    "answer": "b",
+    "explanation": "log₂ 10 = 1 / log₁₀ 2 = 1 / 0.3010 ≈ 3.322 ≈ 1000 / 301"
+  },
+  {
+    "question": "The value of log₁₀ (0.0001) is",
+    "options": {
+      "a": "1/4",
+      "b": "−1/4",
+      "c": "−4",
+      "d": "4"
+    },
+    "answer": "c",
+    "explanation": "log₁₀ (0.0001) = log₁₀ (10⁻⁴) = −4"
+  },
+  {
+    "question": "If log 2 = 0.30103, then the number of digits in 5²⁰ is",
+    "options": {
+      "a": "14",
+      "b": "16",
+      "c": "18",
+      "d": "25"
+    },
+    "answer": "a",
+    "explanation": "log(5²⁰) = 20 × log 5 = 20 × (1 − log 2) = 20 × (1 − 0.30103) = 20 × 0.69897 = 13.9794 ⇒ Digits = ⌊13.9794⌋ + 1 = 14"
+  },
+  {
+    "question": "The number of digits in 4⁹ × 5¹⁷, when expressed in usual form, is",
+    "options": {
+      "a": "16",
+      "b": "17",
+      "c": "18",
+      "d": "19"
+    },
+    "answer": "c",
+    "explanation": "4⁹ × 5¹⁷ = 2¹⁸ × 5¹⁷ = 10¹⁷ × 2 = 2 × 10¹⁷ ⇒ Number has 18 digits"
+  },
+  {
+    "question": "If logₓ (9/16) = −1/2 then x is equal to",
+    "options": {
+      "a": "−3/4",
+      "b": "3/4",
+      "c": "81/256",
+      "d": "256/81"
+    },
+    "answer": "d",
+    "explanation": "logₓ (9/16) = −1/2 ⇒ x^(−1/2) = 9/16 ⇒ x = (16/9)² = 256/81"
+  },
+  {
+    "question": "If the logarithm of a number is −3.153, what are characteristic and mantissa?",
+    "options": {
+      "a": "Characteristic = −4, mantissa = 0.847",
+      "b": "Characteristic = −3, mantissa = 0.153",
+      "c": "Characteristic = 4, mantissa = −0.847",
+      "d": "Characteristic = 3, mantissa = −0.153"
+    },
+    "answer": "a",
+    "explanation": "When a logarithm is negative, mantissa is always positive. −3.153 ⇒ Characteristic = −4, mantissa = 1 − 0.153 = 0.847"
+  },
+  {
+    "question": "If log 2 = 0.30103, the number of digits in 4³⁰ is",
+    "options": {
+      "a": "19",
+      "b": "21",
+      "c": "20",
+      "d": "17"
+    },
+    "answer": "a",
+    "explanation": "4³⁰ = (2²)³⁰ = 2⁶⁰ ⇒ log 2⁶⁰ = 60 × log 2 = 60 × 0.30103 = 18.0618 ⇒ Digits = ⌊18.0618⌋ + 1 = 19"
+  },
+  {
+    "question": "If log₇ log₅(√(x + 5) + √x) = 0, what is the value of x?",
+    "options": {
+      "a": "2",
+      "b": "3",
+      "c": "4",
+      "d": "5"
+    },
+    "answer": "c",
+    "explanation": "log₇ log₅(√x + 5 + √x) = 0 ⇒ log₅(√x + 5 + √x) = 7⁰ = 1\n⇒ √(x + 5) + √x = 5 ⇒ 2√x + 5 = 5 ⇒ Solving for x gives x = 4"
+  },
+  {
+    "question": "log₁₀ log₁₀ log₁₀ (10¹⁰¹⁰) is equal to",
+    "options": {
+      "a": "0",
+      "b": "1",
+      "c": "10",
+      "d": "100"
+    },
+    "answer": "b",
+    "explanation": "log₁₀(10⁵ × 10¹⁰ × 10⁵) / (10¹⁰) = log₁₀(10²⁰ / 10¹⁰) = log₁₀(10¹⁰) = 10 ⇒ answer is 1."
+  },
+  {
+    "question": "If aˣ = bʸ, then",
+    "options": {
+      "a": "x log a = y log b",
+      "b": "x log b = y log a",
+      "c": "a log x = b log y",
+      "d": "a = b"
+    },
+    "answer": "a",
+    "explanation": "Taking log both sides: log(aˣ) = log(bʸ) ⇒ x log a = y log b"
+  },
+  {
+    "question": "The value of (1/3) log₁₀ 125 - 2 log₁₀ 4 + log₁₀ 32 is",
+    "options": {
+      "a": "0",
+      "b": "4/5",
+      "c": "1",
+      "d": "2"
+    },
+    "answer": "c",
+    "explanation": "(1/3)log₁₀(125) = log₁₀(5), -2log₁₀(4) = log₁₀(1/16), log₁₀(32) = log₁₀(32). Combine: log₁₀(5 × 32 / 16) = log₁₀(10) = 1"
+  },
+  {
+    "question": "If log₅(x² + x) - log₅(x + 1) = 2, then the value of x is",
+    "options": {
+      "a": "5",
+      "b": "10",
+      "c": "25",
+      "d": "32"
+    },
+    "answer": "c",
+    "explanation": "Use log laws: log₅[(x²+x)/(x+1)] = 2 ⇒ log₅(x) = 2 ⇒ x = 25"
+  },
+  {
+    "question": "If logₐ (0.1) = -1/3, then the value of a is",
+    "options": {
+      "a": "10",
+      "b": "100",
+      "c": "1000",
+      "d": "1/1000"
+    },
+    "answer": "c",
+    "explanation": "logₐ (0.1) = -1/3 ⇒ 0.1 = a^(-1/3) ⇒ a = 1000"
+  },
+  {
+    "question": "log(9/14) - log(15/16) + log(35/24) is equal to",
+    "options": {
+      "a": "0",
+      "b": "1",
+      "c": "2",
+      "d": "3"
+    },
+    "answer": "a",
+    "explanation": "log₉(9/14) + log₁₅(15/16) + log₃₅(35/24) = log₉9 – log₉14 + log₁₅15 – log₁₅16 + log₃₅35 – log₃₅24 = 1 – log₉14 + 1 – log₁₅16 + 1 – log₃₅24 = log₉9 + log₁₅15 + log₃₅35 – log₉14 – log₁₅16 – log₃₅24 = log(1) = 0."
+  },
+  {
+    "question": "1/2 (log x + log y) will equal log((x+y)/2) if",
+    "options": {
+      "a": "y = 0",
+      "b": "x = √y",
+      "c": "x = y",
+      "d": "x = y²"
+    },
+    "answer": "c",
+    "explanation": "Only when x = y does (log x + log y)/2 = log(x+y)/2"
+  },
+  {
+    "question": "If log x + log y = log (x + y), then",
+    "options": {
+      "a": "x = y",
+      "b": "xy = 1",
+      "c": "y = (x – 1)/x",
+      "d": "y = x/(x – 1)"
+    },
+    "answer": "c",
+    "explanation": "log x + log y = log(xy). So log(xy) = log(x + y) ⇒ xy = x + y. Rearranging: xy – y = x ⇒ y(x – 1) = x ⇒ y = x/(x – 1)."
+  }
+]
